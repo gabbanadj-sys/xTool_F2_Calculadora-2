@@ -2,2058 +2,1610 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover">
-<title>Rotaciones de Tareas</title>
-<!-- iOS: permite anadir a la pantalla de inicio y abrir sin la barra de Safari -->
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Rotaciones">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="theme-color" content="#101826">
-<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAJeklEQVR4nO2dW2wcVxnHv7M73l3vZn0NsYtSkgYa5EJbV8gBnABFBFAbVJSq5SqkIlGkPHAR4oUHXipRASqISkVIVOXy0DRQUSGEKiXqJQnlooASySahpA1JHEpIGof4suu1d7zDw1bTze58u+ecmdmdOfP/PTn2d858M+enb86cuUQMjW+nWJHP5+s/OI7DxbT5k2SMTA/hRQaIEEI7MhV0MqFTLpd7ncJ1KB19+WD/KG3OMzJ+cri02XOZg9I+RmkUVYNDtUSjfy44lnLIFI/u+6E63sFaotdb+yaW76x6iRDC54m8fQ+q/evl0zQ8kj34t6pjD3GVo1wuuzNTDv/qaHRSP+J+ttuFeYnkJmJ5WqlTP7n4PzV0jNEYrW5OPFWRzy3Gcrh0ocDq+RE1RVRTirccQc1MZcL0BjsiiuilEW85KLiTi2SY3kiHffkaxnaFELGXwyXifrhtu2CJ/63U25ogR7BrppJ++BzgMCwJpM/GHkyQgwI9uchHBjK04nq61pbrsPGfcV3n4Gi/LCG/aCEZKXyvanh22H08t2tI5aCGk0uX64dSZDTh8jdHDpKefCiNuvwpJo6KtE/bKDlIbvIhE6AXHCNFZFI1TQ6XXvlBkVdEPj0D5ZCcfMgENAXHXRHVlAyUg0LzQy++55ZoXyebKQeF7IfGYHffEu0tuq2MlYPC9EOvidswPFH8d97Y0GQ5KHw/fA6waKGbzT17a/yNaSukrbjPjIlOi55Ca7lTr1X73roMt1HDK0cd+fohGePZKmrXJjK0TzsRclBX/KBYKSKTalLkIHU//E859ZqHilJuCZKDFP2QD2vTPCKW6GWSLDlIyw//o9srS3xuN3FykLofSpEd+wlblAA3kUQ56Ho/ullCWjv0OZaBdMJh/joHR90PySUQFxH0o1+tnUcBYfzyuQwapxiK1SWrKo27lnQ5SOsUoxcfcVp3B3IQEZXLZb0SQkYowu0C5HgT7RKi1yQKtE87uRNST/RmqS7uge7J57/kkfQYlcMDPyWksWHUaolqVqgc3jSVENItBo0jEfGvCbaCytGOxhdh/FeCkJaqwtsQKkcHGksIBbcI5jls/r8nFhT1biGHFCEp0kQU5iiNOUAOBbqjSK9oUrNcLkMOZdyJSON0lWJrSasT7s+QQx/PQkIxsaT1FNb6Gjrk8EtTIaFoWyLjhAvkCIymQkIRWORoTaORjl+sgBwB03jEeyiKthCNQI4QaT3j1AlqkaNNb1wmSkCObtA0Np5fbQ92kSOQLyxCjh7gOXIdv/Ov1FsgQI6oELX/gYpw4w20AXIAFsgBWCAHYIEcgKXHVytPfHV080a/OdjrtF5zVqvOcsVZLNfmF2v/vbb+2rx95qJ99pK9WlVeXPrmvQMfnez3mVVIvPzv6td+erU72zLhUtZKk5UW2T4xkKe3jqQb/1S1nZNz1WOnVw/PVuaXar3KMKaYIEcb+iwxuS0zuS3z4MeLf/rH6v4jpVcvVnudVGwwXA4XIWjnLdnpieyzf1t5/NDSymrkbqZHkGRNSIWgPVP9jz44MjaU7hydeJIlR50tm6zvfXF4pJjEfVcioQfohuH0t+4fjMDD3pEmoXIQ0W1bM3e9J6LXqxEhuXIQ0efv3GBh7sGTaDk2DqSmbs72OovoEptL2fOX7S8/Nt/0yz5L5DNipJjaOmZN3ZzdOZHNZdTmEdMT2T+/vBpcmkYRGzk8qdrOgu0slGtnL9kvzlSGN6S+/smB971ToRjcujXT+stHnll85JlFjXy++8DwHds8OmylVHHuffiyxia6iVGnlf8t1x566tqJf63JNxkfSmf7cNHijVFyENF6jX7y7JL8g9xCEBbEOEyTg4jOX7Zf+Y/CDZRCDpXDGwPlIKJTFxTk6LMghzdmynFV5e58ZQ034bwxU44VlfFeWsFzHt6YKUchK3umqNXUykyiMFOO0QHZ/Tr/us5zhAnBTDne9TaplSgiOjWHB8NYDJTjHTdY28ZlV35fmFkJNZlYY5ocVlrsu3tAMnjudfvv51E5WOJ9b6WJ0WLqG3sH372lTzL+8YPLoeYTd+Ith5UW+awYLaZuGrN2bM9OT2Tlb5Qcnq0cO437se2IjRxbNlkHHxoLqrdTc9Uf/lbnvmuiMG3OIcPsubVvP3kNV7AdiU3lCATHoaf/WPr5c8s1rHtJkCA5jp1efeLQ8rnLdq8TiQ3my7FQqr0wUzl4fOXsJWihhvlzjlSKiv0p3JfXwPzKUexP7Z7M7Z7MHZ6tPPb7JdyDlcf8yuFy5625H+8b2TyKhwJlSZAcRDQ2lP7Bl0bGh+GHFMmSg4iGCqnvfGGoX/qBjyQTmzlH00tNGUts6BdbNlm3b83snsy9ZVChGGzeaH3lEwPf/81CCGkaRVwrx5rtXF2qnTiz9ovnlx/40fwvn19W+q78R27PTU/gRcgOxFWORux1Z/+R0sO/XlDyY99dRbzO1B4T5Khz9GTlZ88p3ILfNJS+f5fmt+gTgjlyENHTL5Vmzym8C3nfdGEwb9QRCBajDo3j0KO/W1qXXuXqz4pPf6AQZkbxxig5iOjCFfvgcYXHQvdM9aN4cBh4XJ48vFy1ZaemuYzY+37MPLwxUI4ri7VDJyry8fe8N493qT0xUA4i+tUfSvIzj0JO3LMDxcMDM+W4dG39xRmF4rF3Oo81j1bMlIOIDhwtya+JDeZTe6bw2clmjJXjwhX7pVMKxeO+nQU8ENSEsXIQ0YGjJfng0WLqY3fkwksmjpgsx6sX7b++ovDa0qd2FdImHw9lDD8YTx1RKB7jw+kP34bi8SaGy3FyrjqjcrflMx8s4Gv5LobLQYrF48aN1q5bUDzewHw5jp9ZO/2awncWPvsh3Ip7A/PlIKL9KsXj7ePWju14SIwoIXL85Z+rSm9Bfg7Fg4gSIofj0AGV4jFxY9+k3PftzUYMjW/vdQ4goiSicgA9IAdggRyABXIAFsgBWCAHYIEcgAVyABbIAVggB2CBHIAFcgAWyAFYIAdggRyABXIAFsgBWCAHYIEcgAVyABbIAVggB2CBHIAFcgAWyAFYIAdggRyABXIAFsgBWCAHYIEcgAVyABbIAVggB2CBHIAFcgAWyAFYIAdggRyABXIAFsgBWCAHYIEcgAVyABbIAVggB2CBHIAFcgAWyAFYIAdggRyABXIAFsgBWCAHYIEcgAVyABbIAVggB2CBHIAFcgAWyAFYIAdggRyABXIAFsgBWP4PUtyGhii9oqwAAAAASUVORK5CYII=">
-<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAJeklEQVR4nO2dW2wcVxnHv7M73l3vZn0NsYtSkgYa5EJbV8gBnABFBFAbVJSq5SqkIlGkPHAR4oUHXipRASqISkVIVOXy0DRQUSGEKiXqJQnlooASySahpA1JHEpIGof4suu1d7zDw1bTze58u+ecmdmdOfP/PTn2d858M+enb86cuUQMjW+nWJHP5+s/OI7DxbT5k2SMTA/hRQaIEEI7MhV0MqFTLpd7ncJ1KB19+WD/KG3OMzJ+cri02XOZg9I+RmkUVYNDtUSjfy44lnLIFI/u+6E63sFaotdb+yaW76x6iRDC54m8fQ+q/evl0zQ8kj34t6pjD3GVo1wuuzNTDv/qaHRSP+J+ttuFeYnkJmJ5WqlTP7n4PzV0jNEYrW5OPFWRzy3Gcrh0ocDq+RE1RVRTirccQc1MZcL0BjsiiuilEW85KLiTi2SY3kiHffkaxnaFELGXwyXifrhtu2CJ/63U25ogR7BrppJ++BzgMCwJpM/GHkyQgwI9uchHBjK04nq61pbrsPGfcV3n4Gi/LCG/aCEZKXyvanh22H08t2tI5aCGk0uX64dSZDTh8jdHDpKefCiNuvwpJo6KtE/bKDlIbvIhE6AXHCNFZFI1TQ6XXvlBkVdEPj0D5ZCcfMgENAXHXRHVlAyUg0LzQy++55ZoXyebKQeF7IfGYHffEu0tuq2MlYPC9EOvidswPFH8d97Y0GQ5KHw/fA6waKGbzT17a/yNaSukrbjPjIlOi55Ca7lTr1X73roMt1HDK0cd+fohGePZKmrXJjK0TzsRclBX/KBYKSKTalLkIHU//E859ZqHilJuCZKDFP2QD2vTPCKW6GWSLDlIyw//o9srS3xuN3FykLofSpEd+wlblAA3kUQ56Ho/ullCWjv0OZaBdMJh/joHR90PySUQFxH0o1+tnUcBYfzyuQwapxiK1SWrKo27lnQ5SOsUoxcfcVp3B3IQEZXLZb0SQkYowu0C5HgT7RKi1yQKtE87uRNST/RmqS7uge7J57/kkfQYlcMDPyWksWHUaolqVqgc3jSVENItBo0jEfGvCbaCytGOxhdh/FeCkJaqwtsQKkcHGksIBbcI5jls/r8nFhT1biGHFCEp0kQU5iiNOUAOBbqjSK9oUrNcLkMOZdyJSON0lWJrSasT7s+QQx/PQkIxsaT1FNb6Gjrk8EtTIaFoWyLjhAvkCIymQkIRWORoTaORjl+sgBwB03jEeyiKthCNQI4QaT3j1AlqkaNNb1wmSkCObtA0Np5fbQ92kSOQLyxCjh7gOXIdv/Ov1FsgQI6oELX/gYpw4w20AXIAFsgBWCAHYIEcgKXHVytPfHV080a/OdjrtF5zVqvOcsVZLNfmF2v/vbb+2rx95qJ99pK9WlVeXPrmvQMfnez3mVVIvPzv6td+erU72zLhUtZKk5UW2T4xkKe3jqQb/1S1nZNz1WOnVw/PVuaXar3KMKaYIEcb+iwxuS0zuS3z4MeLf/rH6v4jpVcvVnudVGwwXA4XIWjnLdnpieyzf1t5/NDSymrkbqZHkGRNSIWgPVP9jz44MjaU7hydeJIlR50tm6zvfXF4pJjEfVcioQfohuH0t+4fjMDD3pEmoXIQ0W1bM3e9J6LXqxEhuXIQ0efv3GBh7sGTaDk2DqSmbs72OovoEptL2fOX7S8/Nt/0yz5L5DNipJjaOmZN3ZzdOZHNZdTmEdMT2T+/vBpcmkYRGzk8qdrOgu0slGtnL9kvzlSGN6S+/smB971ToRjcujXT+stHnll85JlFjXy++8DwHds8OmylVHHuffiyxia6iVGnlf8t1x566tqJf63JNxkfSmf7cNHijVFyENF6jX7y7JL8g9xCEBbEOEyTg4jOX7Zf+Y/CDZRCDpXDGwPlIKJTFxTk6LMghzdmynFV5e58ZQ034bwxU44VlfFeWsFzHt6YKUchK3umqNXUykyiMFOO0QHZ/Tr/us5zhAnBTDne9TaplSgiOjWHB8NYDJTjHTdY28ZlV35fmFkJNZlYY5ocVlrsu3tAMnjudfvv51E5WOJ9b6WJ0WLqG3sH372lTzL+8YPLoeYTd+Ith5UW+awYLaZuGrN2bM9OT2Tlb5Qcnq0cO437se2IjRxbNlkHHxoLqrdTc9Uf/lbnvmuiMG3OIcPsubVvP3kNV7AdiU3lCATHoaf/WPr5c8s1rHtJkCA5jp1efeLQ8rnLdq8TiQ3my7FQqr0wUzl4fOXsJWihhvlzjlSKiv0p3JfXwPzKUexP7Z7M7Z7MHZ6tPPb7JdyDlcf8yuFy5625H+8b2TyKhwJlSZAcRDQ2lP7Bl0bGh+GHFMmSg4iGCqnvfGGoX/qBjyQTmzlH00tNGUts6BdbNlm3b83snsy9ZVChGGzeaH3lEwPf/81CCGkaRVwrx5rtXF2qnTiz9ovnlx/40fwvn19W+q78R27PTU/gRcgOxFWORux1Z/+R0sO/XlDyY99dRbzO1B4T5Khz9GTlZ88p3ILfNJS+f5fmt+gTgjlyENHTL5Vmzym8C3nfdGEwb9QRCBajDo3j0KO/W1qXXuXqz4pPf6AQZkbxxig5iOjCFfvgcYXHQvdM9aN4cBh4XJ48vFy1ZaemuYzY+37MPLwxUI4ri7VDJyry8fe8N493qT0xUA4i+tUfSvIzj0JO3LMDxcMDM+W4dG39xRmF4rF3Oo81j1bMlIOIDhwtya+JDeZTe6bw2clmjJXjwhX7pVMKxeO+nQU8ENSEsXIQ0YGjJfng0WLqY3fkwksmjpgsx6sX7b++ovDa0qd2FdImHw9lDD8YTx1RKB7jw+kP34bi8SaGy3FyrjqjcrflMx8s4Gv5LobLQYrF48aN1q5bUDzewHw5jp9ZO/2awncWPvsh3Ip7A/PlIKL9KsXj7ePWju14SIwoIXL85Z+rSm9Bfg7Fg4gSIofj0AGV4jFxY9+k3PftzUYMjW/vdQ4goiSicgA9IAdggRyABXIAFsgBWCAHYIEcgAVyABbIAVggB2CBHIAFcgAWyAFYIAdggRyABXIAFsgBWCAHYIEcgAVyABbIAVggB2CBHIAFcgAWyAFYIAdggRyABXIAFsgBWCAHYIEcgAVyABbIAVggB2CBHIAFcgAWyAFYIAdggRyABXIAFsgBWCAHYIEcgAVyABbIAVggB2CBHIAFcgAWyAFYIAdggRyABXIAFsgBWCAHYIEcgAVyABbIAVggB2CBHIAFcgAWyAFYIAdggRyABXIAFsgBWP4PUtyGhii9oqwAAAAASUVORK5CYII=">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>xTool F2 – Calculadora Láser</title>
 <style>
-  :root{
-    --ink:#101826;
-    --paper:#f2f4f7;
-    --card:#ffffff;
-    --line:#dfe3e9;
-    --muted:#64748b;
-    --accent:#c99a3d;
-    --accent-dark:#a67c2e;
-    --accent-soft:#f6ead0;
-    --teal:#2b6777;
-    --teal-dark:#1d4a56;
-    --green:#2f855a;
-    --red:#c0392b;
-    --shadow: 0 1px 2px rgba(16,24,38,0.05), 0 10px 26px rgba(16,24,38,0.08);
-  }
-  *{box-sizing:border-box;}
-  html,body{margin:0;padding:0;}
-  body{
-    background:var(--paper);
-    color:var(--ink);
-    font-family:'Inter',sans-serif;
-    -webkit-font-smoothing:antialiased;
-    min-height:100vh;
-  }
-  #app{
-    max-width:480px; margin:0 auto; min-height:100vh;
-    display:flex; flex-direction:column; position:relative;
-    background:var(--paper);
-  }
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=DM+Mono:wght@400;500&display=swap');
 
-  /* ---- header ---- */
-  .topbar{
-    padding:22px 20px 18px;
-    padding-top:calc(22px + env(safe-area-inset-top));
-    background:linear-gradient(155deg, var(--ink) 0%, #1b2a3d 100%);
-    color:#fff; position:relative; overflow:hidden;
-  }
-  .topbar::after{
-    content:""; position:absolute; right:-40px; top:-40px;
-    width:160px; height:160px; border-radius:50%;
-    background:radial-gradient(circle, rgba(201,154,61,0.18) 0%, transparent 70%);
-  }
-  .brand-row{ display:flex; align-items:center; justify-content:space-between; position:relative; z-index:1; }
-  .brand{ display:flex; align-items:center; gap:10px; }
-  .brand-mark{
-    width:34px; height:34px; border-radius:9px;
-    background:var(--accent); color:var(--ink);
-    display:flex; align-items:center; justify-content:center;
-    font-family:'Sora',sans-serif; font-weight:800; font-size:15px;
-  }
-  .brand-name{ font-family:'Sora',sans-serif; font-weight:700; font-size:16.5px; letter-spacing:.01em; }
-  .brand-sub{ font-size:10.5px; color:#9aa7ba; font-family:'IBM Plex Mono',monospace; letter-spacing:.06em; text-transform:uppercase; }
-  .header-date{ text-align:right; }
-  .header-date .d1{ font-family:'Sora',sans-serif; font-weight:700; font-size:15px; }
-  .header-date .d2{ font-size:11px; color:#9aa7ba; text-transform:capitalize; }
+:root {
+  --bg: #0f1117;
+  --surface: #1a1d27;
+  --surface2: #222536;
+  --border: #2e3147;
+  --accent: #e94560;
+  --accent2: #4f8ef7;
+  --accent3: #22c55e;
+  --gold: #f59e0b;
+  --text: #e8eaf0;
+  --text2: #8b90a8;
+  --text3: #4d5275;
+  --blue-laser: #1d4ed8;
+  --blue-laser-bg: #1e2d5a;
+  --ir-laser: #991b1b;
+  --ir-laser-bg: #3b1111;
+  --both-laser: #6b21a8;
+  --both-laser-bg: #2e1a4a;
+  --radius: 12px;
+  --radius-sm: 8px;
+}
 
-  .kpi-strip{ display:flex; gap:10px; margin-top:18px; position:relative; z-index:1; }
-  .kpi{ flex:1; background:rgba(255,255,255,0.06); border:1px solid rgba(255,255,255,0.1); border-radius:10px; padding:10px 12px; }
-  .kpi .lbl{ font-family:'IBM Plex Mono',monospace; font-size:9.5px; color:#9aa7ba; text-transform:uppercase; letter-spacing:.05em; margin-bottom:3px; }
-  .kpi .val{ font-family:'Sora',sans-serif; font-weight:700; font-size:17px; color:var(--accent); }
+* { box-sizing: border-box; margin: 0; padding: 0; }
 
-  /* ---- content ---- */
-  .content{ flex:1; padding:18px 18px 104px; overflow-y:auto; }
-  .section-head{ display:flex; align-items:center; justify-content:space-between; margin:22px 0 12px; }
-  .section-head:first-child{ margin-top:0; }
-  .section-head h2{
-    font-family:'Sora',sans-serif; font-weight:700; font-size:15px;
-    color:var(--ink); margin:0; display:flex; align-items:center; gap:8px;
-  }
-  .section-head h2 .num{
-    font-family:'IBM Plex Mono',monospace; font-size:10.5px; color:var(--accent-dark);
-    background:var(--accent-soft); padding:2px 7px; border-radius:4px; font-weight:600;
-  }
-  .section-note{ font-size:11.5px; color:var(--muted); }
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  font-size: 14px;
+  line-height: 1.5;
+}
 
-  .card{ background:var(--card); border:1px solid var(--line); border-radius:14px; box-shadow:var(--shadow); padding:16px; }
-  .quickadd{ margin-bottom:18px; }
+/* ── NAV – desktop ── */
+.nav {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  height: 52px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+.nav::-webkit-scrollbar { display: none; }
+.nav-logo {
+  font-weight: 700;
+  font-size: 14px;
+  color: var(--accent);
+  letter-spacing: -0.3px;
+  margin-right: 20px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.nav-logo span { color: var(--text2); font-weight: 400; }
+.tabs { display: flex; gap: 2px; flex: 1; }
+.tab {
+  padding: 0 14px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text2);
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  transition: all .15s;
+  white-space: nowrap;
+  flex-shrink: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+.tab:hover { color: var(--text); }
+.tab.active { color: var(--accent); border-bottom-color: var(--accent); }
+.tab-icon { font-size: 15px; }
+.tab-label { display: inline; }
 
-  /* ---- wheel time picker (replaces native time input) ---- */
-  .wheel-block{ display:flex; flex-direction:column; align-items:center; gap:6px; }
-  .wheel-block .wb-label{
-    font-family:'IBM Plex Mono',monospace; font-size:10px; color:var(--muted);
-    text-transform:uppercase; letter-spacing:.06em;
-  }
-  .wheel-group{ display:flex; align-items:center; justify-content:center; gap:4px; position:relative; }
-  .wheel-col{
-    width:52px; height:132px; overflow-y:scroll; scroll-snap-type:y mandatory;
-    -webkit-overflow-scrolling:touch; scrollbar-width:none; position:relative;
-  }
-  .wheel-col::-webkit-scrollbar{ display:none; }
-  .wheel-track{ padding:48px 0; }
-  .wheel-item{
-    height:36px; display:flex; align-items:center; justify-content:center;
-    font-family:'IBM Plex Mono',monospace; font-size:15px; color:#b7bfcb;
-    scroll-snap-align:center; user-select:none; transition:color .12s, font-weight .12s;
-  }
-  .wheel-item.wi-active{ color:var(--ink); font-weight:700; font-size:17px; }
-  .wheel-sep{ font-family:'Sora',sans-serif; font-weight:800; font-size:18px; color:var(--muted); }
-  .wheel-highlight{
-    position:absolute; left:0; right:0; top:50%; transform:translateY(-50%); height:36px;
-    border-top:1.5px solid var(--accent); border-bottom:1.5px solid var(--accent);
-    pointer-events:none; background:rgba(201,154,61,0.07); border-radius:6px; z-index:2;
-  }
-  .wheel-fade-top, .wheel-fade-bottom{
-    position:absolute; left:0; right:0; height:48px; pointer-events:none; z-index:3;
-  }
-  .wheel-fade-top{ top:0; background:linear-gradient(to bottom, var(--card), transparent); }
-  .wheel-fade-bottom{ bottom:0; background:linear-gradient(to top, var(--card), transparent); }
+/* ── LAYOUT ── */
+.container { max-width: 1200px; margin: 0 auto; padding: 16px 12px; }
 
-  .qa-context{ display:flex; align-items:center; justify-content:center; gap:14px; margin-bottom:14px; }
-  .qa-from-chip{
-    font-family:'IBM Plex Mono',monospace; font-size:11px; color:var(--muted);
-    background:var(--paper); border:1px solid var(--line); border-radius:8px; padding:8px 12px; text-align:center;
-  }
-  .qa-from-chip strong{ display:block; color:var(--ink); font-size:15px; font-family:'Sora',sans-serif; margin-top:1px; }
-  .qa-context-arrow{ color:var(--line); font-size:18px; }
-  .qa-hint{
-    font-family:'IBM Plex Mono',monospace; font-size:10px; color:var(--muted);
-    text-transform:uppercase; letter-spacing:.06em; margin:14px 0 9px; text-align:center;
-  }
-  .qa-grid{ display:flex; flex-wrap:wrap; gap:8px; }
-  .qa-chip{
-    font-size:12.5px; font-weight:600; padding:8px 12px; border-radius:8px;
-    border:1.5px solid var(--line); background:var(--paper); cursor:pointer;
-    display:flex; align-items:center; gap:7px; -webkit-tap-highlight-color:transparent;
-  }
-  .qa-chip:active{ transform:scale(0.96); }
-  .qa-chip .dot{ width:9px;height:9px;border-radius:3px;flex-shrink:0; }
-  .qa-chip.break{ border-style:dashed; }
-  .qa-chip.running{ border-color:var(--accent); background:var(--accent-soft); }
+/* ── SECTIONS ── */
+.section { display: none; }
+.section.active { display: block; }
 
-  .session-live{ display:flex; align-items:center; gap:12px; margin-bottom:14px; }
-  .session-dot{ width:14px;height:14px; border-radius:4px; flex-shrink:0; box-shadow:0 0 0 4px rgba(0,0,0,0.04); }
-  .session-info{ flex:1; min-width:0; }
-  .session-task-name{ font-family:'Sora',sans-serif; font-weight:700; font-size:15px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-  .session-since{ font-family:'IBM Plex Mono',monospace; font-size:11px; color:var(--muted); margin-top:1px; }
-  .session-elapsed{ font-family:'IBM Plex Mono',monospace; font-weight:700; font-size:19px; color:var(--accent-dark); white-space:nowrap; }
-  .btn-stop{
-    width:100%; background:var(--red); color:#fff; border:none; border-radius:9px;
-    padding:12px; font-weight:700; font-size:14px; cursor:pointer; font-family:'Sora',sans-serif;
-    margin-bottom:4px;
-  }
-  .btn-stop:active{ opacity:0.88; }
+/* ── CARDS ── */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px;
+  margin-bottom: 12px;
+}
+.card-title {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text2);
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.card-title::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
 
-  .date-nav{ display:flex; align-items:center; gap:10px; margin-bottom:14px; }
-  .date-nav button{ background:var(--card); border:1px solid var(--line); border-radius:8px; width:36px;height:36px; font-size:15px; cursor:pointer; color:var(--teal-dark); }
-  .date-nav .date-display{ flex:1; text-align:center; background:var(--card); border:1px solid var(--line); border-radius:8px; padding:8px 10px; }
-  .date-nav .date-display strong{ display:block; font-family:'Sora',sans-serif; font-size:13.5px; text-transform:capitalize; font-weight:700; }
-  .date-nav .date-display span{ font-family:'IBM Plex Mono',monospace; font-size:11px; color:var(--muted); }
+/* ── GRID ── */
+.grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; }
+.grid-4 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+@media(max-width:600px) {
+  .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .grid-3.force-col { grid-template-columns: 1fr; }
+}
+@media(max-width:420px) {
+  .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; gap: 10px; }
+}
 
-  .day-extra-banner{
-    display:flex; align-items:center; gap:8px; background:var(--card); border:1px solid var(--line);
-    border-radius:10px; padding:9px 12px; margin-bottom:16px; flex-wrap:wrap;
-  }
-  .day-extra-banner .deb-lbl{ font-family:'IBM Plex Mono',monospace; font-size:10.5px; color:var(--muted); }
-  .day-extra-banner .deb-worked{ font-family:'Sora',sans-serif; font-weight:700; font-size:14px; margin-left:auto; }
-  .extra-badge{ font-family:'IBM Plex Mono',monospace; font-size:10.5px; font-weight:700; padding:3px 8px; border-radius:6px; white-space:nowrap; }
-  .extra-badge.up{ color:var(--green); background:rgba(47,133,90,0.1); }
-  .extra-badge.down{ color:var(--red); background:rgba(192,57,43,0.1); }
-  .extra-badge.neutral{ color:var(--muted); background:var(--paper); }
+/* ── FORM FIELDS ── */
+.field { display: flex; flex-direction: column; gap: 5px; }
+.field label {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text2);
+}
+.field input, .field select, .field textarea {
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 16px; /* 16px prevents iOS zoom on focus */
+  padding: 10px 12px;
+  transition: border-color .15s;
+  outline: none;
+  width: 100%;
+  -webkit-appearance: none;
+  appearance: none;
+}
+.field select {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%238b90a8' d='M6 8L1 3h10z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  padding-right: 30px;
+}
+.field input:focus, .field select:focus, .field textarea:focus {
+  border-color: var(--accent2);
+}
+.field input[readonly] {
+  background: var(--bg);
+  color: var(--text2);
+  cursor: default;
+}
+.field select option { background: var(--surface2); }
 
-  .log-table{ border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--card); box-shadow:var(--shadow); }
-  .log-head{
-    display:grid; grid-template-columns:64px 1fr 56px 22px; padding:9px 12px; background:var(--paper);
-    border-bottom:1px solid var(--line); font-family:'IBM Plex Mono',monospace; font-size:9.5px;
-    color:var(--muted); text-transform:uppercase; letter-spacing:.04em;
-  }
-  .log-row{ display:grid; grid-template-columns:64px 1fr 56px 22px; align-items:center; padding:10px 12px; border-bottom:1px solid var(--line); cursor:pointer; }
-  .log-row:last-child{ border-bottom:none; }
-  .log-row:hover{ background:#fafbfc; }
-  .log-time{ font-family:'IBM Plex Mono',monospace; font-size:11px; color:var(--muted); line-height:1.3; }
-  .log-task{ display:flex; align-items:center; gap:8px; min-width:0; }
-  .log-task .dot{ width:9px;height:9px;border-radius:3px;flex-shrink:0; }
-  .log-task .name{ font-size:13.5px; font-weight:600; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-  .log-dur{ font-family:'IBM Plex Mono',monospace; font-size:12px; font-weight:600; color:var(--teal-dark); text-align:right; }
-  .log-chevron{ color:var(--line); text-align:right; font-size:13px; }
+/* ── LASER BADGE ── */
+.laser-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 9px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+}
+.laser-badge.azul { background: var(--blue-laser-bg); color: #60a5fa; }
+.laser-badge.ir   { background: var(--ir-laser-bg);   color: #f87171; }
+.laser-badge.ambos{ background: var(--both-laser-bg);  color: #c084fc; }
+.laser-badge.none { background: #1c1c1c; color: #6b7280; }
 
-  .day-block{ margin-bottom:16px; }
-  .day-block-head{ display:flex; justify-content:space-between; align-items:baseline; margin-bottom:8px; padding:0 2px; }
-  .day-block-head .d{ font-family:'Sora',sans-serif; font-weight:700; font-size:13px; text-transform:capitalize; }
-  .day-block-head .h{ font-family:'IBM Plex Mono',monospace; font-size:11.5px; color:var(--muted); }
+/* ── SUGGESTED ── */
+.suggested-box {
+  background: linear-gradient(135deg, #1a2744 0%, #1a1e2e 100%);
+  border: 1px solid #2e4080;
+  border-radius: var(--radius-sm);
+  padding: 10px 14px;
+  font-size: 12px;
+  color: #7dd3fc;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.suggested-box span { font-weight: 600; color: #e0f2fe; }
 
-  .empty-state{ text-align:center; padding:40px 18px; color:var(--muted); font-size:13px; background:var(--card); border:1px dashed var(--line); border-radius:14px; }
-  .empty-state .big{ font-family:'Sora',sans-serif; font-weight:700; font-size:15.5px; color:var(--ink); margin-bottom:6px; }
+/* ── PRICE DISPLAY ── */
+.price-total {
+  background: linear-gradient(135deg, #1c0a0f 0%, #2d0e18 100%);
+  border: 1px solid #5c1a28;
+  border-radius: var(--radius);
+  padding: 20px 16px;
+  text-align: center;
+}
+.price-total .label { font-size: 12px; color: var(--text2); margin-bottom: 6px; }
+.price-total .amount {
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--accent);
+  font-family: 'DM Mono', monospace;
+  letter-spacing: -1px;
+}
+.price-total .per-unit { font-size: 12px; color: var(--text2); margin-top: 4px; }
 
-  .donut-card{ display:flex; align-items:center; gap:18px; margin-bottom:18px; }
-  .donut{ width:104px; height:104px; border-radius:50%; flex-shrink:0; position:relative; }
-  .donut .hole{ position:absolute; inset:14px; background:var(--card); border-radius:50%; display:flex; flex-direction:column; align-items:center; justify-content:center; }
-  .donut .hole .n{ font-family:'Sora',sans-serif; font-weight:800; font-size:17px; color:var(--ink); }
-  .donut .hole .u{ font-family:'IBM Plex Mono',monospace; font-size:8.5px; color:var(--muted); text-transform:uppercase; }
-  .donut-meta{ flex:1; }
-  .donut-meta .row{ display:flex; justify-content:space-between; font-size:12px; color:var(--muted); margin-bottom:4px; }
-  .donut-meta .row strong{ color:var(--ink); font-family:'IBM Plex Mono',monospace; font-size:13px; }
+.price-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 13px;
+  gap: 8px;
+}
+.price-row:last-child { border-bottom: none; }
+.price-row .pname { color: var(--text2); flex: 1; min-width: 0; }
+.price-row .pval  { font-family: 'DM Mono', monospace; font-weight: 600; color: var(--text); white-space: nowrap; }
+.price-row.subtotal .pval { color: var(--accent2); }
+.price-row.total-row .pval { color: var(--accent3); font-size: 15px; }
 
-  .stat-row{ background:var(--card); border:1px solid var(--line); border-radius:11px; padding:11px 13px; margin-bottom:8px; }
-  .stat-row .top{ display:flex;justify-content:space-between;align-items:center; margin-bottom:7px; }
-  .stat-row .name{ font-weight:600;font-size:13.5px; display:flex;align-items:center;gap:8px; }
-  .rank-badge{
-    width:19px;height:19px; border-radius:5px; background:var(--paper); border:1px solid var(--line);
-    display:flex; align-items:center; justify-content:center; font-family:'IBM Plex Mono',monospace;
-    font-size:10.5px; font-weight:700; color:var(--muted); flex-shrink:0;
-  }
-  .stats-kpi-grid{ display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-bottom:16px; }
-  .stats-kpi-card{ background:var(--card); border:1px solid var(--line); border-radius:11px; padding:12px 13px; }
-  .stats-kpi-card .lbl{ font-family:'IBM Plex Mono',monospace; font-size:9.5px; color:var(--muted); text-transform:uppercase; letter-spacing:.05em; margin-bottom:4px; }
-  .stats-kpi-card .val{ font-family:'Sora',sans-serif; font-weight:800; font-size:19px; color:var(--ink); }
-  .kpi-delta{ font-family:'IBM Plex Mono',monospace; font-size:10.5px; margin-top:4px; }
-  .kpi-delta.up{ color:var(--green); }
-  .kpi-delta.down{ color:var(--red); }
-  .kpi-delta.neutral{ color:var(--muted); }
-  .stat-row .name .dot{ width:9px;height:9px;border-radius:3px;flex-shrink:0; }
-  .stat-row .figures{ font-family:'IBM Plex Mono',monospace; font-size:11px; color:var(--muted); text-align:right; }
-  .stat-row .figures b{ color:var(--ink); }
-  .stat-row .bar-bg{ height:6px; background:var(--paper); border-radius:3px; overflow:hidden; }
-  .stat-row .bar-fill{ height:100%; border-radius:3px; }
+/* ── BUTTONS ── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 11px 16px;
+  border-radius: var(--radius-sm);
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: all .15s;
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+  min-height: 44px; /* iOS min tap target */
+}
+.btn-primary { background: var(--accent); color: #fff; }
+.btn-primary:active { background: #c93050; }
+.btn-success { background: #166534; color: #bbf7d0; border: 1px solid #166534; }
+.btn-success:active { background: #14532d; }
+.btn-blue { background: #1d3a8a; color: #bfdbfe; border: 1px solid #2d4fb5; }
+.btn-blue:active { background: #1e3a8a; }
+.btn-ghost { background: var(--surface2); color: var(--text2); border: 1px solid var(--border); }
+.btn-ghost:active { color: var(--text); }
+.btn-danger { background: #7f1d1d; color: #fca5a5; border: 1px solid #991b1b; }
+.btn-danger:active { background: #6b1d1d; }
+.btn-row { display: flex; gap: 8px; flex-wrap: wrap; }
+@media(max-width:600px) {
+  .btn-row { flex-direction: column; }
+  .btn-row .btn { width: 100%; }
+}
 
-  .month-scroller{ display:flex; gap:6px; overflow-x:auto; padding-bottom:6px; margin-bottom:16px; scrollbar-width:none; }
-  .month-scroller::-webkit-scrollbar{ display:none; }
-  .chip{ font-family:'IBM Plex Mono',monospace; font-size:11.5px; padding:7px 13px; border-radius:7px; border:1px solid var(--line); background:var(--card); white-space:nowrap; cursor:pointer; flex-shrink:0; font-weight:500; }
-  .chip.active{ background:var(--ink); color:var(--accent); border-color:var(--ink); }
+/* ── TABLE ── */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+.data-table th {
+  text-align: left;
+  padding: 8px 12px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--text3);
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  border-bottom: 1px solid var(--border);
+}
+.data-table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--border);
+  vertical-align: middle;
+}
+.data-table tr:last-child td { border-bottom: none; }
+.data-table tr:hover td { background: var(--surface2); }
+.data-table .mono { font-family: 'DM Mono', monospace; }
+.data-table .badge-emitida {
+  background: #14532d; color: #86efac;
+  padding: 2px 8px; border-radius: 20px;
+  font-size: 11px; font-weight: 600;
+}
+.data-table .badge-pendiente {
+  background: #422006; color: #fcd34d;
+  padding: 2px 8px; border-radius: 20px;
+  font-size: 11px; font-weight: 600;
+}
 
-  .task-row{ display:flex;align-items:center;gap:10px; background:var(--card); border:1px solid var(--line); border-radius:11px; padding:10px 12px; margin-bottom:8px; }
-  .task-row .dot{ width:14px;height:14px;border-radius:4px;flex-shrink:0;cursor:pointer; }
-  .task-row .tname{ flex:1;font-size:13.5px;font-weight:600; }
-  details.fest-details > summary{ font-family:'Sora',sans-serif; font-weight:700; font-size:13.5px; cursor:pointer; list-style:none; display:flex; align-items:center; gap:8px; }
-  details.fest-details > summary::-webkit-details-marker{ display:none; }
-  details.fest-details > summary::after{ content:'›'; margin-left:auto; color:var(--muted); transform:rotate(90deg); transition:transform .15s; }
-  details.fest-details[open] > summary::after{ transform:rotate(-90deg); }
-  .num-pill{ font-family:'IBM Plex Mono',monospace; font-size:10.5px; color:var(--accent-dark); background:var(--accent-soft); padding:2px 7px; border-radius:4px; font-weight:600; }
-  .letter-group{ margin-bottom:6px; }
-  .letter-header{
-    font-family:'IBM Plex Mono',monospace; font-size:11px; font-weight:700; color:var(--accent-dark);
-    background:var(--accent-soft); padding:3px 10px; border-radius:5px; display:inline-block;
-    margin:10px 0 6px;
-  }
-  .task-row .break-badge{ font-family:'IBM Plex Mono',monospace; font-size:9px; color:var(--muted); border:1px solid var(--line); padding:2px 6px; border-radius:4px; }
-  .icon-btn{ background:none;border:none;cursor:pointer; color:var(--muted);font-size:15px;padding:3px 5px; }
-  .icon-btn:hover{ color:var(--red); }
-  .add-task-form{ display:flex;gap:8px;margin:6px 0 6px; }
-  .add-task-form input{ flex:1; }
-  .add-task-form button{ background:var(--ink); color:var(--accent);border:none;border-radius:8px; padding:0 16px;font-weight:700;font-size:13px;cursor:pointer; }
+/* ── ALERT ── */
+.alert {
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  margin-bottom: 14px;
+}
+.alert-warn { background: #422006; border: 1px solid #78350f; color: #fcd34d; }
+.alert-danger { background: #450a0a; border: 1px solid #991b1b; color: #fca5a5; }
+.alert-info { background: #0c2056; border: 1px solid #1d4ed8; color: #93c5fd; }
+.alert-success { background: #052e16; border: 1px solid #166534; color: #86efac; }
 
-  input[type=text], input[type=date], input[type=month], input[type=number], select{
-    font-family:'Inter',sans-serif; font-size:14px; padding:10px 11px; border-radius:8px;
-    border:1px solid var(--line); background:#fff; color:var(--ink); width:100%;
-  }
-  label.field-label{ font-family:'IBM Plex Mono',monospace; font-size:10px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); display:block; margin-bottom:5px; }
+/* ── DIVIDER ── */
+.divider { height: 1px; background: var(--border); margin: 20px 0; }
 
-  .report-option{ display:flex; align-items:center; gap:12px; background:var(--card); border:1px solid var(--line); border-radius:11px; padding:12px 14px; margin-bottom:10px; cursor:pointer; }
-  .report-option .ic{ width:38px;height:38px; border-radius:9px; background:var(--paper); display:flex; align-items:center; justify-content:center; font-size:17px; flex-shrink:0; }
-  .report-option .txt{ flex:1; }
-  .report-option .t{ font-family:'Sora',sans-serif; font-weight:700; font-size:13.5px; }
-  .report-option .d{ font-size:11.5px; color:var(--muted); margin-top:1px; }
-  .report-option.selected{ border-color:var(--ink); box-shadow:0 0 0 2px rgba(16,24,38,0.06); }
-  .report-option.selected .ic{ background:var(--accent-soft); color:var(--accent-dark); }
-  .report-actions{ display:flex; gap:10px; margin-top:18px; }
-  .btn-report-primary{ flex:1; background:var(--ink); color:var(--accent); border:none; border-radius:10px; padding:14px; font-weight:700; font-size:14px; cursor:pointer; font-family:'Sora',sans-serif; display:flex; align-items:center; justify-content:center; gap:8px; }
-  .btn-report-secondary{ background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 16px; font-weight:600; font-size:14px; cursor:pointer; color:var(--ink); display:flex; align-items:center; gap:8px; }
+/* ── INVOICE ── */
+.invoice-preview {
+  background: #fff;
+  color: #111;
+  border-radius: var(--radius);
+  overflow: hidden;
+  font-size: 13px;
+}
+.inv-header { background: #1a1d27; padding: 20px 20px; display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap; }
+.inv-company { font-size: 16px; font-weight: 700; color: #e94560; }
+.inv-company-sub { font-size: 11px; color: #8b90a8; margin-top: 4px; line-height: 1.6; }
+.inv-title { font-size: 28px; font-weight: 700; color: #e8eaf0; text-align: right; }
+.inv-meta { font-size: 11px; color: #8b90a8; text-align: right; margin-top: 4px; line-height: 1.8; }
+.inv-meta b { color: #e94560; }
+.inv-body { padding: 20px; background: #fff; }
+.inv-client-label { font-size: 10px; font-weight: 700; color: #aaa; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 4px; }
+.inv-client-name { font-size: 16px; font-weight: 700; color: #111; }
+.inv-client-sub { font-size: 12px; color: #777; }
+.inv-table { width: 100%; border-collapse: collapse; margin-top: 16px; }
+.inv-table th {
+  background: #1a1d27; color: #e8eaf0;
+  padding: 8px 10px; font-size: 10px;
+  text-transform: uppercase; letter-spacing: 0.6px;
+  text-align: center;
+}
+.inv-table th:first-child { text-align: left; }
+.inv-table td {
+  padding: 9px 10px;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 12px;
+  text-align: center;
+  color: #374151;
+}
+.inv-table td:first-child { text-align: left; font-weight: 500; color: #111; }
+.inv-table .detail-row td { font-size: 10px; color: #999; padding-top: 2px; padding-bottom: 6px; }
+.inv-table .grab-row td { background: #eff6ff; }
+.inv-table .obj-row td { background: #fffbeb; }
+.inv-totals { margin-top: 14px; display: flex; justify-content: flex-end; }
+.inv-totals-box { width: 260px; max-width: 100%; }
+.inv-total-row {
+  display: flex; justify-content: space-between;
+  padding: 6px 0; font-size: 12px;
+  border-bottom: 1px solid #e5e7eb; color: #374151;
+}
+.inv-total-row:last-child { border-bottom: none; }
+.inv-total-row.final {
+  background: #e94560; color: #fff; font-weight: 700;
+  font-size: 15px; padding: 10px 12px; border-radius: 8px;
+  margin-top: 4px; border-bottom: none;
+}
+.inv-footer { background: #1a1d27; padding: 12px 20px; text-align: center; font-size: 10px; color: #4d5275; }
 
-  .fab{ position:absolute; right:20px; bottom:88px; width:48px;height:48px; border-radius:12px; background:var(--card); color:var(--teal-dark); border:1px solid var(--line); font-size:18px; cursor:pointer; box-shadow:var(--shadow); display:flex;align-items:center;justify-content:center; z-index:20; }
-  .fab:active{ transform:scale(0.94); }
+/* ── NOTIFICATION ── */
+.notif {
+  position: fixed;
+  bottom: 20px; right: 12px; left: 12px;
+  background: var(--surface);
+  border: 1px solid var(--accent3);
+  border-radius: var(--radius);
+  padding: 14px 18px;
+  font-size: 13px;
+  color: var(--accent3);
+  font-weight: 600;
+  z-index: 999;
+  transform: translateY(120px);
+  opacity: 0;
+  transition: all .3s cubic-bezier(0.34, 1.56, 0.64, 1);
+  text-align: center;
+}
+.notif.show { transform: translateY(0); opacity: 1; }
 
-  .tabbar{ position:sticky; bottom:0; left:0;right:0; background:var(--card); border-top:1px solid var(--line); display:flex; z-index:10; padding-bottom:env(safe-area-inset-bottom); }
-  .tab-btn{ flex:1; background:none; border:none; padding:9px 2px 11px; display:flex;flex-direction:column;align-items:center;gap:3px; cursor:pointer; color:var(--muted); font-family:'Inter',sans-serif; font-size:9.5px; font-weight:600; letter-spacing:.01em; }
-  .tab-btn .ic{ font-size:17px; }
-  .tab-btn.active{ color:var(--teal-dark); }
-  .tab-btn.active .ic{ color:var(--accent-dark); }
+/* ── WORK BLOCK ── */
+.work-block {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  margin-bottom: 12px;
+}
+.work-block-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 14px;
+  cursor: pointer;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  min-height: 50px;
+}
+.work-block-header:active { background: var(--surface2); }
+.work-block-title { font-size: 13px; font-weight: 600; }
+.work-block-body { padding: 14px; border-top: 1px solid var(--border); }
+.work-toggle { width: 40px; height: 24px; background: var(--border); border-radius: 12px; position: relative; cursor: pointer; transition: background .2s; flex-shrink: 0; }
+.work-toggle.on { background: var(--accent3); }
+.work-toggle::after { content: ''; position: absolute; width: 18px; height: 18px; background: #fff; border-radius: 50%; top: 3px; left: 3px; transition: transform .2s; box-shadow: 0 1px 3px rgba(0,0,0,.3); }
+.work-toggle.on::after { transform: translateX(16px); }
 
-  .sheet-overlay{ position:fixed;inset:0; background:rgba(16,24,38,0.55); display:none; align-items:flex-end; justify-content:center; z-index:50; }
-  .sheet-overlay.open{ display:flex; }
-  .sheet{ background:var(--paper); width:100%; max-width:480px; border-radius:20px 20px 0 0; padding:18px 18px 24px; max-height:88vh; overflow-y:auto; animation:slideUp .22s ease-out; }
-  @keyframes slideUp{ from{transform:translateY(30px);opacity:0;} to{transform:translateY(0);opacity:1;} }
-  .sheet-handle{ width:38px;height:4px;background:var(--line); border-radius:2px;margin:0 auto 14px; }
-  .sheet h3{ font-family:'Sora',sans-serif; font-weight:700; font-size:16px; margin:0 0 16px; }
-  .form-field{ margin-bottom:16px; }
-  .wheel-pair{ display:flex; gap:14px; justify-content:center; margin-bottom:16px; }
-  .sheet-actions{ display:flex; gap:10px; margin-top:6px; }
-  .btn-primary{ flex:1; background:var(--ink); color:var(--accent); border:none; border-radius:9px; padding:13px; font-weight:700; font-size:14px; cursor:pointer; font-family:'Sora',sans-serif; }
-  .btn-danger{ background:none; border:1px solid var(--red); color:var(--red); border-radius:9px; padding:13px 16px; font-weight:600; font-size:14px; cursor:pointer; }
-  .btn-secondary{ background:none; border:1px solid var(--line); border-radius:9px; padding:13px 16px; font-weight:600; font-size:14px; cursor:pointer; color:var(--muted); }
-  .quick-tasks{ display:flex;flex-wrap:wrap;gap:7px;margin-bottom:6px; }
-  .quick-task-btn{ font-size:12px; padding:7px 11px; border-radius:8px; border:1.5px solid var(--line); background:#fff; cursor:pointer; display:flex;align-items:center;gap:6px; }
-  .quick-task-btn.sel{ border-color:var(--ink);background:var(--ink);color:var(--accent); }
-  .quick-task-btn .dot{ width:8px;height:8px;border-radius:3px; }
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
 
-  .toast{ position:fixed; top:16px;left:50%; transform:translateX(-50%); background:var(--ink); color:#fff; padding:10px 18px; border-radius:8px; font-size:13px; z-index:100; opacity:0; pointer-events:none; transition:opacity .25s; }
-  .toast.show{ opacity:1; }
-  .loading-screen{ display:flex;align-items:center;justify-content:center; height:100vh; font-family:'IBM Plex Mono',monospace; color:var(--muted); font-size:13px; }
+/* ── BOTTOM NAV (mobile only) ── */
+.bottom-nav {
+  display: none;
+  position: fixed;
+  bottom: 0; left: 0; right: 0;
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  z-index: 200;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+.btab {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 4px;
+  font-size: 10px;
+  color: var(--text2);
+  cursor: pointer;
+  gap: 3px;
+  min-height: 54px;
+  -webkit-tap-highlight-color: transparent;
+  transition: color .15s;
+}
+.btab span:first-child { font-size: 20px; }
+.btab.active { color: var(--accent); }
+.btab:active { opacity: 0.7; }
+@media(max-width:640px) {
+  #top-nav { display: none; }
+  .bottom-nav { display: flex; }
+  body { padding-bottom: calc(54px + env(safe-area-inset-bottom)); }
+}
 
-  #printReport{ display:none; }
-  @media print{
-    body *{ visibility:hidden; }
-    #printReport, #printReport *{ visibility:visible; }
-    #printReport{ display:block !important; position:absolute; left:0; top:0; width:100%; }
-    .sheet-overlay, .toast, .fab, .tabbar{ display:none !important; }
-  }
-  .pr-header{ display:flex; justify-content:space-between; align-items:flex-end; border-bottom:3px solid #101826; padding-bottom:14px; margin-bottom:20px; font-family:'Inter',sans-serif;}
-  .pr-title{ font-family:'Sora',sans-serif; font-weight:800; font-size:22px; color:#101826; }
-  .pr-sub{ font-size:12px; color:#64748b; margin-top:3px; }
-  .pr-meta{ text-align:right; font-size:11px; color:#64748b; font-family:'IBM Plex Mono',monospace; }
-  .pr-section-title{ font-family:'Sora',sans-serif; font-weight:700; font-size:14px; margin:22px 0 10px; color:#101826; }
-  table.pr-table{ width:100%; border-collapse:collapse; font-size:12px; font-family:'Inter',sans-serif; }
-  table.pr-table th{ text-align:left; background:#101826; color:#fff; padding:7px 10px; font-family:'IBM Plex Mono',monospace; font-size:10px; text-transform:uppercase; letter-spacing:.04em; }
-  table.pr-table td{ padding:6px 10px; border-bottom:1px solid #dfe3e9; }
-  table.pr-table tr:nth-child(even) td{ background:#f7f8fa; }
-  .pr-day-label{ font-weight:700; background:#eef1f4 !important; }
-  .pr-totalsline{ display:flex; justify-content:space-between; font-family:'IBM Plex Mono',monospace; font-size:12px; margin-top:8px; padding:8px 10px; background:#f7f8fa; border-radius:4px; }
-  .pr-footer{ margin-top:30px; font-size:10px; color:#94a0b3; text-align:center; }
+/* ── MOBILE OVERRIDES ── */
+@media(max-width:600px) {
+  body { font-size: 15px; }
+  .container { padding: 12px 10px; }
+  .nav-logo span { display: none; }
+  .tab-label { display: none; }
+  .tab { padding: 0 12px; }
+  .tab-icon { font-size: 20px; }
+  .price-breakdown-grid { grid-template-columns: 1fr !important; }
+  .inv-header { flex-direction: column; }
+  .inv-title { text-align: left; }
+  .inv-meta { text-align: left; }
+  .inv-totals { justify-content: stretch; }
+  .inv-totals-box { width: 100%; }
+  .inv-table th:nth-child(4),
+  .inv-table td:nth-child(4) { display: none; } /* hide DTO on mobile */
+  .invoice-actions { flex-direction: column; gap: 8px; }
+  .invoice-actions .btn { width: 100%; }
+  .config-grid { grid-template-columns: 1fr !important; }
+}
+
+/* ── PRINT / PDF ── */
+@media print {
+  body { background: #fff !important; color: #111 !important; }
+  .nav, .btn-row, .notif, #sec-calc, #sec-history, #sec-config, #sec-materials,
+  .section:not(#sec-invoice), .invoice-actions { display: none !important; }
+  #sec-invoice { display: block !important; padding: 0 !important; }
+  .container { padding: 0 !important; max-width: 100% !important; }
+  .invoice-preview { border-radius: 0 !important; box-shadow: none !important; }
+  .inv-table td:nth-child(4), .inv-table th:nth-child(4) { display: table-cell !important; }
+}
 </style>
 </head>
 <body>
-<div id="app">
-  <div class="loading-screen" id="loadingScreen">Cargando datos…</div>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-logo">xTool F2 <span>Láser</span></div>
+  <div class="tabs">
+    <div class="tab active" onclick="showTab('calc')" id="tab-calc">
+      <span class="tab-icon">🧮</span> Calculadora
+    </div>
+    <div class="tab" onclick="showTab('invoice')" id="tab-invoice">
+      <span class="tab-icon">🧾</span> Factura
+    </div>
+    <div class="tab" onclick="showTab('history')" id="tab-history">
+      <span class="tab-icon">📁</span> Historial
+    </div>
+    <div class="tab" onclick="showTab('config')" id="tab-config">
+      <span class="tab-icon">⚙️</span> Configuración
+    </div>
+    <div class="tab" onclick="showTab('materials')" id="tab-materials">
+      <span class="tab-icon">🪵</span> Materiales
+    </div>
+  </div>
+</nav>
+
+<!-- ═══════════════════════════════════════════════════════ CALCULADORA -->
+<div class="section active container" id="sec-calc">
+
+  <!-- Barra de acciones -->
+  <div style="display:flex;justify-content:flex-end;margin-bottom:12px">
+    <button class="btn btn-danger" onclick="resetCalc()" style="gap:8px">
+      🔄 Resetear calculadora
+    </button>
+  </div>
+
+  <!-- Datos del pedido -->
+  <div class="card">
+    <div class="card-title">📋 Datos del pedido</div>
+    <div class="grid-3">
+      <div class="field"><label>Nombre del cliente</label>
+        <input id="cliente" inputmode="text" placeholder="Nombre Cliente"
+          oninput="recalcPrices()" onblur="renderInvoice()"></div>
+      <div class="field"><label>Descripción del trabajo</label>
+        <input id="desc_trabajo" inputmode="text" placeholder="Grabado personalizado"
+          oninput="recalcPrices()" onblur="renderInvoice()"></div>
+      <div class="field"><label>Notas internas</label>
+        <input id="notas" inputmode="text" placeholder="Notas..."
+          oninput="recalcPrices()"></div>
+    </div>
+  </div>
+
+  <!-- Trabajo 1 -->
+  <div class="work-block" id="block-t1">
+    <div class="work-block-header" style="background:var(--surface2)">
+      <div class="work-block-title">🔵 Trabajo 1 <span style="color:var(--text2);font-weight:400;font-size:12px;margin-left:8px">Principal</span></div>
+    </div>
+    <div class="work-block-body">
+      <div id="work-form-1"></div>
+    </div>
+  </div>
+
+  <!-- Trabajos adicionales -->
+  <div id="extra-works"></div>
+  <button class="btn btn-ghost" onclick="addWork()" style="width:100%;margin-bottom:16px">
+    ➕ Añadir otro trabajo
+  </button>
+
+  <!-- Resumen de precio -->
+  <div class="card">
+    <div class="card-title">💰 Resumen de costes</div>
+    <div id="price-breakdown"></div>
+  </div>
+
 </div>
 
-<div class="sheet-overlay" id="sheetOverlay">
-  <div class="sheet" id="sheetContent"></div>
+<!-- ═══════════════════════════════════════════════════════ FACTURA -->
+<div class="section container" id="sec-invoice">
+  <div class="btn-row" style="margin-bottom:16px">
+    <button class="btn btn-success" onclick="saveInvoice()">💾 Guardar en historial</button>
+    <button class="btn btn-blue" onclick="exportPDF()">📄 Exportar PDF</button>
+    <button class="btn btn-primary" onclick="saveAndExport()">💾📄 Guardar + PDF</button>
+    <button class="btn btn-ghost" onclick="newInvoice()">➕ Nueva factura</button>
+  </div>
+  <div class="invoice-preview" id="invoice-preview"></div>
 </div>
 
-<div class="toast" id="toast"></div>
-<div id="printReport"></div>
+<!-- ═══════════════════════════════════════════════════════ HISTORIAL -->
+<div class="section container" id="sec-history">
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px">
+    <div style="font-size:18px;font-weight:700">Historial de facturas</div>
+    <button class="btn btn-danger btn-ghost" onclick="clearHistory()" style="font-size:12px">🗑 Borrar todo</button>
+  </div>
+  <div class="card">
+    <div style="overflow-x:auto">
+      <table class="data-table" id="history-table">
+        <thead>
+          <tr>
+            <th>Nº Factura</th>
+            <th>Fecha</th>
+            <th>Cliente</th>
+            <th>Descripción</th>
+            <th>Grabado</th>
+            <th>Objeto</th>
+            <th>Base Imp.</th>
+            <th>IVA</th>
+            <th>Total</th>
+            <th>Estado</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody id="history-body"></tbody>
+      </table>
+    </div>
+    <div id="history-empty" style="text-align:center;padding:40px;color:var(--text3)">
+      No hay facturas guardadas aún
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════ CONFIGURACIÓN -->
+<div class="section container" id="sec-config">
+  <div style="display:flex;justify-content:flex-end;margin-bottom:12px">
+    <button class="btn btn-danger" onclick="resetConfig()">🔄 Resetear configuración</button>
+  </div>
+  <div class="grid-2">
+    <div>
+      <div class="card">
+        <div class="card-title">🏢 Datos del negocio</div>
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <div class="field"><label>Nombre / Empresa</label><input id="cfg-empresa" placeholder="Tu Empresa S.L." oninput="saveConfig()"></div>
+          <div class="field"><label>CIF / NIF</label><input id="cfg-nif" placeholder="12345678A" oninput="saveConfig()"></div>
+          <div class="field"><label>Dirección</label><input id="cfg-direccion" placeholder="Calle Ejemplo, 1, 28000 Madrid" oninput="saveConfig()"></div>
+          <div class="field"><label>Teléfono</label><input id="cfg-telefono" placeholder="+34 600 000 000" oninput="saveConfig()"></div>
+          <div class="field"><label>Email</label><input id="cfg-email" placeholder="correo@ejemplo.com" oninput="saveConfig()"></div>
+          <div class="field"><label>Web / Redes</label><input id="cfg-web" placeholder="www.ejemplo.com" oninput="saveConfig()"></div>
+          <div class="field"><label>IBAN</label><input id="cfg-iban" placeholder="ES00 0000 0000 0000 0000 0000" oninput="saveConfig()"></div>
+          <div class="field"><label>Forma de pago</label><input id="cfg-pago" placeholder="Transferencia bancaria 30 días" oninput="saveConfig()"></div>
+          <div class="field"><label>Nota legal (pie de factura)</label><input id="cfg-legal" placeholder="Autónomo en estimación directa..." oninput="saveConfig()"></div>
+          <div class="field">
+            <label>Logo de empresa (imagen)</label>
+            <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+              <input type="file" id="cfg-logo-file" accept="image/*" onchange="uploadLogo(this)" style="font-size:12px;flex:1">
+              <button class="btn btn-ghost" onclick="removeLogo()" style="padding:6px 10px;font-size:11px;flex-shrink:0">✕ Quitar</button>
+            </div>
+            <div id="cfg-logo-preview" style="margin-top:6px"></div>
+          </div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-title">🖋 Tipografía de la factura</div>
+        <div class="grid-2" style="gap:12px">
+          <div class="field">
+            <label>Fuente</label>
+            <select id="cfg-font" onchange="saveConfig();renderInvoice()">
+              <option value="DM Sans">DM Sans (por defecto)</option>
+              <option value="Arial">Arial</option>
+              <option value="Helvetica">Helvetica</option>
+              <option value="Georgia">Georgia</option>
+              <option value="Times New Roman">Times New Roman</option>
+              <option value="Courier New">Courier New</option>
+              <option value="Trebuchet MS">Trebuchet MS</option>
+              <option value="Verdana">Verdana</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>Tamaño base (px)</label>
+            <select id="cfg-fontsize" onchange="saveConfig();renderInvoice()">
+              <option value="11">11 px — Compacto</option>
+              <option value="13" selected>13 px — Normal</option>
+              <option value="15">15 px — Grande</option>
+              <option value="17">17 px — Muy grande</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="card">
+        <div class="card-title">💡 Costes operativos</div>
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <div class="field"><label>Consumo máquina (W)</label><input id="cfg-w" type="number" inputmode="decimal" value="150" oninput="saveConfig();calc()"></div>
+          <div class="field"><label>Precio electricidad (€/kWh)</label><input id="cfg-kwh" type="number" inputmode="decimal" step="0.001" value="0.22" oninput="saveConfig();calc()"></div>
+          <div class="field"><label>Coste operario (€/hora)</label><input id="cfg-operario" type="number" inputmode="decimal" step="0.5" value="15" oninput="saveConfig();calc()"></div>
+          <div class="field"><label>Amortización equipo (€/mes)</label><input id="cfg-amort" type="number" inputmode="decimal" value="85" oninput="saveConfig();calc()"></div>
+          <div class="field"><label>Mantenimiento (€/mes)</label><input id="cfg-mant" type="number" inputmode="decimal" value="20" oninput="saveConfig();calc()"></div>
+          <div class="field"><label>Software/licencias (€/mes)</label><input id="cfg-soft" type="number" inputmode="decimal" value="10" oninput="saveConfig();calc()"></div>
+          <div class="field"><label>Alquiler/otros (€/mes)</label><input id="cfg-alq" type="number" inputmode="decimal" value="30" oninput="saveConfig();calc()"></div>
+          <div class="field"><label>Horas productivas al mes</label><input id="cfg-horas" type="number" inputmode="decimal" value="160" oninput="saveConfig();calc()"></div>
+          <div class="field"><label>Margen de beneficio (%)</label><input id="cfg-margen" type="number" inputmode="decimal" step="1" value="35" oninput="saveConfig();calc()"></div>
+          <div class="field"><label>IVA (%)</label><input id="cfg-iva" type="number" inputmode="decimal" value="21" oninput="saveConfig();calc()"></div>
+        </div>
+      </div>
+      <div class="card" style="margin-top:0">
+        <div class="card-title">🔢 Numeración de facturas</div>
+        <div class="grid-3">
+          <div class="field"><label>Prefijo</label><input id="cfg-prefix" value="FAC" oninput="saveConfig()"></div>
+          <div class="field"><label>Año</label><input id="cfg-year" type="number" value="2025" oninput="saveConfig()"></div>
+          <div class="field">
+            <label>Número actual</label>
+            <div style="display:flex;gap:6px">
+              <input id="cfg-num" type="number" inputmode="numeric" value="1" oninput="saveConfig()" style="flex:1">
+              <button class="btn btn-danger" onclick="resetInvoiceNum()" style="padding:8px 10px;font-size:12px;flex-shrink:0" title="Resetear número a 1">↺ 1</button>
+            </div>
+          </div>
+        </div>
+        <div style="margin-top:12px;padding:10px;background:var(--surface2);border-radius:8px;font-family:'DM Mono',monospace;color:var(--accent);font-size:18px;font-weight:700;text-align:center" id="fac-num-preview"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════ MATERIALES -->
+<div class="section container" id="sec-materials">
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;flex-wrap:wrap;gap:10px">
+    <div style="font-size:18px;font-weight:700">🪵 Tabla de materiales</div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <button class="btn btn-success" onclick="addMaterial()">➕ Añadir material</button>
+      <button class="btn btn-danger" onclick="resetMaterials()">🔄 Restaurar por defecto</button>
+    </div>
+  </div>
+  <div class="alert alert-info" style="margin-bottom:16px">
+    💡 Edita directamente los valores en la tabla. Los cambios se guardan automáticamente. 
+    <b>Factor dificultad</b>: 1.0 = normal, 1.5 = +50% tiempo. <b>Pot/Vel</b>: valores sugeridos para xTool F2.
+  </div>
+  <div class="card" style="padding:0;overflow:hidden">
+    <div style="overflow-x:auto">
+      <table class="data-table" id="mat-table">
+        <thead>
+          <tr>
+            <th style="min-width:140px">Material</th>
+            <th>Láser rec.</th>
+            <th>Factor</th>
+            <th style="color:#60a5fa">Pot% Azul</th>
+            <th style="color:#60a5fa">Vel Azul</th>
+            <th style="color:#f87171">Pot% IR</th>
+            <th style="color:#f87171">Vel IR</th>
+            <th style="color:#86efac">€ mín.</th>
+            <th style="color:#86efac">€ máx.</th>
+            <th style="color:#fcd34d">Notas / mercado España</th>
+            <th></th>
+          </tr>
+        </thead>
+        <tbody id="mat-body"></tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- Notification -->
+<div class="notif" id="notif"></div>
 
 <script>
-/* ============ DATA LAYER ============ */
-const STORAGE_KEY = 'rotaciones-app-data-v4';
-
-const PALETTE = ['#2b6777','#c99a3d','#2f855a','#c0392b','#6b4e8e','#3d7a95','#8a6b3d','#4d6b3d','#a8456b','#4a5c8a'];
-
-const DEFAULT_TASKS = [
-  'Entrada','Desplazamiento',
-  'Exportación','Destinos','Expediciones','Inducir','RFID','Robot',
-  'Pistolear','Reparto colonias','Inauguraciones','Recoger almacén',
-  'Inducir devoluciones','Restos facturación','Estirado devoluciones',
-  'Destinos devoluciones','Salida manual silo','Refuerzo estructura',
-  'Cajas vacías','Remontar ubicaciones','Montar carrusel','Descanso','Comida','Salida'
+// ═══════════════════════════════════════════════════════════════
+// DATOS DE MATERIALES
+// ═══════════════════════════════════════════════════════════════
+const MATERIALS = [
+// ─── MADERAS (precios mercado España 2025: 0.50-2.50€/unidad grabado)
+{"name":"Madera de balsa","laser":"Azul 20W","factor":0.8,"paz":25,"vaz":3000,"pir":null,"vir":null,"precio_min":0.50,"precio_max":1.20,"notas":"Material más económico. Precio bajo por su facilidad de grabado."},
+{"name":"Madera de pino","laser":"Azul 20W","factor":1.0,"paz":60,"vaz":2000,"pir":null,"vir":null,"precio_min":0.80,"precio_max":2.00,"notas":"Material de referencia. Buena relación calidad-precio."},
+{"name":"Madera roble / nogal","laser":"Azul 20W","factor":1.3,"paz":80,"vaz":1200,"pir":null,"vir":null,"precio_min":1.50,"precio_max":3.50,"notas":"Madera premium. Cobra un extra por la dureza y el acabado elegante."},
+{"name":"Madera DM / MDF","laser":"Azul 20W","factor":1.1,"paz":70,"vaz":1500,"pir":null,"vir":null,"precio_min":0.70,"precio_max":1.80,"notas":"Muy popular en mercado. Ventilación obligatoria (resinas). Factor +10%."},
+{"name":"Contrachapado","laser":"Azul 20W","factor":1.0,"paz":65,"vaz":1800,"pir":null,"vir":null,"precio_min":0.75,"precio_max":1.90,"notas":"Similar al MDF. Cuidado con el exceso de calor en los bordes."},
+{"name":"Bambú","laser":"Azul 20W","factor":1.1,"paz":65,"vaz":1800,"pir":null,"vir":null,"precio_min":1.00,"precio_max":2.20,"notas":"Muy demandado para productos eco. Excelente contraste de grabado."},
+{"name":"Madera cerezo / arce","laser":"Azul 20W","factor":1.2,"paz":75,"vaz":1500,"pir":null,"vir":null,"precio_min":1.80,"precio_max":4.00,"notas":"Madera noble premium. Justifica precio alto por la calidad del acabado."},
+// ─── CUERO Y TEXTIL (precios mercado España: 1.50-6€/unidad)
+{"name":"Cuero natural vacuno","laser":"Ambos","factor":1.2,"paz":55,"vaz":1500,"pir":70,"vir":400,"precio_min":2.00,"precio_max":6.00,"notas":"Producto de alta demanda. Azul: tono cálido. IR: más oscuro y profundo."},
+{"name":"Cuero sintético","laser":"Azul 20W","factor":1.1,"paz":45,"vaz":1800,"pir":null,"vir":null,"precio_min":1.20,"precio_max":3.00,"notas":"Muy demandado en accesorios de moda. Potencia moderada para no fundir."},
+{"name":"Tela de lona / algodón","laser":"Azul 20W","factor":1.2,"paz":50,"vaz":1500,"pir":null,"vir":null,"precio_min":1.00,"precio_max":2.50,"notas":"Sin PVC ni poliéster. Popular para bolsas y ropa personalizada."},
+{"name":"Fieltro","laser":"Azul 20W","factor":1.0,"paz":40,"vaz":2000,"pir":null,"vir":null,"precio_min":0.60,"precio_max":1.50,"notas":"Buena absorción del láser. Resultado limpio y nítido."},
+{"name":"Vaquero / Denim","laser":"Azul 20W","factor":1.1,"paz":45,"vaz":1800,"pir":null,"vir":null,"precio_min":1.50,"precio_max":3.50,"notas":"Muy de moda. Decoloración controlada con potencia moderada."},
+// ─── PAPEL Y CARTÓN (precios bajos: 0.30-1€/unidad)
+{"name":"Papel grueso / Kraft","laser":"Azul 20W","factor":0.8,"paz":25,"vaz":4000,"pir":null,"vir":null,"precio_min":0.30,"precio_max":0.80,"notas":"Muy rápido y económico. Popular para etiquetas y packaging artesanal."},
+{"name":"Cartón microcanal","laser":"Azul 20W","factor":0.8,"paz":30,"vaz":3500,"pir":null,"vir":null,"precio_min":0.30,"precio_max":0.80,"notas":"⚠️ Vigilar llamas. Ideal para packaging personalizado."},
+{"name":"Cartón rígido","laser":"Azul 20W","factor":0.9,"paz":40,"vaz":2500,"pir":null,"vir":null,"precio_min":0.40,"precio_max":1.00,"notas":"Buen material para maquetas y señalética económica."},
+// ─── ACRÍLICO Y PLÁSTICOS (precios España: 1-5€/unidad según tamaño)
+{"name":"Acrílico transparente","laser":"IR 5W","factor":1.2,"paz":null,"vaz":null,"pir":90,"vir":300,"precio_min":2.00,"precio_max":5.00,"notas":"⚠️ Azul NO graba acrílico transparente. SOLO IR. Muy demandado en trofeos."},
+{"name":"Acrílico de color","laser":"Ambos","factor":1.0,"paz":70,"vaz":1000,"pir":85,"vir":350,"precio_min":1.50,"precio_max":4.00,"notas":"Muy versátil. Azul: colores oscuros. IR: cualquier color."},
+{"name":"Acrílico negro","laser":"IR 5W","factor":1.0,"paz":null,"vaz":null,"pir":80,"vir":400,"precio_min":1.50,"precio_max":3.50,"notas":"IR penetra excelente. Popular para placas y señalética industrial."},
+{"name":"PVC / Vinilo","laser":"Ninguno","factor":2.5,"paz":null,"vaz":null,"pir":null,"vir":null,"precio_min":0,"precio_max":0,"notas":"⛔ PROHIBIDO GRABAR – gases de ácido clorhídrico. Peligro grave."},
+{"name":"Policarbonato","laser":"IR 5W","factor":1.3,"paz":null,"vaz":null,"pir":75,"vir":350,"precio_min":1.80,"precio_max":4.50,"notas":"IR mejor resultado. Azul puede amarillear el material."},
+// ─── METALES (precios premium España: 3-15€/unidad)
+{"name":"Acero inoxidable","laser":"IR 5W","factor":1.5,"paz":null,"vaz":null,"pir":100,"vir":150,"precio_min":3.00,"precio_max":10.00,"notas":"IR graba directo. Con Azul necesita spray Cermark (+coste). Muy demandado en industria."},
+{"name":"Aluminio anodizado","laser":"IR 5W","factor":1.3,"paz":null,"vaz":null,"pir":90,"vir":200,"precio_min":2.50,"precio_max":7.00,"notas":"IR elimina capa anodizada – resultado muy limpio y preciso."},
+{"name":"Aluminio sin anodizar","laser":"IR 5W","factor":1.6,"paz":null,"vaz":null,"pir":100,"vir":120,"precio_min":3.00,"precio_max":8.00,"notas":"Requiere spray Cermark o Thermark. IR más efectivo."},
+{"name":"Acero al carbono","laser":"IR 5W","factor":1.5,"paz":null,"vaz":null,"pir":100,"vir":130,"precio_min":3.00,"precio_max":9.00,"notas":"Alta potencia, baja velocidad. IR indispensable."},
+{"name":"Titanio","laser":"IR 5W","factor":1.7,"paz":null,"vaz":null,"pir":80,"vir":200,"precio_min":5.00,"precio_max":15.00,"notas":"IR genera colores anodizados únicos según pot./vel. Material premium."},
+{"name":"Cobre / Latón","laser":"IR 5W","factor":1.6,"paz":null,"vaz":null,"pir":100,"vir":100,"precio_min":4.00,"precio_max":12.00,"notas":"IR necesario – cobre muy reflectante al láser azul."},
+{"name":"Plata / Joyería","laser":"IR 5W","factor":1.8,"paz":null,"vaz":null,"pir":70,"vir":250,"precio_min":5.00,"precio_max":20.00,"notas":"Potencia controlada. Precio muy alto por la delicadeza y valor del material."},
+{"name":"Oro / Joyería fina","laser":"IR 5W","factor":1.9,"paz":null,"vaz":null,"pir":60,"vir":200,"precio_min":8.00,"precio_max":30.00,"notas":"IR a baja potencia – muy delicado. Precio premium absoluto."},
+// ─── PIEDRA Y CERÁMICA (precios España: 1-5€/unidad)
+{"name":"Pizarra natural","laser":"Ambos","factor":1.1,"paz":70,"vaz":1500,"pir":85,"vir":500,"precio_min":1.50,"precio_max":4.00,"notas":"Muy popular en hostelería y regalos. Azul: más contraste y rapidez."},
+{"name":"Granito / Mármol","laser":"Azul 20W","factor":1.4,"paz":90,"vaz":800,"pir":null,"vir":null,"precio_min":3.00,"precio_max":8.00,"notas":"Alta potencia necesaria. Resultado blanco nítido sobre piedra oscura."},
+{"name":"Cerámica / Azulejo","laser":"Ambos","factor":1.5,"paz":80,"vaz":600,"pir":90,"vir":400,"precio_min":2.00,"precio_max":6.00,"notas":"Muy demandado en decoración y regalos. IR más preciso en vitrificado."},
+{"name":"Ladrillo / Terracota","laser":"Azul 20W","factor":1.3,"paz":80,"vaz":1000,"pir":null,"vir":null,"precio_min":1.50,"precio_max":4.00,"notas":"Resultado rugoso natural. Muy estético en decoración rústica."},
+// ─── VIDRIO (precios España: 2-8€/unidad)
+{"name":"Vidrio flotado","laser":"Azul 20W","factor":1.6,"paz":70,"vaz":800,"pir":null,"vir":null,"precio_min":2.50,"precio_max":7.00,"notas":"Resultado esmerilado. Varias pasadas para mayor profundidad."},
+{"name":"Vidrio templado","laser":"Azul 20W","factor":1.8,"paz":60,"vaz":1000,"pir":null,"vir":null,"precio_min":3.00,"precio_max":8.00,"notas":"⚠️ Riesgo de fractura. Probar siempre en muestra primero."},
+{"name":"Cristal borosilicato","laser":"Ambos","factor":1.7,"paz":65,"vaz":900,"pir":85,"vir":500,"precio_min":3.00,"precio_max":9.00,"notas":"IR más preciso en óptica. Muy usado en laboratorio y utensilios de cocina."},
+// ─── OTROS (precios varios)
+{"name":"Espuma EVA","laser":"Azul 20W","factor":0.9,"paz":30,"vaz":3000,"pir":null,"vir":null,"precio_min":0.40,"precio_max":1.00,"notas":"Muy rápido y económico. Popular en manualidades y protecciones."},
+{"name":"Corcho natural","laser":"Azul 20W","factor":0.9,"paz":35,"vaz":2500,"pir":null,"vir":null,"precio_min":0.60,"precio_max":1.50,"notas":"Posavasos, salvamanteles. Muy demandado en hostelería."},
+{"name":"Hueso / Asta","laser":"Ambos","factor":1.3,"paz":55,"vaz":1200,"pir":75,"vir":500,"precio_min":3.00,"precio_max":8.00,"notas":"Material artesanal premium. IR mejor absorción."},
+{"name":"Escayola / Yeso","laser":"Azul 20W","factor":1.0,"paz":60,"vaz":1500,"pir":null,"vir":null,"precio_min":0.80,"precio_max":2.00,"notas":"Resultado blanco-tostado. Muy limpio en figuras decorativas."},
+{"name":"Personalizado A","laser":"Azul 20W","factor":1.0,"paz":60,"vaz":1500,"pir":null,"vir":null,"precio_min":1.00,"precio_max":3.00,"notas":"Edita nombre y parámetros a tu gusto."},
+{"name":"Personalizado B","laser":"IR 5W","factor":1.0,"paz":null,"vaz":null,"pir":80,"vir":300,"precio_min":1.00,"precio_max":3.00,"notas":"Edita nombre y parámetros a tu gusto."},
+{"name":"Personalizado C","laser":"Ambos","factor":1.0,"paz":70,"vaz":1200,"pir":80,"vir":400,"precio_min":1.00,"precio_max":3.00,"notas":"Edita nombre y parámetros a tu gusto."}
 ];
 
-// Tasks that represent clocking in/out, travel or breaks rather than a
-// rotated work task — their time is always excluded from the per-task
-// totals and stats (Historial, Estadísticas, task rankings).
-const NON_WORK_TASK_NAMES = ['entrada','desplazamiento','comida','descanso','salida'];
-function isNonWorkTaskName(name){
-  return NON_WORK_TASK_NAMES.includes(name.trim().toLowerCase());
-}
-// Official holidays for A Coruña (Galicia), 2026 — national + autonomic +
-// the two local ones (Martes de Carnaval and Rosario). Seeded once per year
-// so that anything the person later removes or adds by hand is respected.
-const OFFICIAL_HOLIDAYS = {
-  2026: {
-    '2026-01-01':'Año Nuevo',
-    '2026-01-06':'Reyes',
-    '2026-02-17':'Martes de Carnaval (local)',
-    '2026-03-19':'San José',
-    '2026-04-02':'Jueves Santo',
-    '2026-04-03':'Viernes Santo',
-    '2026-05-01':'Día del Trabajador',
-    '2026-06-24':'San Juan',
-    '2026-07-25':'Día Nacional de Galicia',
-    '2026-08-15':'Asunción de la Virgen',
-    '2026-10-07':'Festividad del Rosario (local)',
-    '2026-10-12':'Fiesta Nacional de España',
-    '2026-12-08':'Inmaculada Concepción',
-    '2026-12-25':'Navidad'
-  }
-};
-function seedOfficialHolidays(st){
-  if(!st.holidays) st.holidays = {};
-  if(!st.holidaysSeeded) st.holidaysSeeded = [];
-  Object.keys(OFFICIAL_HOLIDAYS).forEach(year=>{
-    const y = parseInt(year,10);
-    if(st.holidaysSeeded.includes(y)) return;
-    Object.entries(OFFICIAL_HOLIDAYS[year]).forEach(([date,name])=>{
-      if(!st.holidays[date]) st.holidays[date] = { name, source:'oficial' };
-    });
-    st.holidaysSeeded.push(y);
-  });
-  return st;
-}
-function isHoliday(dateStr){ return !!(state.holidays && state.holidays[dateStr]); }
-function holidayName(dateStr){ return isHoliday(dateStr) ? state.holidays[dateStr].name : ''; }
-// On a holiday there is no standard workday: everything worked counts as extra.
-function standardFor(dateStr){
-  return isHoliday(dateStr) ? 0 : state.settings.dailyStandardHours;
-}
-function setHoliday(dateStr, name){
-  if(!state.holidays) state.holidays = {};
-  state.holidays[dateStr] = { name: (name && name.trim()) || 'Festivo', source:'manual' };
-}
-function removeHoliday(dateStr){
-  if(state.holidays) delete state.holidays[dateStr];
+// ═══════════════════════════════════════════════════════════════
+// STATE
+// ═══════════════════════════════════════════════════════════════
+let works = [makeWork(1)];
+let workIdCounter = 2;
+
+function makeWork(id) {
+  return {
+    id,
+    active: true,
+    laser: 'Azul 20W (diodo)',
+    material: 'Madera de pino',
+    potencia: 80,
+    velocidad: 400,
+    t_grab_min: 0,
+    t_grab_sec: 30,
+    t_prep: 10,
+    pasadas: 1,
+    unidades: 1,
+    ancho: 100,
+    alto: 100,
+    desc_obj: '',
+    coste_obj: 0,
+    dto_grab: 0,
+    dto_obj: 0,
+  };
 }
 
-// Jornada / horas-extra calculation: rather than summing individual task
-// durations, we take the full presence span for the day — from the
-// earliest logged start to the latest logged end (Entrada to Salida, in
-// effect) — and subtract one fixed, configurable break (45 min by
-// default). This way Entrada, Desplazamiento, Descanso and any gaps in
-// between all naturally count as part of the jornada, while the lunch
-// break is deducted once per day regardless of whether "Comida" was
-// logged with its own exact duration.
-const FESTIVE_BREAK_THRESHOLD_MIN = 6*60;
-function getBreakMinutes(){
-  return (state.settings && typeof state.settings.breakMinutes === 'number') ? state.settings.breakMinutes : 45;
+function getMat(name) {
+  return MATERIALS.find(m => m.name === name) || MATERIALS[1];
 }
-function daySpanMinutes(dateStr){
-  const entries = entriesForDate(dateStr);
-  const mins = [];
-  entries.forEach(e=>{ mins.push(timeToMinutes(e.start)); mins.push(timeToMinutes(e.end)); });
-  if(dateStr===todayStr() && state.activeSession){
-    mins.push(timeToMinutes(state.activeSession.startHHMM));
-    const now = new Date();
-    mins.push(now.getHours()*60 + now.getMinutes());
-  }
-  if(mins.length===0) return 0;
-  return Math.max(...mins) - Math.min(...mins);
+
+function n(id, def) {
+  const el = document.getElementById(id);
+  if (!el) return def;
+  const val = el.value.trim();
+  if (val === '' || val === null) return def;
+  const num = parseFloat(val);
+  return isNaN(num) ? def : num;
 }
-function computeJornadaHours(dateStr){
-  const spanMin = daySpanMinutes(dateStr);
-  if(spanMin<=0) return 0;
-  // On a festivo the break only counts (nothing is deducted) when the span
-  // goes beyond 6 hours; on a shorter festive shift the usual break is deducted.
-  const breakMin = (isHoliday(dateStr) && spanMin > FESTIVE_BREAK_THRESHOLD_MIN) ? 0 : getBreakMinutes();
-  const netMin = Math.max(0, spanMin - breakMin);
-  return netMin/60;
+function getCfg() {
+  return {
+    w:       n('cfg-w',150),
+    kwh:     n('cfg-kwh',0.22),
+    operario:n('cfg-operario',15),
+    amort:   n('cfg-amort',85),
+    mant:    n('cfg-mant',20),
+    soft:    n('cfg-soft',10),
+    alq:     n('cfg-alq',30),
+    horas:   n('cfg-horas',160),
+    margen:  n('cfg-margen',35)/100,
+    iva:     n('cfg-iva',21)/100,
+  };
 }
-// Ensures Entrada/Desplazamiento/Descanso/Comida/Salida exist and are
-// flagged as non-work, even for tasks the user already created by hand
-// before this existed, or state saved by an older version of the app.
-function ensureNonWorkTasks(st){
-  const displayNames = {entrada:'Entrada', desplazamiento:'Desplazamiento', comida:'Comida', descanso:'Descanso', salida:'Salida'};
-  NON_WORK_TASK_NAMES.forEach(key=>{
-    const existing = st.tasks.find(t=>t.name.trim().toLowerCase()===key);
-    if(existing){
-      existing.isBreak = true;
+
+function calcCostePorHora(cfg) {
+  const elec = cfg.w / 1000 * cfg.kwh;
+  const fijo = (cfg.amort + cfg.mant + cfg.soft + cfg.alq) / cfg.horas;
+  return elec + fijo + cfg.operario;
+}
+
+function calcWork(w, cfg) {
+  const mat = getMat(w.material);
+  const chora = calcCostePorHora(cfg);
+  const area_factor = (w.ancho * w.alto) / 10000;
+  const t_grab = (w.t_grab_min || 0) + (w.t_grab_sec || 0) / 60; // minutos totales (decimal)
+  const t_total_h = (t_grab * w.pasadas * area_factor * w.unidades + w.t_prep) / 60;
+  const coste_maquina = chora * t_total_h;
+  const coste_dificultad = chora * (t_grab * w.pasadas * area_factor * w.unidades / 60) * (mat.factor - 1);
+  const coste_objs = w.coste_obj * w.unidades;
+  const subtotal = coste_maquina + coste_dificultad + coste_objs;
+  const margen = subtotal * cfg.margen;
+  const precio_sin_iva = subtotal + margen;
+  const precio_grab_ud = (precio_sin_iva - w.coste_obj * w.unidades) / w.unidades * (1 - w.dto_grab/100);
+  const precio_obj_ud  = w.coste_obj * (1 - w.dto_obj/100);
+  const total_grab = precio_grab_ud * w.unidades;
+  const total_obj  = precio_obj_ud  * w.unidades;
+  const base = total_grab + total_obj;
+  const iva_imp = base * cfg.iva;
+  const total = base + iva_imp;
+  return { coste_maquina, coste_dificultad, coste_objs, subtotal, margen,
+           precio_sin_iva, precio_grab_ud, precio_obj_ud,
+           total_grab, total_obj, base, iva_imp, total };
+}
+
+// ═══════════════════════════════════════════════════════════════
+// WORK FORM BUILDER
+// ═══════════════════════════════════════════════════════════════
+function buildWorkForm(w) {
+  const mat = getMat(w.material);
+  const isAzul = w.laser.includes('Azul');
+  const matOpt = MATERIALS.map(m => `<option${m.name===w.material?' selected':''}>${m.name}</option>`).join('');
+
+  // Laser badge & status
+  let laserStatus = '', laserClass = '';
+  if (mat.laser === 'Ninguno') {
+    laserStatus = `<div class="alert alert-danger" style="margin-bottom:12px">⛔ Material PROHIBIDO – No grabar bajo ninguna circunstancia</div>`;
+  } else {
+    const correct = mat.laser === 'Ambos' || (isAzul ? mat.laser.includes('Azul') : mat.laser.includes('IR'));
+    if (correct) {
+      laserStatus = `<div class="alert alert-success" style="margin-bottom:12px">✅ ${mat.laser === 'Ambos' ? 'Compatible con ambos láseres' : 'Láser correcto para este material'}</div>`;
     } else {
-      st.tasks.push({ id: makeId(), name: displayNames[key], color:'#94a0b3', isBreak:true });
-    }
-  });
-  return st;
-}
-
-function makeId(){ return Date.now().toString(36)+Math.random().toString(36).slice(2,8); }
-
-function buildDefaultState(){
-  const tasks = DEFAULT_TASKS.map((name,i)=>({
-    id: makeId(), name,
-    color: isNonWorkTaskName(name) ? '#94a0b3' : PALETTE[i % PALETTE.length],
-    isBreak: isNonWorkTaskName(name)
-  }));
-  return seedOfficialHolidays(ensureNonWorkTasks({ tasks, entries: [], activeSession: null, settings: { dailyStandardHours: 7.25, breakMinutes: 45 }, extraUsages: [], holidays: {}, holidaysSeeded: [] }));
-}
-
-let state = null;
-let storageAvailable = true;
-let usingLocalFallback = false;
-
-// Uses Claude's storage bridge when this runs inside a Claude.ai artifact.
-// Falls back to the browser's own localStorage when it doesn't exist —
-// which is the case once this file is saved and opened directly (e.g. on
-// an iPhone, added to the Home Screen). Data then stays on that device.
-function hasClaudeStorage(){
-  return typeof window.storage !== 'undefined' && window.storage && typeof window.storage.get === 'function';
-}
-async function storageGetRaw(key){
-  if(hasClaudeStorage()){
-    return await window.storage.get(key, false);
-  }
-  usingLocalFallback = true;
-  const v = localStorage.getItem(key);
-  if(v===null){ const err = new Error('Key not found'); err.notFound = true; throw err; }
-  return { key, value:v, shared:false };
-}
-async function storageSetRaw(key, value){
-  if(hasClaudeStorage()){
-    return await window.storage.set(key, value, false);
-  }
-  usingLocalFallback = true;
-  localStorage.setItem(key, value);
-  return { key, value, shared:false };
-}
-
-async function loadState(){
-  let res = null;
-  let readOk = false;
-  let keyMissing = false;
-  for(let attempt=0; attempt<2 && !readOk; attempt++){
-    try{
-      res = await storageGetRaw(STORAGE_KEY);
-      readOk = true;
-    }catch(e){
-      const msg = ((e && e.message) || '').toLowerCase();
-      if(e && e.notFound || msg.includes('not found') || msg.includes('no encontrado')){
-        keyMissing = true; readOk = true; // first-ever use: nothing saved yet, not an error
-      } else {
-        console.error('Intento '+(attempt+1)+' fallido cargando datos', e);
-        if(attempt===0) await new Promise(r=>setTimeout(r,500));
-      }
+      laserStatus = `<div class="alert alert-warn" style="margin-bottom:12px">⚠️ Láser recomendado para ${w.material}: <b>${mat.laser}</b> — considera cambiar el tipo de láser</div>`;
     }
   }
-  if(keyMissing){
-    state = buildDefaultState();
-    await silentPersist();
-    return;
+
+  // Suggested params
+  const sugPot = isAzul ? mat.paz : mat.pir;
+  const sugVel = isAzul ? mat.vaz : mat.vir;
+  let sugBox = '';
+  if (sugPot || sugVel) {
+    sugBox = `<div class="suggested-box" style="margin-bottom:12px">
+      💡 Parámetros sugeridos xTool F2:
+      ${sugPot ? `Potencia: <span>${sugPot}%</span>` : ''}
+      ${sugVel ? `Velocidad: <span>${sugVel} mm/s</span>` : ''}
+      <span style="color:var(--text2);font-weight:400">Factor dificultad: ×${mat.factor}</span>
+    </div>`;
   }
-  if(!readOk){
-    // Read genuinely failed (likely a transient server issue). Work with an
-    // in-memory default so the app stays usable, but NEVER overwrite storage
-    // here — if there was already saved data, this avoids wiping it out.
-    state = buildDefaultState();
-    showToast('No se pudieron cargar tus datos guardados (fallo temporal). Recarga la página para reintentarlo; tus registros anteriores no se han borrado.');
-    return;
-  }
-  if(res && res.value){
-    try{
-      state = JSON.parse(res.value);
-      if(!state.tasks) state.tasks = [];
-      if(!state.entries) state.entries = [];
-      if(state.activeSession===undefined) state.activeSession = null;
-      if(!state.settings) state.settings = { dailyStandardHours: 7.25 };
-      if(typeof state.settings.dailyStandardHours !== 'number') state.settings.dailyStandardHours = 7.25;
-      if(typeof state.settings.breakMinutes !== 'number') state.settings.breakMinutes = 45;
-      if(!state.holidays) state.holidays = {};
-      if(!state.holidaysSeeded) state.holidaysSeeded = [];
-      seedOfficialHolidays(state);
-      if(!state.extraUsages) state.extraUsages = [];
-      if(state.dayAdjustments){
-        // migrate from the older single-adjustment-per-day model
-        Object.keys(state.dayAdjustments).forEach(dateKey=>{
-          const adj = state.dayAdjustments[dateKey];
-          if(adj && adj.hours>0){
-            state.extraUsages.push({ id: makeId(), sourceDate: dateKey, usedDate: dateKey, hours: adj.hours, note: adj.note||'' });
-          }
-        });
-        delete state.dayAdjustments;
-      }
-      ensureNonWorkTasks(state);
-      await silentPersist();
-    }catch(e){
-      console.error('Datos guardados corruptos', e);
-      state = buildDefaultState();
-    }
-  } else {
-    state = buildDefaultState();
-    await silentPersist();
-  }
-}
 
-// Used for background/initial saves: never bothers the user with a toast.
-async function silentPersist(){
-  try{
-    await storageSetRaw(STORAGE_KEY, JSON.stringify(state));
-    storageAvailable = true;
-  }catch(e){
-    console.error('Error guardando datos', e);
-    storageAvailable = false;
-  }
-}
-
-let saveTimer=null;
-let saveFailNotified=false;
-async function persist(){
-  try{
-    await storageSetRaw(STORAGE_KEY, JSON.stringify(state));
-    storageAvailable = true;
-    saveFailNotified = false;
-  }catch(e){
-    console.error('Error guardando datos', e);
-    storageAvailable = false;
-    if(!saveFailNotified){
-      showToast('No se pudo guardar. Los cambios podrían perderse.');
-      saveFailNotified = true;
-    }
-  }
-}
-function scheduleSave(){ clearTimeout(saveTimer); saveTimer = setTimeout(persist, 200); }
-
-/* ============ HELPERS ============ */
-function pad(n){ return n.toString().padStart(2,'0'); }
-function todayStr(){
-  const d = new Date();
-  return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
-}
-function dateLabel(dateStr){
-  const [y,m,d] = dateStr.split('-').map(Number);
-  const dt = new Date(y, m-1, d);
-  const wd = dt.toLocaleDateString('es-ES', {weekday:'long'});
-  const md = dt.toLocaleDateString('es-ES', {day:'numeric', month:'long', year:'numeric'});
-  return {wd, md};
-}
-function shortDateLabel(dateStr){
-  const [y,m,d] = dateStr.split('-').map(Number);
-  const dt = new Date(y, m-1, d);
-  const wd = dt.toLocaleDateString('es-ES', {weekday:'long'});
-  const dm = dt.toLocaleDateString('es-ES', {day:'numeric', month:'short'});
-  return wd.charAt(0).toUpperCase()+wd.slice(1)+' · '+dm;
-}
-function timeToMinutes(t){ const [h,m] = t.split(':').map(Number); return h*60+m; }
-function durationHours(start,end){
-  let mins = timeToMinutes(end) - timeToMinutes(start);
-  if(mins < 0) mins += 24*60;
-  return mins/60;
-}
-function fmtHM(hoursDecimal){
-  const totalMin = Math.round(hoursDecimal*60);
-  const h = Math.floor(totalMin/60);
-  const m = totalMin%60;
-  if(h===0) return m+'m';
-  if(m===0) return h+'h';
-  return h+'h '+m+'m';
-}
-function fmtHoursDec(h){ return (Math.round(h*100)/100).toString().replace('.', ','); }
-function roundedNowTime(){
-  const d = new Date();
-  let m = Math.round(d.getMinutes()/5)*5;
-  let h = d.getHours();
-  if(m===60){ m=0; h=(h+1)%24; }
-  return pad(h)+':'+pad(m);
-}
-function getTask(id){ return state.tasks.find(t=>t.id===id); }
-function sortedTasks(){
-  return [...state.tasks].sort((a,b)=>a.name.localeCompare(b.name, 'es', {sensitivity:'base'}));
-}
-function entriesForDate(dateStr){
-  return state.entries.filter(e=>e.date===dateStr).sort((a,b)=> timeToMinutes(a.start)-timeToMinutes(b.start));
-}
-function nextStartFor(dateStr){
-  const entries = entriesForDate(dateStr);
-  if(entries.length===0) return '08:00';
-  return entries[entries.length-1].end;
-}
-function showToast(msg){
-  const t = document.getElementById('toast');
-  t.textContent = msg; t.classList.add('show');
-  clearTimeout(t._timer);
-  t._timer = setTimeout(()=>t.classList.remove('show'), 2400);
-}
-function monthKey(dateStr){ return dateStr.slice(0,7); }
-function monthLabel(key){
-  const [y,m] = key.split('-').map(Number);
-  const dt = new Date(y, m-1, 1);
-  const s = dt.toLocaleDateString('es-ES',{month:'long',year:'numeric'});
-  return s.charAt(0).toUpperCase()+s.slice(1);
-}
-function computeTaskStats(entriesList){
-  const workEntries = entriesList.filter(e=>{ const t=getTask(e.taskId); return t && !t.isBreak; });
-  const totalHours = workEntries.reduce((s,e)=>s+durationHours(e.start,e.end),0);
-  const byTask = {};
-  workEntries.forEach(e=>{
-    const t = getTask(e.taskId);
-    if(!t) return;
-    if(!byTask[t.id]) byTask[t.id] = {task:t, count:0, hours:0};
-    byTask[t.id].count += 1;
-    byTask[t.id].hours += durationHours(e.start,e.end);
-  });
-  const rows = Object.values(byTask).sort((a,b)=>b.hours-a.hours).map(r=>({
-    ...r, pct: totalHours>0 ? (r.hours/totalHours*100) : 0
-  }));
-  return { totalHours, count: workEntries.length, rows };
-}
-
-/* ============ WHEEL TIME PICKER ============ */
-const WHEEL_ITEM_H = 36;
-const HOUR_OPTIONS = Array.from({length:24}, (_,i)=>pad(i));
-const MIN_OPTIONS = Array.from({length:60}, (_,i)=>pad(i));
-
-function wheelColHtml(options){
-  return `<div class="wheel-track">${options.map(o=>`<div class="wheel-item">${o}</div>`).join('')}</div>`;
-}
-
-function wheelPickerHtml(label){
+  // Use data-wid + data-key so we don't need inline handlers that rebuild DOM
+  const wid = w.id;
   return `
-    <div class="wheel-block">
-      ${label ? `<div class="wb-label">${label}</div>` : ''}
-      <div class="wheel-group">
-        <div class="wheel-fade-top"></div>
-        <div class="wheel-col wheel-hours">${wheelColHtml(HOUR_OPTIONS)}</div>
-        <div class="wheel-sep">:</div>
-        <div class="wheel-col wheel-mins">${wheelColHtml(MIN_OPTIONS)}</div>
-        <div class="wheel-fade-bottom"></div>
-        <div class="wheel-highlight"></div>
-      </div>
-    </div>`;
-}
-
-// Wires up scroll-snap behaviour on a wheel block that was just inserted into the DOM.
-// rootEl: the .wheel-block element. initialHHMM: 'HH:MM'. onChange(hhmm) fires whenever a value settles.
-function initWheelPicker(rootEl, initialHHMM, onChange){
-  const [ih, im] = initialHHMM.split(':').map(Number);
-  const hourCol = rootEl.querySelector('.wheel-hours');
-  const minCol = rootEl.querySelector('.wheel-mins');
-  let curH = ih;
-  let curM = im % 60;
-
-  function setup(col, options, currentVal, onSettle){
-    const idx = options.indexOf(pad(currentVal));
-    const safeIdx = idx>=0 ? idx : 0;
-    col.scrollTop = safeIdx*WHEEL_ITEM_H;
-    markActive(col, safeIdx);
-    let settleTimer=null;
-    col.addEventListener('scroll', ()=>{
-      clearTimeout(settleTimer);
-      settleTimer = setTimeout(()=>{
-        let idx2 = Math.round(col.scrollTop/WHEEL_ITEM_H);
-        idx2 = Math.max(0, Math.min(options.length-1, idx2));
-        col.scrollTo({top: idx2*WHEEL_ITEM_H, behavior:'smooth'});
-        markActive(col, idx2);
-        onSettle(parseInt(options[idx2],10));
-      }, 110);
-    });
-    col.querySelectorAll('.wheel-item').forEach((item,i)=>{
-      item.addEventListener('click', ()=>{
-        col.scrollTo({top:i*WHEEL_ITEM_H, behavior:'smooth'});
-        markActive(col, i);
-        onSettle(parseInt(options[i],10));
-      });
-    });
-  }
-  function markActive(col, idx){
-    col.querySelectorAll('.wheel-item').forEach((it,i)=> it.classList.toggle('wi-active', i===idx));
-  }
-
-  setup(hourCol, HOUR_OPTIONS, curH, (v)=>{ curH=v; onChange(pad(curH)+':'+pad(curM)); });
-  setup(minCol, MIN_OPTIONS, curM, (v)=>{ curM=v; onChange(pad(curH)+':'+pad(curM)); });
-}
-
-/* ============ APP STATE ============ */
-let activeTab = 'hoy';
-let selectedDate = todayStr();
-let historialPeriodType = 'month';
-let historialDayValue = todayStr();
-let historialMonthValue = todayStr().slice(0,7);
-let historialYearValue = new Date().getFullYear().toString();
-let statsPeriodType = 'month';
-let statsDayValue = todayStr();
-let statsMonthValue = todayStr().slice(0,7);
-let statsYearValue = new Date().getFullYear().toString();
-let resetPeriodType = 'day';
-let resetDayValue = todayStr();
-let resetMonthValue = todayStr().slice(0,7);
-let resetYearValue = new Date().getFullYear().toString();
-let festivosOpen = false;
-let extrasPeriodType = 'month';
-let extrasDayValue = todayStr();
-let extrasMonthValue = todayStr().slice(0,7);
-let extrasYearValue = new Date().getFullYear().toString();
-let reportPeriodType = 'day';
-let reportDayValue = todayStr();
-let reportMonthValue = todayStr().slice(0,7);
-let reportYearValue = new Date().getFullYear().toString();
-let sheetStartTime = null;
-let sheetEndTime = null;
-
-/* ============ RENDER: SHELL ============ */
-function render(){
-  const app = document.getElementById('app');
-  const {wd, md} = dateLabel(todayStr());
-  const todayEntries = entriesForDate(todayStr());
-  const todayStats = computeTaskStats(todayEntries);
-  const allStats = computeTaskStats(state.entries);
-  const thisMonthKey = todayStr().slice(0,7);
-  const monthEntries = state.entries.filter(e=>monthKey(e.date)===thisMonthKey);
-  const monthStats = computeTaskStats(monthEntries);
-
-  app.innerHTML = `
-    <div class="topbar">
-      <div class="brand-row">
-        <div class="brand">
-          <div class="brand-mark">RT</div>
-          <div>
-            <div class="brand-name">Rotaciones</div>
-            <div class="brand-sub">Control de tareas</div>
-          </div>
-        </div>
-        <div class="header-date">
-          <div class="d1">${wd.charAt(0).toUpperCase()+wd.slice(1)}</div>
-          <div class="d2">${md}</div>
-        </div>
-      </div>
-      <div class="kpi-strip">
-        <div class="kpi"><div class="lbl">Hoy</div><div class="val">${fmtHM(todayStats.totalHours)}</div></div>
-        <div class="kpi"><div class="lbl">Este mes</div><div class="val">${fmtHoursDec(monthStats.totalHours)}h</div></div>
-        <div class="kpi"><div class="lbl">Total histórico</div><div class="val">${fmtHoursDec(allStats.totalHours)}h</div></div>
-      </div>
-    </div>
-    <div class="content" id="contentArea"></div>
-    ${activeTab==='hoy' ? '<button class="fab" id="fabBtn" title="Registro manual">✎</button>' : ''}
-    <div class="tabbar">
-      ${tabBtn('hoy','📋','Hoy')}
-      ${tabBtn('historial','🗂','Historial')}
-      ${tabBtn('stats','📊','Estadísticas')}
-      ${tabBtn('extras','⏱','Extras')}
-      ${tabBtn('informes','🖨','Informes')}
-      ${tabBtn('tareas','🏷','Tareas')}
-    </div>
-  `;
-  document.getElementById('fabBtn')?.addEventListener('click', ()=>openEntrySheet());
-  document.querySelectorAll('.tab-btn').forEach(b=>{
-    b.addEventListener('click', ()=>{ activeTab=b.dataset.tab; render(); });
-  });
-  renderContent();
-}
-function tabBtn(id,icon,label){
-  return `<button class="tab-btn ${activeTab===id?'active':''}" data-tab="${id}">
-    <span class="ic">${icon}</span><span>${label}</span>
-  </button>`;
-}
-
-/* ============ CONTENT ROUTER ============ */
-function renderContent(){
-  const c = document.getElementById('contentArea');
-  stopLiveElapsedTicker();
-  if(activeTab==='hoy') c.innerHTML = renderHoy();
-  else if(activeTab==='historial') c.innerHTML = renderHistorial();
-  else if(activeTab==='stats') c.innerHTML = renderStats();
-  else if(activeTab==='extras') c.innerHTML = renderExtras();
-  else if(activeTab==='informes') c.innerHTML = renderInformes();
-  else if(activeTab==='tareas') c.innerHTML = renderTareas();
-  attachContentHandlers();
-  if(activeTab==='hoy' && state.activeSession) startLiveElapsedTicker();
-}
-
-/* ---- HOY ---- */
-function computeLiveWorkedHours(dateStr){
-  return computeJornadaHours(dateStr);
-}
-function usagesForSource(sourceDate){
-  return state.extraUsages.filter(u=>u.sourceDate===sourceDate);
-}
-function totalSpentFromSource(sourceDate){
-  return usagesForSource(sourceDate).reduce((s,u)=>s+u.hours, 0);
-}
-// 1 festive hour is worth 4 normal hours when swapped for time off.
-const FESTIVE_EQUIVALENCE = 4;
-// `hours` = what is taken out of the source day's extra pool;
-// `enjoyed` = the time off actually taken (hours x factor); factor 1 or 4.
-function addExtraUsage(sourceDate, usedDate, hours, note, enjoyed, factor){
-  state.extraUsages.push({ id: makeId(), sourceDate, usedDate, hours, note: note||'',
-    enjoyed: (enjoyed===undefined ? hours : enjoyed), factor: factor||1 });
-}
-function usageEnjoyed(u){ return (typeof u.enjoyed === 'number') ? u.enjoyed : u.hours; }
-function deleteExtraUsage(id){
-  state.extraUsages = state.extraUsages.filter(u=>u.id!==id);
-}
-// "Horas realizadas" (worked, per the jornada rules) minus whatever has
-// already been used/spent from that day's extra pool (possibly on other
-// days) = the net figure used for the extra-hours calculation.
-function computeNetDayHours(dateStr){
-  const worked = computeLiveWorkedHours(dateStr);
-  const spent = totalSpentFromSource(dateStr);
-  return { worked, spent, net: worked - spent };
-}
-function extraBadgeHtml(diff, festive){
-  if(Math.abs(diff) < 0.01) return festive ? `<span class="extra-badge neutral">Festivo</span>` : `<span class="extra-badge neutral">En jornada</span>`;
-  if(diff>0) return `<span class="extra-badge up">+${fmtHM(diff)} ${festive?'extra festiva':'extra'}</span>`;
-  return `<span class="extra-badge down">-${fmtHM(-diff)}</span>`;
-}
-function dayExtraBannerHtml(dateStr){
-  const festive = isHoliday(dateStr);
-  const standard = standardFor(dateStr);
-  const { worked, spent, net } = computeNetDayHours(dateStr);
-  const diff = net - standard;
-  const label = festive ? `🎉 Festivo · ${holidayName(dateStr)}` : `Jornada (${fmtHM(standard)})`;
-  return `<div class="day-extra-banner" id="dayExtraBanner">
-      <span class="deb-lbl">${label}</span>
-      <span class="deb-worked">${fmtHM(net)}${spent>0?` <span style="color:var(--muted);font-weight:400;">(−${fmtHM(spent)} gastadas)</span>`:''}</span>
-      ${extraBadgeHtml(diff, festive)}
-    </div>
-    `;
-}
-// Separate from the banner (which is re-rendered every second while a task runs)
-function dayFestiveToggleHtml(dateStr){
-  return isHoliday(dateStr)
-    ? `<button type="button" class="link-btn" id="toggleFestiveBtn" data-festdate="${dateStr}" style="margin:-8px 0 14px;">Quitar festivo de este día</button>`
-    : `<button type="button" class="link-btn" id="toggleFestiveBtn" data-festdate="${dateStr}" style="margin:-8px 0 14px;">🎉 Marcar este día como festivo</button>`;
-}
-
-function groupedChipGridHtml(chipBuilderFn){
-  const groups = {};
-  sortedTasks().forEach(t=>{
-    const letter = stripAccents((t.name.trim()[0]||'#').toUpperCase());
-    if(!groups[letter]) groups[letter] = [];
-    groups[letter].push(t);
-  });
-  return Object.keys(groups).map(letter=>`
-    <div class="letter-group">
-      <div class="letter-header">${letter}</div>
-      <div class="qa-grid">${groups[letter].map(chipBuilderFn).join('')}</div>
-    </div>`).join('');
-}
-
-function renderHoy(){
-  const {wd, md} = dateLabel(selectedDate);
-  const isToday = selectedDate===todayStr();
-
-  const nav = `
-    <div class="date-nav">
-      <button id="prevDay">‹</button>
-      <div class="date-display"><strong>${wd.charAt(0).toUpperCase()+wd.slice(1)}</strong><span>${md}</span></div>
-      <button id="nextDay">›</button>
-    </div>
-    ${dayExtraBannerHtml(selectedDate)}
-    ${dayFestiveToggleHtml(selectedDate)}`;
-
-  let quickAdd = '';
-  if(!isToday){
-    quickAdd = `
-      <div class="section-head"><h2>Registrar tarea</h2></div>
-      <div class="empty-state" style="margin-bottom:18px;">
-        <div class="big">Cronómetro solo para hoy</div>
-        El inicio/fin automático solo aplica al día actual. Usa el botón ✎ para añadir o corregir un registro en esta fecha.
-      </div>`;
-  } else if(state.activeSession){
-    const activeTask = getTask(state.activeSession.taskId);
-    quickAdd = `
-      <div class="section-head"><h2>Registrar tarea</h2></div>
-      <div class="card quickadd">
-        <div class="session-live">
-          <div class="session-dot" style="background:${activeTask ? activeTask.color : '#999'}"></div>
-          <div class="session-info">
-            <div class="session-task-name">${activeTask ? activeTask.name : 'Tarea'}</div>
-            <div class="session-since">Desde las ${state.activeSession.startHHMM}</div>
-          </div>
-          <div class="session-elapsed" id="liveElapsed">00:00:00</div>
-        </div>
-        <button class="btn-stop" id="stopSessionBtn">⏹ Detener tarea</button>
-        <div class="qa-hint">O cambia directamente a otra tarea</div>
-        <div id="qaGrid">
-          ${groupedChipGridHtml(t=>`
-            <button type="button" class="qa-chip ${t.isBreak?'break':''} ${t.id===state.activeSession.taskId?'running':''}" data-quicktask="${t.id}">
-              <span class="dot" style="background:${t.color}"></span>${t.name}${t.id===state.activeSession.taskId?' · en curso':''}
-            </button>`)}
-        </div>
-        <button type="button" class="link-btn" id="manualEntryLink" style="margin-top:12px;">✎ Añadir manualmente en su lugar</button>
-      </div>`;
-  } else {
-    quickAdd = `
-      <div class="section-head"><h2>Registrar tarea</h2></div>
-      <div class="card quickadd">
-        <div class="qa-hint" style="margin-top:0;">Toca la tarea que empiezas ahora mismo</div>
-        <div id="qaGrid">
-          ${groupedChipGridHtml(t=>`
-            <button type="button" class="qa-chip ${t.isBreak?'break':''}" data-quicktask="${t.id}">
-              <span class="dot" style="background:${t.color}"></span>${t.name}
-            </button>`)}
-        </div>
-        <button type="button" class="link-btn" id="manualEntryLink" style="margin-top:12px;">✎ Añadir manualmente en su lugar</button>
-      </div>`;
-  }
-
-  const entries = entriesForDate(selectedDate);
-  const logHead = `<h2>Registro del día <span class="num">${entries.length}</span></h2>`;
-  if(entries.length===0){
-    return nav + quickAdd + `<div class="section-head">${logHead}</div><div class="empty-state"><div class="big">Sin registros todavía</div>Toca una tarea arriba para empezar a cronometrarla.</div>`;
-  }
-  const rows = entries.map(e=>logRow(e)).join('');
-  return nav + quickAdd + `<div class="section-head">${logHead}</div><div class="log-table">
-      <div class="log-head"><div>Hora</div><div>Tarea</div><div style="text-align:right">Dur.</div><div></div></div>
-      ${rows}
-    </div>`;
-}
-
-function stopActiveSession(opts){
-  opts = opts || {};
-  if(!state.activeSession) return;
-  const session = state.activeSession;
-  const now = new Date();
-  const endHHMM = pad(now.getHours())+':'+pad(now.getMinutes());
-  const task = getTask(session.taskId);
-  if(endHHMM !== session.startHHMM){
-    state.entries.push({ id: makeId(), date: session.date, start: session.startHHMM, end: endHHMM, taskId: session.taskId });
-  }
-  state.activeSession = null;
-  scheduleSave();
-  if(!opts.silent){
-    render();
-    showToast((task ? task.name : 'Tarea') + ' detenida');
-  }
-}
-
-/* -- live elapsed-time ticker for the running session -- */
-let liveElapsedHandle = null;
-function stopLiveElapsedTicker(){
-  if(liveElapsedHandle){ clearInterval(liveElapsedHandle); liveElapsedHandle=null; }
-}
-function startLiveElapsedTicker(){
-  stopLiveElapsedTicker();
-  const el = document.getElementById('liveElapsed');
-  if(!el || !state.activeSession) return;
-  function tick(){
-    const el2 = document.getElementById('liveElapsed');
-    if(!el2 || !state.activeSession){ stopLiveElapsedTicker(); return; }
-    const secs = Math.max(0, Math.floor((Date.now() - state.activeSession.startEpochMs)/1000));
-    const h = Math.floor(secs/3600), m = Math.floor((secs%3600)/60), s = secs%60;
-    el2.textContent = pad(h)+':'+pad(m)+':'+pad(s);
-    const banner = document.getElementById('dayExtraBanner');
-    if(banner && selectedDate===todayStr()) banner.outerHTML = dayExtraBannerHtml(selectedDate);
-  }
-  tick();
-  liveElapsedHandle = setInterval(tick, 1000);
-}
-
-function logRow(e){
-  const task = getTask(e.taskId);
-  if(!task) return '';
-  const h = durationHours(e.start,e.end);
-  return `
-    <div class="log-row" data-edit="${e.id}">
-      <div class="log-time">${e.start}<br>${e.end}</div>
-      <div class="log-task"><span class="dot" style="background:${task.color}"></span><span class="name">${task.name}</span></div>
-      <div class="log-dur">${task.isBreak ? '—' : fmtHM(h)}</div>
-      <div class="log-chevron">›</div>
-    </div>`;
-}
-
-/* ---- shared day/month/year/all period picker (used by Historial & Estadisticas) ---- */
-function periodTypeChipsHtml(prefix, current){
-  const icons = {day:'📅',month:'🗓',year:'📆',all:'🗂'};
-  const labels = {day:'Día',month:'Mes',year:'Año',all:'Todo'};
-  return ['day','month','year','all'].map(k=>
-    `<div class="chip ${current===k?'active':''}" data-${prefix}type="${k}">${icons[k]} ${labels[k]}</div>`
-  ).join('');
-}
-function periodPickerFieldHtml(prefix, type, dayVal, monthVal, yearVal){
-  if(type==='day'){
-    return `<div class="form-field"><label class="field-label">Elige el día</label><input type="date" id="${prefix}DayInput" value="${dayVal}"></div>`;
-  }
-  if(type==='month'){
-    return `<div class="form-field"><label class="field-label">Elige el mes</label><input type="month" id="${prefix}MonthInput" value="${monthVal}"></div>`;
-  }
-  if(type==='year'){
-    const years = yearOptionsList();
-    return `<div class="form-field"><label class="field-label">Elige el año</label>
-      <select id="${prefix}YearInput">${years.map(y=>`<option value="${y}" ${y===yearVal?'selected':''}>${y}</option>`).join('')}</select></div>`;
-  }
-  return `<div class="section-note">Incluye todos los registros guardados, de cualquier fecha.</div>`;
-}
-function filterEntriesByPeriod(type, dayVal, monthVal, yearVal){
-  if(type==='day') return entriesForDate(dayVal);
-  if(type==='month') return state.entries.filter(e=>monthKey(e.date)===monthVal);
-  if(type==='year') return state.entries.filter(e=>e.date.slice(0,4)===yearVal);
-  return state.entries.slice();
-}
-function isDateInPeriod(dateStr, type, dayVal, monthVal, yearVal){
-  if(type==='day') return dateStr===dayVal;
-  if(type==='month') return monthKey(dateStr)===monthVal;
-  if(type==='year') return dateStr.slice(0,4)===yearVal;
-  return true;
-}
-function periodLabelText(type, dayVal, monthVal, yearVal){
-  if(type==='day') return dateLabel(dayVal).md;
-  if(type==='month') return monthLabel(monthVal);
-  if(type==='year') return 'Año '+yearVal;
-  return 'Historial completo';
-}
-function summaryCardHtml(stats, periodLabel){
-  return `<div class="card donut-card">
-      <div class="donut" style="background:${donutGradient(stats.rows)}">
-        <div class="hole"><div class="n">${fmtHoursDec(stats.totalHours)}</div><div class="u">horas</div></div>
-      </div>
-      <div class="donut-meta">
-        <div class="row"><span>Registros</span><strong>${stats.count}</strong></div>
-        <div class="row"><span>Tareas distintas</span><strong>${stats.rows.length}</strong></div>
-        <div class="row"><span>Periodo</span><strong>${periodLabel}</strong></div>
-      </div>
-    </div>`;
-}
-function statRowsHtml(rows){
-  return rows.map(r=>`
-      <div class="stat-row">
-        <div class="top">
-          <div class="name"><span class="dot" style="background:${r.task.color}"></span>${r.task.name}</div>
-          <div class="figures"><b>${r.count}×</b> · <b>${fmtHoursDec(r.hours)}h</b> · <b>${r.pct.toFixed(1)}%</b></div>
-        </div>
-        <div class="bar-bg"><div class="bar-fill" style="width:${r.pct}%;background:${r.task.color}"></div></div>
-      </div>`).join('');
-}
-
-/* ---- HISTORIAL ---- */
-function renderHistorial(){
-  const chips = `<div class="month-scroller">${periodTypeChipsHtml('historial', historialPeriodType)}</div>`;
-  const picker = `<div class="card" style="margin-bottom:16px;">${periodPickerFieldHtml('historial', historialPeriodType, historialDayValue, historialMonthValue, historialYearValue)}</div>`;
-
-  const filtered = filterEntriesByPeriod(historialPeriodType, historialDayValue, historialMonthValue, historialYearValue);
-  if(filtered.length===0){
-    return chips + picker + `<div class="empty-state"><div class="big">Sin registros en este periodo</div>Prueba con otro día, mes o año, o registra tareas en la pestaña "Hoy".</div>`;
-  }
-  const stats = computeTaskStats(filtered);
-  const label = periodLabelText(historialPeriodType, historialDayValue, historialMonthValue, historialYearValue);
-  const summary = summaryCardHtml(stats, label);
-  const statRows = statRowsHtml(stats.rows);
-
-  const dates = [...new Set(filtered.map(e=>e.date))].sort((a,b)=>b.localeCompare(a));
-  const dayLog = dates.map(d=>{
-    const dayEntries = entriesForDate(d);
-    const dayStats = computeTaskStats(dayEntries);
-    const rows = dayEntries.map(e=>logRow(e)).join('');
-    const diff = computeNetDayHours(d).net - standardFor(d);
-    return `<div class="day-block">
-      <div class="day-block-head"><span class="d">${shortDateLabel(d)}</span><span class="h">${isHoliday(d)?'🎉 ':''}${fmtHM(dayStats.totalHours)} ${extraBadgeHtml(diff, isHoliday(d))}</span></div>
-      <div class="log-table">${rows}</div>
-    </div>`;
-  }).join('');
-
-  return chips + picker + summary
-    + `<div class="section-head"><h2>Reparto por tarea <span class="num">${stats.rows.length}</span></h2></div>`
-    + statRows
-    + `<div class="section-head"><h2>Registro detallado</h2></div>`
-    + dayLog;
-}
-
-/* ---- ESTADISTICAS ---- */
-function donutGradient(rows){
-  if(rows.length===0) return 'conic-gradient(#e2e5ea 0% 100%)';
-  let acc=0; const stops=[];
-  rows.forEach(r=>{
-    const start=acc, end=acc+r.pct;
-    stops.push(`${r.task.color} ${start}% ${end}%`);
-    acc=end;
-  });
-  if(acc<100) stops.push(`#e2e5ea ${acc}% 100%`);
-  return `conic-gradient(${stops.join(', ')})`;
-}
-
-function computePreviousPeriodStats(){
-  if(statsPeriodType==='all') return null;
-  let prevDay=null, prevMonth=null, prevYear=null;
-  if(statsPeriodType==='day'){
-    const [y,m,d] = statsDayValue.split('-').map(Number);
-    const dt = new Date(y, m-1, d); dt.setDate(dt.getDate()-1);
-    prevDay = dt.getFullYear()+'-'+pad(dt.getMonth()+1)+'-'+pad(dt.getDate());
-  } else if(statsPeriodType==='month'){
-    const [y,m] = statsMonthValue.split('-').map(Number);
-    let py=y, pm=m-1; if(pm===0){ pm=12; py=y-1; }
-    prevMonth = py+'-'+pad(pm);
-  } else if(statsPeriodType==='year'){
-    prevYear = (parseInt(statsYearValue,10)-1).toString();
-  }
-  return computeTaskStats(filterEntriesByPeriod(statsPeriodType, prevDay, prevMonth, prevYear));
-}
-function deltaBadgeHtml(current, previous){
-  if(previous===null) return '';
-  const diff = current - previous;
-  if(Math.abs(diff) < 0.01 && previous===0) return `<div class="kpi-delta neutral">Sin datos previos</div>`;
-  const sign = diff>0 ? '▲' : (diff<0 ? '▼' : '●');
-  const cls = diff>0 ? 'up' : (diff<0 ? 'down' : 'neutral');
-  return `<div class="kpi-delta ${cls}">${sign} ${fmtHoursDec(Math.abs(diff))}h vs anterior</div>`;
-}
-
-function renderStats(){
-  const chips = `<div class="month-scroller">${periodTypeChipsHtml('stats', statsPeriodType)}</div>`;
-  const picker = `<div class="card" style="margin-bottom:16px;">${periodPickerFieldHtml('stats', statsPeriodType, statsDayValue, statsMonthValue, statsYearValue)}</div>`;
-
-  const filtered = filterEntriesByPeriod(statsPeriodType, statsDayValue, statsMonthValue, statsYearValue);
-  if(filtered.length===0){
-    return chips + picker + `<div class="empty-state"><div class="big">Aún no hay datos</div>Registra tareas para ver aquí el análisis por tipo de tarea.</div>`;
-  }
-  const stats = computeTaskStats(filtered);
-  const label = periodLabelText(statsPeriodType, statsDayValue, statsMonthValue, statsYearValue);
-  const avgPerEntry = stats.count>0 ? stats.totalHours/stats.count : 0;
-  const topTask = stats.rows[0];
-  const prevStats = computePreviousPeriodStats();
-
-  const kpiGrid = `<div class="stats-kpi-grid">
-      <div class="stats-kpi-card">
-        <div class="lbl">Horas totales</div>
-        <div class="val">${fmtHoursDec(stats.totalHours)}h</div>
-        ${prevStats ? deltaBadgeHtml(stats.totalHours, prevStats.totalHours) : ''}
-      </div>
-      <div class="stats-kpi-card">
-        <div class="lbl">Registros</div>
-        <div class="val">${stats.count}</div>
-        <div class="kpi-delta neutral">${stats.rows.length} tareas distintas</div>
-      </div>
-      <div class="stats-kpi-card">
-        <div class="lbl">Media por registro</div>
-        <div class="val">${fmtHM(avgPerEntry)}</div>
-        <div class="kpi-delta neutral">por entrada registrada</div>
-      </div>
-      <div class="stats-kpi-card">
-        <div class="lbl">Tarea principal</div>
-        <div class="val" style="font-size:14.5px;line-height:1.3;">${topTask ? topTask.task.name : '—'}</div>
-        <div class="kpi-delta neutral">${topTask ? topTask.pct.toFixed(1)+'% del periodo' : ''}</div>
-      </div>
-    </div>`;
-
-  const rankingRows = stats.rows.map((r,i)=>`
-      <div class="stat-row">
-        <div class="top">
-          <div class="name"><span class="rank-badge">${i+1}</span><span class="dot" style="background:${r.task.color}"></span>${r.task.name}</div>
-          <div class="figures"><b>${r.count}×</b> · <b>${fmtHoursDec(r.hours)}h</b> · <b>${r.pct.toFixed(1)}%</b></div>
-        </div>
-        <div class="bar-bg"><div class="bar-fill" style="width:${r.pct}%;background:${r.task.color}"></div></div>
-      </div>`).join('');
-
-  return chips + picker
-    + `<div class="section-head"><h2>Panel del periodo <span class="num">${label}</span></h2></div>`
-    + kpiGrid
-    + summaryCardHtml(stats, label)
-    + `<div class="section-head"><h2>Clasificación de tareas <span class="num">${stats.rows.length}</span></h2></div>`
-    + rankingRows;
-}
-
-/* ---- EXTRAS (horas extra sobre la jornada estándar) ---- */
-function festivosManagerHtml(year){
-  const list = Object.entries(state.holidays||{}).filter(([d])=>d.slice(0,4)===String(year)).sort((a,b)=>a[0].localeCompare(b[0]));
-  const rows = list.map(([d,h])=>`
-    <div class="log-row" style="grid-template-columns:1fr 26px;cursor:default;">
-      <div class="log-task" style="flex-direction:column;align-items:flex-start;gap:0;">
-        <span class="name">${h.name}</span>
-        <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:var(--muted);margin-top:2px;">${shortDateLabel(d)} · ${h.source==='manual'?'manual':'calendario oficial'}</div>
-      </div>
-      <button class="icon-btn" data-delholiday="${d}">✕</button>
-    </div>`).join('');
-  const defaultDate = todayStr().slice(0,4)===String(year) ? todayStr() : year+'-01-01';
-  return `<details class="card fest-details" id="festivosDetails" ${festivosOpen?'open':''} style="margin-bottom:18px;">
-      <summary>🎉 Festivos ${year} <span class="num-pill">${list.length}</span></summary>
-      <div class="section-note" style="margin:10px 0 12px;">Calendario laboral de A Coruña. En un día festivo no hay jornada estándar: todo lo trabajado cuenta como extra. La pausa de comida también cuenta si pasas de 6 horas; si no, se descuenta.</div>
-      ${list.length ? `<div class="log-table" style="margin-bottom:14px;">${rows}</div>` : `<div class="section-note" style="margin-bottom:14px;">No hay festivos anotados en este año.</div>`}
-      <label class="field-label">Añadir festivo a mano</label>
-      <div class="form-field" style="margin-bottom:8px;"><input type="date" id="newHolidayDate" value="${defaultDate}"></div>
-      <div class="form-field" style="margin-bottom:10px;"><input type="text" id="newHolidayName" placeholder="Nombre (opcional)"></div>
-      <button class="btn-primary" id="addHolidayBtn" style="width:100%;">➕ Añadir festivo</button>
-    </details>`;
-}
-
-function renderExtras(){
-  const standard = state.settings.dailyStandardHours;
-  const chips = `<div class="month-scroller">${periodTypeChipsHtml('extras', extrasPeriodType)}</div>`;
-  const picker = `<div class="card" style="margin-bottom:14px;">${periodPickerFieldHtml('extras', extrasPeriodType, extrasDayValue, extrasMonthValue, extrasYearValue)}</div>`;
-
-  const breakMin = getBreakMinutes();
-  const standardSetting = `
-    <div class="card" style="margin-bottom:18px;">
-      <label class="field-label">Jornada diaria estándar</label>
-      <div style="display:flex;align-items:center;gap:10px;margin-bottom:14px;">
-        <input type="number" id="dailyStandardInput" step="0.25" min="0" max="24" value="${standard}" style="width:100px;">
-        <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--muted);">horas / día (${fmtHM(standard)})</span>
-      </div>
-      <label class="field-label">Pausa de comida no contabilizada</label>
-      <div style="display:flex;align-items:center;gap:10px;">
-        <input type="number" id="breakMinutesInput" step="5" min="0" max="180" value="${breakMin}" style="width:100px;">
-        <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:var(--muted);">minutos</span>
-      </div>
-      <div class="section-note" style="margin-top:10px;">Las horas extra se calculan desde tu primer fichaje hasta el último de ese día, restando siempre esta pausa — da igual que anotes "Comida" con su propia duración o no.</div>
-    </div>`;
-
-  const festYear = extrasPeriodType==='day' ? extrasDayValue.slice(0,4)
-    : extrasPeriodType==='month' ? extrasMonthValue.slice(0,4)
-    : extrasPeriodType==='year' ? extrasYearValue
-    : String(new Date().getFullYear());
-  const festivosHtml = festivosManagerHtml(festYear);
-
-  const filtered = filterEntriesByPeriod(extrasPeriodType, extrasDayValue, extrasMonthValue, extrasYearValue);
-  const dates = [...new Set(filtered.map(e=>e.date))].sort((a,b)=>b.localeCompare(a));
-
-  if(dates.length===0){
-    return chips + picker + standardSetting + festivosHtml + `<div class="empty-state"><div class="big">Sin registros en este periodo</div>Prueba con otro día, mes o año.</div>`;
-  }
-
-  let totalExtra=0, totalFestExtra=0, totalDeficit=0, daysOver=0, daysFest=0, daysUnder=0, daysOnTarget=0;
-  const dayRows = dates.map(d=>{
-    const festive = isHoliday(d);
-    const worked = computeLiveWorkedHours(d);
-    const spent = totalSpentFromSource(d);
-    // On a festivo the standard workday is 0: everything worked is extra festiva.
-    const rawDiff = worked - standardFor(d); // gross extra/deficit that day actually generated
-    const remaining = rawDiff - spent;
-    if(festive){
-      // festive hours are extra hours too: they add to the overall total and are also shown on their own
-      if(rawDiff > 0.01){ totalExtra += rawDiff; daysOver++; totalFestExtra += rawDiff; daysFest++; }
-    } else if(rawDiff > 0.01){ totalExtra += rawDiff; daysOver++; }
-    else if(rawDiff < -0.01){ totalDeficit += -rawDiff; daysUnder++; }
-    else { daysOnTarget++; }
-    return { date:d, festive, worked, spent, rawDiff, remaining };
-  });
-
-  const kpiGrid = `<div class="stats-kpi-grid">
-      <div class="stats-kpi-card">
-        <div class="lbl">Horas extra</div>
-        <div class="val" style="color:var(--green);">+${fmtHM(totalExtra)}</div>
-        <div class="kpi-delta neutral">${daysOver} día${daysOver===1?'':'s'} con extra (festivos incluidos)</div>
-      </div>
-      <div class="stats-kpi-card">
-        <div class="lbl">De ellas, festivas</div>
-        <div class="val" style="color:var(--accent-dark);">+${fmtHM(totalFestExtra)}</div>
-        <div class="kpi-delta neutral">${daysFest} festivo${daysFest===1?'':'s'} trabajado${daysFest===1?'':'s'}</div>
-      </div>
-      <div class="stats-kpi-card">
-        <div class="lbl">Horas de menos</div>
-        <div class="val" style="color:${totalDeficit>0?'var(--red)':'var(--ink)'};">${totalDeficit>0?'-':''}${fmtHM(totalDeficit)}</div>
-        <div class="kpi-delta neutral">${daysUnder} día${daysUnder===1?'':'s'} por debajo</div>
-      </div>
-      <div class="stats-kpi-card">
-        <div class="lbl">Días en jornada</div>
-        <div class="val">${daysOnTarget}</div>
-        <div class="kpi-delta neutral">de ${dates.length} días con registros</div>
-      </div>
-    </div>`;
-
-  const rows = dayRows.filter(r=>r.rawDiff>0.01).map(r=>{
-    const fullySpent = r.remaining <= 0.01;
-    const extraColor = fullySpent ? 'var(--muted)' : 'var(--green)';
-    const extraText = fullySpent ? 'Gastada' : ('+'+fmtHM(r.remaining));
-    const festLine = r.festive ? `<div style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:var(--accent-dark);margin-top:2px;">🎉 Festivo · ${holidayName(r.date)}</div>` : '';
-    const spentLine = r.spent>0 ? `<div style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:var(--muted);margin-top:2px;">-${fmtHM(r.spent)} gastadas</div>` : '';
-    return `
-      <div class="log-row" data-daydetail="${r.date}" style="grid-template-columns:1fr 70px 90px 18px;">
-        <div class="log-task" style="flex-direction:column;align-items:flex-start;gap:0;">
-          <span class="name">${shortDateLabel(r.date)}</span>${festLine}${spentLine}
-        </div>
-        <div class="log-dur">${fmtHM(r.worked)}</div>
-        <div style="text-align:right;font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:700;color:${extraColor};">${extraText}</div>
-        <div class="log-chevron">›</div>
-      </div>`;
-  }).join('');
-  const extraDaysCount = dayRows.filter(r=>r.rawDiff>0.01).length;
-
-  const breakdownBody = extraDaysCount>0
-    ? `<div class="log-table"><div class="log-head" style="grid-template-columns:1fr 70px 90px 18px;"><div>Día</div><div>Horas</div><div style="text-align:right">Extra</div><div></div></div>${rows}</div>`
-    : `<div class="empty-state"><div class="big">Ningún día con horas extra</div>En este periodo no hay jornadas por encima de ${fmtHM(standard)} ni festivos trabajados.</div>`;
-
-  // Days on which extra hours were actually spent (usedDate), within the selected period
-  const usagesInPeriod = state.extraUsages.filter(u=>isDateInPeriod(u.usedDate, extrasPeriodType, extrasDayValue, extrasMonthValue, extrasYearValue));
-  const spentByUsedDate = {};
-  usagesInPeriod.forEach(u=>{
-    if(!spentByUsedDate[u.usedDate]) spentByUsedDate[u.usedDate] = { total:0, items:[] };
-    spentByUsedDate[u.usedDate].total += usageEnjoyed(u);
-    spentByUsedDate[u.usedDate].items.push(u);
-  });
-  const spentDates = Object.keys(spentByUsedDate).sort((a,b)=>b.localeCompare(a));
-  const spentSectionHtml = spentDates.length===0 ? '' : (
-    `<div class="section-head"><h2>Días en que gastaste horas extra <span class="num">${spentDates.length}</span></h2></div>`
-    + `<div class="section-note" style="margin-bottom:10px;">Toca un día para ver o quitar los gastos anotados ahí.</div>`
-    + `<div class="log-table" style="margin-bottom:6px;">${spentDates.map(d=>{
-        const info = spentByUsedDate[d];
-        const sources = [...new Set(info.items.map(u=>u.sourceDate))];
-        const sourcesLabel = sources.length===1 ? `de ${shortDateLabel(sources[0])}` : `de ${sources.length} días distintos`;
-        return `
-          <div class="log-row" data-spentdaydetail="${d}" style="grid-template-columns:1fr 90px 18px;">
-            <div class="log-task" style="flex-direction:column;align-items:flex-start;gap:0;">
-              <span class="name">${shortDateLabel(d)}</span>
-              <div style="font-family:'IBM Plex Mono',monospace;font-size:10px;color:var(--muted);margin-top:2px;">${sourcesLabel}</div>
-            </div>
-            <div style="text-align:right;font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:700;color:var(--red);">-${fmtHM(info.total)}</div>
-            <div class="log-chevron">›</div>
-          </div>`;
-      }).join('')}</div>`
-  );
-
-  return chips + picker + standardSetting + festivosHtml + kpiGrid
-    + `<div class="section-head"><h2>Desglose por día <span class="num">${extraDaysCount}</span></h2></div>`
-    + (extraDaysCount>0 ? `<div class="section-note" style="margin-bottom:10px;">Solo se listan los días que generaron horas extra (incluidos festivos trabajados). Toca uno para gastarlas o ver qué queda.</div>` : '')
-    + breakdownBody
-    + spentSectionHtml;
-}
-
-/* ---- day-detail sheet: edit/delete entries and log "horas gastadas" for a single day ---- */
-/* ---- sheet: usages consumed on a given "used" day (across possibly several source days) ---- */
-function openSpentDaySheet(usedDate){
-  const overlay = document.getElementById('sheetOverlay');
-  const content = document.getElementById('sheetContent');
-  const { wd, md } = dateLabel(usedDate);
-
-  function draw(){
-    const usages = state.extraUsages.filter(u=>u.usedDate===usedDate);
-    const total = usages.reduce((s,u)=>s+usageEnjoyed(u),0);
-    const rows = usages.length===0
-      ? `<div class="section-note" style="margin-bottom:14px;">No queda ningún gasto anotado en este día.</div>`
-      : `<div class="log-table" style="margin-bottom:14px;">${usages.map(u=>`
-          <div class="log-row" style="grid-template-columns:1fr 70px 26px;cursor:default;">
-            <div class="log-task"><span class="name">De ${shortDateLabel(u.sourceDate)}${u.factor>1?' · '+fmtHM(u.hours)+' festivas (×'+u.factor+')':''}${u.note?' · '+u.note:''}</span></div>
-            <div class="log-dur">-${fmtHM(usageEnjoyed(u))}</div>
-            <button class="icon-btn" data-delusage2="${u.id}">✕</button>
-          </div>`).join('')}</div>`;
-    content.innerHTML = `
-      <div class="sheet-handle"></div>
-      <h3>${wd.charAt(0).toUpperCase()+wd.slice(1)}, ${md}</h3>
-      <div class="card" style="margin-bottom:16px;display:flex;justify-content:space-between;align-items:center;">
-        <span style="font-size:12.5px;color:var(--muted);">Total gastado ese día</span>
-        <strong style="font-family:'IBM Plex Mono',monospace;color:var(--red);">-${fmtHM(total)}</strong>
-      </div>
-      ${rows}
-      <div class="sheet-actions">
-        <button class="btn-secondary" id="closeSpentSheetBtn" style="flex:1;">Cerrar</button>
-      </div>
-    `;
-    content.querySelectorAll('[data-delusage2]').forEach(el=>{
-      el.addEventListener('click', ()=>{
-        deleteExtraUsage(el.dataset.delusage2);
-        scheduleSave();
-        draw();
-        renderContent();
-        showToast('Gasto eliminado');
-      });
-    });
-    document.getElementById('closeSpentSheetBtn').addEventListener('click', ()=>{
-      closeSheet();
-      renderContent();
-    });
-  }
-  draw();
-  overlay.classList.add('open');
-}
-
-function openDayDetailSheet(sourceDate){
-  const overlay = document.getElementById('sheetOverlay');
-  const content = document.getElementById('sheetContent');
-  const standard = state.settings.dailyStandardHours;
-  const { wd, md } = dateLabel(sourceDate);
-
-  function rawExtraFor(d){
-    return computeLiveWorkedHours(d) - standardFor(d);
-  }
-
-  function figuresHtml(){
-    const rawExtra = rawExtraFor(sourceDate);
-    const spent = totalSpentFromSource(sourceDate);
-    const remaining = rawExtra - spent;
-    return `
-      <div class="card" style="margin-bottom:16px;">
-        <div style="display:flex;justify-content:space-between;font-size:12.5px;color:var(--muted);margin-bottom:4px;"><span>Horas extra ganadas ese día</span><strong style="color:${rawExtra>=0?'var(--green)':'var(--red)'};font-family:'IBM Plex Mono',monospace;">${rawExtra>=0?'+':'-'}${fmtHM(Math.abs(rawExtra))}</strong></div>
-        <div style="display:flex;justify-content:space-between;font-size:12.5px;color:var(--muted);margin-bottom:4px;"><span>Ya gastadas</span><strong id="dayAdjSpentDisplay" style="color:var(--ink);font-family:'IBM Plex Mono',monospace;">-${fmtHM(spent)}</strong></div>
-        <div style="display:flex;justify-content:space-between;font-size:13px;font-weight:700;border-top:1px solid var(--line);margin-top:6px;padding-top:6px;">
-          <span>Extra restante</span>
-          <span id="dayAdjRemainingDisplay" style="font-family:'IBM Plex Mono',monospace;color:${remaining>=0?'var(--green)':'var(--red)'};">${remaining>=0?'+':'-'}${fmtHM(Math.abs(remaining))}</span>
-        </div>
-      </div>`;
-  }
-
-  function festiveBlockHtml(){
-    return isHoliday(sourceDate)
-      ? `<div class="card" style="margin-bottom:14px;display:flex;justify-content:space-between;align-items:center;gap:10px;">
-           <span style="font-size:12.5px;">🎉 <strong>Festivo</strong> · ${holidayName(sourceDate)}<br><span style="color:var(--muted);font-size:11px;">Todo lo trabajado cuenta como extra; la pausa cuenta si pasas de 6 horas.</span></span>
-           <button type="button" class="link-btn" id="sheetToggleFestBtn">Quitar festivo</button>
-         </div>`
-      : `<div style="margin-bottom:14px;"><button type="button" class="link-btn" id="sheetToggleFestBtn">🎉 Marcar este día como festivo</button></div>`;
-  }
-
-  function entriesListHtml(){
-    const entries = entriesForDate(sourceDate);
-    if(entries.length===0) return `<div class="section-note" style="margin-bottom:14px;">Sin registros ese día.</div>`;
-    return `<div class="log-table" style="margin-bottom:16px;">${entries.map(e=>logRow(e)).join('')}</div>`;
-  }
-
-  function usagesListHtml(){
-    const usages = usagesForSource(sourceDate);
-    if(usages.length===0) return `<div class="section-note" style="margin-bottom:12px;">Aún no has gastado nada de este día.</div>`;
-    return `<div class="log-table" style="margin-bottom:12px;">${usages.map(u=>`
-      <div class="log-row" style="grid-template-columns:1fr 70px 26px;cursor:default;">
-        <div class="log-task"><span class="name">${shortDateLabel(u.usedDate)}${u.factor>1?' · '+fmtHM(usageEnjoyed(u))+' disfrutadas (×'+u.factor+')':''}${u.note?' · '+u.note:''}</span></div>
-        <div class="log-dur">-${fmtHM(u.hours)}</div>
-        <button class="icon-btn" data-delusage="${u.id}" style="text-align:right;">✕</button>
-      </div>`).join('')}</div>`;
-  }
-
-  function draw(){
-    content.innerHTML = `
-      <div class="sheet-handle"></div>
-      <h3>${wd.charAt(0).toUpperCase()+wd.slice(1)}, ${md}</h3>
-      ${festiveBlockHtml()}
-      ${figuresHtml()}
-      <div class="section-head" style="margin-top:0;"><h2>Registros de ese día</h2></div>
-      ${entriesListHtml()}
-      <div class="section-head"><h2>Horas ya gastadas de este día</h2></div>
-      ${usagesListHtml()}
-      <div class="card" style="margin-bottom:18px;">
-        <label class="field-label">Añadir un gasto de estas horas extra</label>
-        <div class="form-field" style="margin-bottom:10px;margin-top:8px;">
-          <span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:var(--muted);display:block;margin-bottom:3px;">DÍA EN QUE LAS GASTAS</span>
-          <input type="date" id="usageDateInput" value="${todayStr()}">
-        </div>
-        <div class="form-field" style="margin-bottom:10px;">
-          <div class="form-grid" style="grid-template-columns:1fr 1fr;margin-bottom:0;">
-            <div>
-              <span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:var(--muted);display:block;margin-bottom:3px;">HORAS</span>
-              <input type="number" id="usageHoursInput" step="1" min="0" value="0">
-            </div>
-            <div>
-              <span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:var(--muted);display:block;margin-bottom:3px;">MINUTOS</span>
-              <input type="number" id="usageMinutesInput" step="1" min="0" max="59" value="0">
-            </div>
-          </div>
-        </div>
-        ${isHoliday(sourceDate) ? `
-        <label style="display:flex;align-items:center;gap:8px;margin-bottom:6px;font-size:12.5px;">
-          <input type="checkbox" id="usageEquivInput" checked style="width:auto;margin:0;">
-          Equivalencia festiva: 1 hora festiva = ${FESTIVE_EQUIVALENCE} normales
-        </label>
-        <div id="usageEquivHint" style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;color:var(--accent-dark);margin-bottom:10px;"></div>` : ''}
-        <div class="form-field" style="margin-bottom:10px;">
-          <span style="font-family:'IBM Plex Mono',monospace;font-size:9.5px;color:var(--muted);display:block;margin-bottom:3px;">OBSERVACIÓN (OPCIONAL)</span>
-          <input type="text" id="usageNoteInput" placeholder="Ej. cita médica, gestión personal…">
-        </div>
-        <button class="btn-primary" id="addUsageBtn" style="width:100%;">➕ Añadir gasto</button>
-      </div>
-      <div class="sheet-actions">
-        <button class="btn-danger" id="deleteDayBtn">🗑 Borrar día</button>
-        <button class="btn-secondary" id="closeDaySheetBtn" style="flex:1;">Cerrar</button>
-      </div>
-    `;
-    document.getElementById('sheetToggleFestBtn').addEventListener('click', ()=>{
-      if(isHoliday(sourceDate)){ removeHoliday(sourceDate); showToast('Festivo quitado'); }
-      else { setHoliday(sourceDate, 'Festivo (manual)'); showToast('Marcado como festivo'); }
-      scheduleSave();
-      draw();
-      renderContent();
-    });
-    function updateRemainingDisplay(){
-      const h = parseInt(document.getElementById('usageHoursInput').value, 10) || 0;
-      const m = parseInt(document.getElementById('usageMinutesInput').value, 10) || 0;
-      const enjoyedNow = h + (m/60);
-      const equivEl = document.getElementById('usageEquivInput');
-      const factor = (equivEl && equivEl.checked) ? FESTIVE_EQUIVALENCE : 1;
-      const pending = enjoyedNow / factor;
-      const hintEl = document.getElementById('usageEquivHint');
-      if(hintEl) hintEl.textContent = (factor>1 && enjoyedNow>0) ? `Descuenta ${fmtHM(pending)} de tus extras festivas` : '';
-      const rawExtra = rawExtraFor(sourceDate);
-      const alreadySpent = totalSpentFromSource(sourceDate);
-      const remaining = rawExtra - alreadySpent - pending;
-      const remEl = document.getElementById('dayAdjRemainingDisplay');
-      remEl.textContent = (remaining>=0?'+':'-')+fmtHM(Math.abs(remaining));
-      remEl.style.color = remaining>=0 ? 'var(--green)' : 'var(--red)';
-    }
-    document.getElementById('usageHoursInput').addEventListener('input', updateRemainingDisplay);
-    document.getElementById('usageMinutesInput').addEventListener('input', updateRemainingDisplay);
-    document.getElementById('usageEquivInput')?.addEventListener('change', updateRemainingDisplay);
-    content.querySelectorAll('[data-edit]').forEach(el=>{
-      el.addEventListener('click', ()=>{
-        const entry = state.entries.find(x=>x.id===el.dataset.edit);
-        if(entry) openEntrySheet(entry);
-      });
-    });
-    content.querySelectorAll('[data-delusage]').forEach(el=>{
-      el.addEventListener('click', ()=>{
-        deleteExtraUsage(el.dataset.delusage);
-        scheduleSave();
-        draw();
-        showToast('Gasto eliminado');
-      });
-    });
-    document.getElementById('addUsageBtn').addEventListener('click', ()=>{
-      const usedDate = document.getElementById('usageDateInput').value || todayStr();
-      const h = parseInt(document.getElementById('usageHoursInput').value, 10) || 0;
-      const m = parseInt(document.getElementById('usageMinutesInput').value, 10) || 0;
-      const enjoyed = h + (m/60);
-      const equivEl = document.getElementById('usageEquivInput');
-      const factor = (equivEl && equivEl.checked) ? FESTIVE_EQUIVALENCE : 1;
-      const hours = enjoyed / factor; // what leaves the source day's extra pool
-      const note = document.getElementById('usageNoteInput').value.trim();
-      if(enjoyed<=0){ showToast('Indica cuántas horas gastas'); return; }
-      addExtraUsage(sourceDate, usedDate, hours, note, enjoyed, factor);
-      scheduleSave();
-      draw();
-      renderContent();
-      showToast('Gasto añadido');
-    });
-    document.getElementById('closeDaySheetBtn').addEventListener('click', ()=>{
-      closeSheet();
-      renderContent();
-    });
-    document.getElementById('deleteDayBtn').addEventListener('click', ()=>{
-      const count = entriesForDate(sourceDate).length;
-      if(count===0){ showToast('Este día no tiene registros'); return; }
-      if(!confirm(`¿Eliminar los ${count} registro(s) de ${shortDateLabel(sourceDate)}? También se borrarán los gastos asociados a este día. Esta acción no se puede deshacer.`)) return;
-      state.entries = state.entries.filter(e=>e.date!==sourceDate);
-      state.extraUsages = state.extraUsages.filter(u=>u.sourceDate!==sourceDate);
-      scheduleSave();
-      closeSheet();
-      renderContent();
-      showToast('Día eliminado');
-    });
-  }
-  draw();
-  overlay.classList.add('open');
-}
-
-/* ---- INFORMES (print / share) ---- */
-function yearOptionsList(){
-  const years = new Set(state.entries.map(e=>e.date.slice(0,4)));
-  years.add(new Date().getFullYear().toString());
-  return [...years].sort((a,b)=>b.localeCompare(a));
-}
-
-function renderInformes(){
-  const typeChips = [
-    {key:'day', ic:'📅', t:'Día'},
-    {key:'month', ic:'🗓', t:'Mes'},
-    {key:'year', ic:'📆', t:'Año'},
-    {key:'all', ic:'🗂', t:'Todo'},
-  ].map(o=>`<div class="chip ${reportPeriodType===o.key?'active':''}" data-reporttype="${o.key}">${o.ic} ${o.t}</div>`).join('');
-
-  let pickerHtml = '';
-  if(reportPeriodType==='day'){
-    pickerHtml = `
-      <div class="form-field">
-        <label class="field-label">Elige el día</label>
-        <input type="date" id="reportDayInput" value="${reportDayValue}">
-      </div>`;
-  } else if(reportPeriodType==='month'){
-    pickerHtml = `
-      <div class="form-field">
-        <label class="field-label">Elige el mes</label>
-        <input type="month" id="reportMonthInput" value="${reportMonthValue}">
-      </div>`;
-  } else if(reportPeriodType==='year'){
-    const years = yearOptionsList();
-    pickerHtml = `
-      <div class="form-field">
-        <label class="field-label">Elige el año</label>
-        <select id="reportYearInput">
-          ${years.map(y=>`<option value="${y}" ${y===reportYearValue?'selected':''}>${y}</option>`).join('')}
+    ${laserStatus}
+    <div class="grid-2" style="margin-bottom:14px">
+      <div class="field">
+        <label>🔦 Tipo de láser</label>
+        <select data-wid="${wid}" data-key="laser" onchange="wFieldChange(this)">
+          <option${w.laser.includes('Azul')?' selected':''}>Láser Azul 20W (diodo)</option>
+          <option${w.laser.includes('IR')?' selected':''}>Láser IR 5W (infrarrojo)</option>
         </select>
-      </div>`;
-  } else {
-    pickerHtml = `<div class="section-note" style="margin-bottom:14px;">Incluirá absolutamente todos los registros guardados, de cualquier fecha.</div>`;
-  }
-
-  return `
-    <div class="section-head"><h2>Generar informe</h2></div>
-    <div class="section-note" style="margin-bottom:12px;">Elige el periodo exacto que quieras: un día concreto, un mes, un año completo o todo el histórico.</div>
-    <div class="month-scroller">${typeChips}</div>
-    <div class="card" style="margin-bottom:16px;">${pickerHtml}</div>
-    <div class="report-actions">
-      <button class="btn-report-primary" id="printOnlyBtn">🖨 Imprimir</button>
-      <button class="btn-report-secondary" id="savePdfBtn" style="flex:1;justify-content:center;">⬇️ Guardar PDF</button>
-    </div>
-    <div class="section-note" style="margin:8px 2px 14px;">Ambas abren el cuadro de impresión de tu dispositivo: elige tu impresora para imprimir, o "Guardar como PDF" para descargarlo.</div>
-    <div class="report-actions">
-      <button class="btn-report-secondary" id="shareReportBtn" style="flex:1;justify-content:center;">📤 Compartir resumen</button>
-    </div>
-  `;
-}
-
-function getReportEntries(){
-  if(reportPeriodType==='day') return entriesForDate(reportDayValue);
-  if(reportPeriodType==='month') return state.entries.filter(e=>monthKey(e.date)===reportMonthValue);
-  if(reportPeriodType==='year') return state.entries.filter(e=>e.date.slice(0,4)===reportYearValue);
-  return state.entries.slice();
-}
-function getReportPeriodLabel(){
-  if(reportPeriodType==='day') return dateLabel(reportDayValue).md;
-  if(reportPeriodType==='month') return monthLabel(reportMonthValue);
-  if(reportPeriodType==='year') return 'Año '+reportYearValue;
-  return 'Historial completo';
-}
-
-function buildPrintHTML(){
-  const entries = getReportEntries();
-  const stats = computeTaskStats(entries);
-  const dates = [...new Set(entries.map(e=>e.date))].sort();
-  const genDate = new Date().toLocaleDateString('es-ES',{day:'numeric',month:'long',year:'numeric'});
-
-  let logHtml = '';
-  dates.forEach(d=>{
-    const dayEntries = entriesForDate(d);
-    const {wd, md} = dateLabel(d);
-    logHtml += `<tr><td colspan="4" class="pr-day-label">${wd.charAt(0).toUpperCase()+wd.slice(1)}, ${md}</td></tr>`;
-    dayEntries.forEach(e=>{
-      const task = getTask(e.taskId);
-      if(!task) return;
-      const h = durationHours(e.start,e.end);
-      logHtml += `<tr><td>${e.start} – ${e.end}</td><td>${task.name}</td><td>${task.isBreak?'Descanso':''}</td><td style="text-align:right;">${task.isBreak?'—':fmtHM(h)}</td></tr>`;
-    });
-  });
-
-  let statsHtml = '';
-  stats.rows.forEach(r=>{
-    statsHtml += `<tr><td>${r.task.name}</td><td>${r.count}</td><td>${fmtHoursDec(r.hours)} h</td><td>${r.pct.toFixed(1)}%</td></tr>`;
-  });
-
-  return `
-    <div class="pr-header">
-      <div>
-        <div class="pr-title">Informe de Rotación de Tareas</div>
-        <div class="pr-sub">Periodo: ${getReportPeriodLabel()}</div>
       </div>
-      <div class="pr-meta">Generado el ${genDate}<br>${stats.count} registros</div>
+      <div class="field">
+        <label>🪵 Material</label>
+        <select data-wid="${wid}" data-key="material" onchange="wFieldChange(this)">${matOpt}</select>
+      </div>
     </div>
-
-    <div class="pr-section-title">Resumen por tarea</div>
-    <table class="pr-table">
-      <thead><tr><th>Tarea</th><th>Nº veces</th><th>Horas totales</th><th>% sobre horas trabajadas</th></tr></thead>
-      <tbody>${statsHtml || '<tr><td colspan="4">Sin datos</td></tr>'}</tbody>
-    </table>
-    <div class="pr-totalsline"><span>Total horas trabajadas</span><span>${fmtHoursDec(stats.totalHours)} h</span></div>
-
-    <div class="pr-section-title">Registro detallado</div>
-    <table class="pr-table">
-      <thead><tr><th>Horario</th><th>Tarea</th><th></th><th style="text-align:right;">Duración</th></tr></thead>
-      <tbody>${logHtml || '<tr><td colspan="4">Sin registros</td></tr>'}</tbody>
-    </table>
-
-    <div class="pr-footer">Rotaciones de Tareas — informe generado automáticamente</div>
-  `;
-}
-
-/* ---- TAREAS ---- */
-function stripAccents(s){ return s.normalize('NFD').replace(/[\u0300-\u036f]/g,''); }
-function taskRowHtml(t){
-  return `
-    <div class="task-row">
-      <div class="dot" data-recolor="${t.id}" style="background:${t.color}"></div>
-      <div class="tname">${t.name}</div>
-      ${t.isBreak ? '<span class="break-badge">NO CUENTA</span>' : ''}
-      <button class="icon-btn" data-deltask="${t.id}">✕</button>
+    ${sugBox}
+    <div class="grid-2" style="margin-bottom:14px">
+      <div class="field"><label>⚡ Potencia real (%)</label>
+        <input type="number" inputmode="decimal" min="1" max="100" value="${w.potencia}"
+          data-wid="${wid}" data-key="potencia" data-num="1"
+          oninput="wFieldInput(this)" onchange="wFieldChange(this)">
+      </div>
+      <div class="field"><label>🚀 Velocidad (mm/s)</label>
+        <input type="number" inputmode="decimal" min="1" max="6000" value="${w.velocidad}"
+          data-wid="${wid}" data-key="velocidad" data-num="1"
+          oninput="wFieldInput(this)" onchange="wFieldChange(this)">
+      </div>
+    </div>
+    <div class="grid-2" style="margin-bottom:14px">
+      <div class="field"><label>🔄 Pasadas</label>
+        <select data-wid="${wid}" data-key="pasadas" data-num="1" onchange="wFieldChange(this)">
+          ${[1,2,3,4,5,6,8,10,12,15].map(nn=>`<option${nn===w.pasadas?' selected':''}>${nn}</option>`).join('')}
+        </select>
+      </div>
+      <div class="field"><label>🔢 Unidades</label>
+        <input type="number" inputmode="numeric" min="1" step="1" value="${w.unidades}"
+          data-wid="${wid}" data-key="unidades" data-num="1"
+          oninput="wFieldInput(this)" onchange="wFieldChange(this)">
+      </div>
+    </div>
+    <div class="grid-3" style="margin-bottom:14px">
+      <div class="field"><label>⏱ Grabado/pieza – minutos</label>
+        <input type="number" inputmode="numeric" min="0" step="1" value="${w.t_grab_min}"
+          data-wid="${wid}" data-key="t_grab_min" data-num="1"
+          oninput="wFieldInput(this)" onchange="wFieldChange(this)">
+      </div>
+      <div class="field"><label>⏱ Grabado/pieza – segundos</label>
+        <input type="number" inputmode="numeric" min="0" max="59" step="1" value="${w.t_grab_sec}"
+          data-wid="${wid}" data-key="t_grab_sec" data-num="1"
+          oninput="wFieldInput(this)" onchange="wFieldChange(this)">
+      </div>
+      <div class="field"><label>⏱ Tiempo preparación (min)</label>
+        <input type="number" inputmode="decimal" min="0" step="0.5" value="${w.t_prep}"
+          data-wid="${wid}" data-key="t_prep" data-num="1"
+          oninput="wFieldInput(this)" onchange="wFieldChange(this)">
+      </div>
+    </div>
+    <div class="grid-2" style="margin-bottom:14px">
+      <div class="field"><label>📐 Ancho grabado (mm)</label>
+        <input type="number" inputmode="decimal" min="1" value="${w.ancho}"
+          data-wid="${wid}" data-key="ancho" data-num="1"
+          oninput="wFieldInput(this)" onchange="wFieldChange(this)">
+      </div>
+      <div class="field"><label>📐 Alto grabado (mm)</label>
+        <input type="number" inputmode="decimal" min="1" value="${w.alto}"
+          data-wid="${wid}" data-key="alto" data-num="1"
+          oninput="wFieldInput(this)" onchange="wFieldChange(this)">
+      </div>
+    </div>
+    <div class="divider"></div>
+    <div class="grid-2">
+      <div class="field"><label>📝 Descripción objeto</label>
+        <input type="text" inputmode="text" placeholder="Tabla de madera..." value="${w.desc_obj}"
+          data-wid="${wid}" data-key="desc_obj"
+          oninput="wFieldInput(this)" onblur="wFieldChange(this)">
+      </div>
+      <div class="field"><label>💶 Coste objeto/unidad (€)</label>
+        <input type="number" inputmode="decimal" min="0" step="0.01" value="${w.coste_obj}"
+          data-wid="${wid}" data-key="coste_obj" data-num="1"
+          oninput="wFieldInput(this)" onchange="wFieldChange(this)">
+      </div>
+    </div>
+    <div class="grid-2" style="margin-top:12px">
+      <div class="field"><label style="color:#e94560">DTO Grabado (%)</label>
+        <input type="number" inputmode="decimal" min="0" max="100" value="${w.dto_grab}"
+          data-wid="${wid}" data-key="dto_grab" data-num="1" style="border-color:#7f1d1d"
+          oninput="wFieldInput(this)" onchange="wFieldChange(this)">
+      </div>
+      <div class="field"><label style="color:#f59e0b">DTO Objeto (%)</label>
+        <input type="number" inputmode="decimal" min="0" max="100" value="${w.dto_obj}"
+          data-wid="${wid}" data-key="dto_obj" data-num="1" style="border-color:#78350f"
+          oninput="wFieldInput(this)" onchange="wFieldChange(this)">
+      </div>
     </div>`;
 }
-function renderTareas(){
-  const groups = {};
-  sortedTasks().forEach(t=>{
-    const letter = stripAccents((t.name.trim()[0]||'#').toUpperCase());
-    if(!groups[letter]) groups[letter] = [];
-    groups[letter].push(t);
-  });
-  const rows = Object.keys(groups).map(letter=>`
-    <div class="letter-group">
-      <div class="letter-header">${letter}</div>
-      ${groups[letter].map(taskRowHtml).join('')}
-    </div>`).join('');
 
-  const resetChips = periodTypeChipsHtml('reset', resetPeriodType);
-  const resetPicker = periodPickerFieldHtml('reset', resetPeriodType, resetDayValue, resetMonthValue, resetYearValue);
-  const toDeleteCount = filterEntriesByPeriod(resetPeriodType, resetDayValue, resetMonthValue, resetYearValue).length;
-  const usagesCount = state.extraUsages.length;
+function renderWorks() {
+  // Work 1 (always visible)
+  document.getElementById('work-form-1').innerHTML = buildWorkForm(works[0]);
 
-  return `
-    <div class="section-head"><h2>Tus tareas <span class="num">${state.tasks.length}</span></h2></div>
-    ${rows}
-    <div class="add-task-form">
-      <input type="text" id="newTaskName" placeholder="Nueva tarea…">
-      <button id="addTaskBtn">Añadir</button>
-    </div>
-    <div class="section-head"><h2>Restablecer datos</h2></div>
-    <div class="section-note" style="margin-bottom:12px;">Borra los registros de un día, un mes, un año concreto — o todos. Para eliminar un único registro suelto, tócalo en "Hoy" o "Historial" y usa "Eliminar" ahí.</div>
-    <div class="month-scroller">${resetChips}</div>
-    <div class="card" style="margin-bottom:14px;">${resetPicker}</div>
-    <button class="btn-danger" id="resetPeriodBtn" style="width:100%;margin-bottom:22px;">🗑 Eliminar ${toDeleteCount} registro${toDeleteCount===1?'':'s'} de este periodo</button>
-    <div class="section-head"><h2>Horas extra</h2></div>
-    <div class="section-note" style="margin-bottom:12px;">Borra todos los gastos de horas extra anotados (lo ganado ese día no se ve afectado, vuelve a estar disponible). Para borrar solo uno, hazlo desde su día en la pestaña Extras.</div>
-    <button class="btn-danger" id="clearExtraUsagesBtn" style="width:100%;">🗑 Borrar todas las horas extra gastadas (${usagesCount})</button>
-  `;
+  // Extra works
+  const container = document.getElementById('extra-works');
+  const extraHtml = works.slice(1).map((w, i) => {
+    const colors = ['#1d4ed8','#166534','#6b21a8'];
+    const col = colors[i % colors.length];
+    return `
+    <div class="work-block" id="block-t${w.id}">
+      <div class="work-block-header" style="background:${col}22;border-bottom:1px solid ${col}44" onclick="toggleWork(${w.id})">
+        <div class="work-block-title" style="color:#e8eaf0">➕ Trabajo ${i+2}</div>
+        <div style="display:flex;align-items:center;gap:10px">
+          <div class="work-toggle${w.active?' on':''}" id="toggle-${w.id}"></div>
+          <button class="btn btn-danger" style="padding:4px 10px;font-size:11px" onclick="event.stopPropagation();removeWork(${w.id})">✕ Eliminar</button>
+        </div>
+      </div>
+      <div class="work-block-body" id="body-${w.id}" style="${w.active?'':'display:none'}">
+        ${buildWorkForm(w)}
+      </div>
+    </div>`;
+  }).join('');
+  container.innerHTML = extraHtml;
 }
 
-/* ============ EVENT HANDLERS ============ */
-function attachContentHandlers(){
-  document.getElementById('prevDay')?.addEventListener('click', ()=>{
-    const d = new Date(selectedDate); d.setDate(d.getDate()-1);
-    selectedDate = d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
-    render();
-  });
-  document.getElementById('nextDay')?.addEventListener('click', ()=>{
-    const d = new Date(selectedDate); d.setDate(d.getDate()+1);
-    selectedDate = d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
-    render();
-  });
-
-  document.getElementById('stopSessionBtn')?.addEventListener('click', ()=>{
-    stopActiveSession();
-  });
-  document.getElementById('manualEntryLink')?.addEventListener('click', ()=> openEntrySheet());
-
-  document.querySelectorAll('[data-quicktask]').forEach(btn=>{
-    btn.addEventListener('click', ()=>{
-      const taskId = btn.dataset.quicktask;
-      const task = getTask(taskId);
-      if(state.activeSession && state.activeSession.taskId===taskId){
-        // tapping the running task again: just stop it
-        stopActiveSession();
-        return;
-      }
-      if(state.activeSession){
-        // switch tasks: stop the current one, then start the new one immediately
-        stopActiveSession({ silent:true });
-      }
-      const now = new Date();
-      state.activeSession = { taskId, date: selectedDate, startEpochMs: now.getTime(), startHHMM: pad(now.getHours())+':'+pad(now.getMinutes()) };
-      scheduleSave();
-      render();
-      showToast(task.name+' iniciada');
-    });
-  });
-
-  document.querySelectorAll('[data-edit]').forEach(el=>{
-    el.addEventListener('click', ()=>{
-      const entry = state.entries.find(x=>x.id===el.dataset.edit);
-      if(entry) openEntrySheet(entry);
-    });
-  });
-  document.querySelectorAll('[data-daydetail]').forEach(el=>{
-    el.addEventListener('click', ()=> openDayDetailSheet(el.dataset.daydetail));
-  });
-  document.querySelectorAll('[data-spentdaydetail]').forEach(el=>{
-    el.addEventListener('click', ()=> openSpentDaySheet(el.dataset.spentdaydetail));
-  });
-
-  document.querySelectorAll('[data-historialtype]').forEach(el=>{
-    el.addEventListener('click', ()=>{ historialPeriodType = el.dataset.historialtype; renderContent(); });
-  });
-  document.getElementById('historialDayInput')?.addEventListener('change', (e)=>{ historialDayValue = e.target.value; renderContent(); });
-  document.getElementById('historialMonthInput')?.addEventListener('change', (e)=>{ historialMonthValue = e.target.value; renderContent(); });
-  document.getElementById('historialYearInput')?.addEventListener('change', (e)=>{ historialYearValue = e.target.value; renderContent(); });
-
-  document.querySelectorAll('[data-statstype]').forEach(el=>{
-    el.addEventListener('click', ()=>{ statsPeriodType = el.dataset.statstype; renderContent(); });
-  });
-  document.getElementById('statsDayInput')?.addEventListener('change', (e)=>{ statsDayValue = e.target.value; renderContent(); });
-  document.getElementById('statsMonthInput')?.addEventListener('change', (e)=>{ statsMonthValue = e.target.value; renderContent(); });
-  document.getElementById('statsYearInput')?.addEventListener('change', (e)=>{ statsYearValue = e.target.value; renderContent(); });
-
-  document.getElementById('festivosDetails')?.addEventListener('toggle', (e)=>{ festivosOpen = e.target.open; });
-  document.getElementById('addHolidayBtn')?.addEventListener('click', ()=>{
-    const date = document.getElementById('newHolidayDate').value;
-    const name = document.getElementById('newHolidayName').value;
-    if(!date){ showToast('Elige la fecha del festivo'); return; }
-    setHoliday(date, name);
-    scheduleSave();
-    festivosOpen = true;
-    renderContent();
-    showToast('Festivo añadido');
-  });
-  document.querySelectorAll('[data-delholiday]').forEach(el=>{
-    el.addEventListener('click', ()=>{
-      removeHoliday(el.dataset.delholiday);
-      scheduleSave();
-      festivosOpen = true;
-      renderContent();
-      showToast('Festivo eliminado');
-    });
-  });
-  document.getElementById('toggleFestiveBtn')?.addEventListener('click', (e)=>{
-    const d = e.currentTarget.dataset.festdate;
-    if(isHoliday(d)){ removeHoliday(d); showToast('Festivo quitado'); }
-    else { setHoliday(d, 'Festivo (manual)'); showToast('Marcado como festivo'); }
-    scheduleSave();
-    render();
-  });
-  document.querySelectorAll('[data-extrastype]').forEach(el=>{
-    el.addEventListener('click', ()=>{ extrasPeriodType = el.dataset.extrastype; renderContent(); });
-  });
-  document.getElementById('extrasDayInput')?.addEventListener('change', (e)=>{ extrasDayValue = e.target.value; renderContent(); });
-  document.getElementById('extrasMonthInput')?.addEventListener('change', (e)=>{ extrasMonthValue = e.target.value; renderContent(); });
-  document.getElementById('extrasYearInput')?.addEventListener('change', (e)=>{ extrasYearValue = e.target.value; renderContent(); });
-  document.getElementById('dailyStandardInput')?.addEventListener('change', (e)=>{
-    const v = parseFloat(e.target.value);
-    if(!isNaN(v) && v>=0){ state.settings.dailyStandardHours = v; scheduleSave(); }
-    renderContent();
-  });
-  document.getElementById('breakMinutesInput')?.addEventListener('change', (e)=>{
-    const v = parseInt(e.target.value, 10);
-    if(!isNaN(v) && v>=0){ state.settings.breakMinutes = v; scheduleSave(); }
-    renderContent();
-  });
-
-  document.querySelectorAll('[data-reporttype]').forEach(el=>{
-    el.addEventListener('click', ()=>{ reportPeriodType = el.dataset.reporttype; renderContent(); });
-  });
-  document.getElementById('reportDayInput')?.addEventListener('change', (e)=>{ reportDayValue = e.target.value; });
-  document.getElementById('reportMonthInput')?.addEventListener('change', (e)=>{ reportMonthValue = e.target.value; });
-  document.getElementById('reportYearInput')?.addEventListener('change', (e)=>{ reportYearValue = e.target.value; });
-  document.getElementById('printOnlyBtn')?.addEventListener('click', ()=>{
-    const el = document.getElementById('printReport');
-    el.innerHTML = buildPrintHTML();
-    window.print();
-  });
-  document.getElementById('savePdfBtn')?.addEventListener('click', ()=>{
-    const el = document.getElementById('printReport');
-    el.innerHTML = buildPrintHTML();
-    showToast('En el cuadro que se abre, elige "Guardar como PDF"');
-    window.print();
-  });
-  document.getElementById('shareReportBtn')?.addEventListener('click', async ()=>{
-    const entries = getReportEntries();
-    const stats = computeTaskStats(entries);
-    const lines = [`Informe de Rotación de Tareas — ${getReportPeriodLabel()}`, `Horas trabajadas: ${fmtHoursDec(stats.totalHours)} h`, ''];
-    stats.rows.forEach(r=> lines.push(`${r.task.name}: ${r.count}× · ${fmtHoursDec(r.hours)}h · ${r.pct.toFixed(1)}%`));
-    const text = lines.join('\n');
-    if(navigator.share){
-      try{ await navigator.share({ title:'Informe de Rotación de Tareas', text }); }
-      catch(e){ /* cancelled */ }
-    } else {
-      try{
-        await navigator.clipboard.writeText(text);
-        showToast('Resumen copiado al portapapeles');
-      }catch(e){
-        showToast('No se pudo compartir en este dispositivo');
-      }
-    }
-  });
-
-  document.querySelectorAll('[data-deltask]').forEach(b=>{
-    b.addEventListener('click', ()=>{
-      const id = b.dataset.deltask;
-      const inUse = state.entries.some(e=>e.taskId===id);
-      if(inUse && !confirm('Esta tarea tiene registros asociados. ¿Eliminarla igualmente?')) return;
-      state.tasks = state.tasks.filter(t=>t.id!==id);
-      scheduleSave();
-      renderContent();
-      showToast('Tarea eliminada');
-    });
-  });
-  document.querySelectorAll('[data-recolor]').forEach(d=>{
-    d.addEventListener('click', ()=>{
-      const id = d.dataset.recolor;
-      const task = getTask(id);
-      const idx = PALETTE.indexOf(task.color);
-      task.color = PALETTE[(idx+1) % PALETTE.length];
-      scheduleSave();
-      renderContent();
-    });
-  });
-  document.getElementById('addTaskBtn')?.addEventListener('click', ()=>{
-    const input = document.getElementById('newTaskName');
-    const name = input.value.trim();
-    if(!name) return;
-    state.tasks.push({ id: makeId(), name, color: PALETTE[state.tasks.length % PALETTE.length], isBreak:false });
-    scheduleSave();
-    input.value='';
-    renderContent();
-    showToast('Tarea añadida');
-  });
-  document.querySelectorAll('[data-resettype]').forEach(el=>{
-    el.addEventListener('click', ()=>{ resetPeriodType = el.dataset.resettype; renderContent(); });
-  });
-  document.getElementById('resetDayInput')?.addEventListener('change', (e)=>{ resetDayValue = e.target.value; renderContent(); });
-  document.getElementById('resetMonthInput')?.addEventListener('change', (e)=>{ resetMonthValue = e.target.value; renderContent(); });
-  document.getElementById('resetYearInput')?.addEventListener('change', (e)=>{ resetYearValue = e.target.value; renderContent(); });
-  document.getElementById('resetPeriodBtn')?.addEventListener('click', async ()=>{
-    const toDeleteIds = filterEntriesByPeriod(resetPeriodType, resetDayValue, resetMonthValue, resetYearValue).map(e=>e.id);
-    if(toDeleteIds.length===0){ showToast('No hay registros en ese periodo'); return; }
-    const label = periodLabelText(resetPeriodType, resetDayValue, resetMonthValue, resetYearValue);
-    if(!confirm(`¿Eliminar ${toDeleteIds.length} registro(s) de "${label}"? Esta acción no se puede deshacer.`)) return;
-    const idSet = new Set(toDeleteIds);
-    state.entries = state.entries.filter(e=>!idSet.has(e.id));
-    await persist();
-    render();
-    showToast(toDeleteIds.length+' registro(s) eliminados');
-  });
-  document.getElementById('clearExtraUsagesBtn')?.addEventListener('click', async ()=>{
-    if(state.extraUsages.length===0){ showToast('No hay gastos de horas extra que borrar'); return; }
-    if(!confirm(`¿Borrar los ${state.extraUsages.length} gastos de horas extra anotados? Esto no borra tus registros de tareas, solo el historial de horas ya gastadas.`)) return;
-    state.extraUsages = [];
-    await persist();
-    renderContent();
-    showToast('Horas extra gastadas borradas');
-  });
+// Smart field handlers — save to state WITHOUT rebuilding the form DOM
+function wFieldInput(el) {
+  // Update state immediately for recalc, but don't redraw form
+  const w = works.find(x => x.id === +el.dataset.wid);
+  if (!w) return;
+  const val = el.dataset.num ? (parseFloat(el.value) || 0) : el.value;
+  w[el.dataset.key] = val;
+  recalcPrices(); // only update price panel
 }
 
-/* ============ ENTRY SHEET (edit / manual add) ============ */
-let editingEntryId = null;
-function openEntrySheet(entry){
-  editingEntryId = entry ? entry.id : null;
-  const overlay = document.getElementById('sheetOverlay');
-  const content = document.getElementById('sheetContent');
-  sheetStartTime = entry ? entry.start : nextStartFor(selectedDate);
-  sheetEndTime = entry ? entry.end : roundedNowTime();
-  const dateVal = entry ? entry.date : selectedDate;
-  let selectedTaskId = entry ? entry.taskId : (sortedTasks()[0]?.id || '');
+function wFieldChange(el) {
+  // On select/blur — update state AND if material/laser changed, redraw form
+  const w = works.find(x => x.id === +el.dataset.wid);
+  if (!w) return;
+  const val = el.dataset.num ? (parseFloat(el.value) || 0) : el.value;
+  const key = el.dataset.key;
+  w[key] = val;
+  if (key === 'laser' || key === 'material') {
+    renderAll(); // need to redraw suggested params + alert
+  } else {
+    recalcPrices();
+  }
+}
 
-  content.innerHTML = `
-    <div class="sheet-handle"></div>
-    <h3>${entry ? 'Editar registro' : 'Registro manual'}</h3>
-    <div class="form-field">
-      <label class="field-label">Fecha</label>
-      <input type="date" id="fEntryDate" value="${dateVal}">
-    </div>
-    <div class="wheel-pair">
-      <div id="sheetStartWrap">${wheelPickerHtml('Inicio')}</div>
-      <div id="sheetEndWrap">${wheelPickerHtml('Fin')}</div>
-    </div>
-    <div class="form-field">
-      <label class="field-label">Tarea</label>
-      <div class="quick-tasks" id="quickTasks">
-        ${sortedTasks().map(t=>`
-          <button type="button" class="quick-task-btn ${t.id===selectedTaskId?'sel':''}" data-task="${t.id}">
-            <span class="dot" style="background:${t.color}"></span>${t.name}
-          </button>`).join('')}
+function recalcPrices() {
+  renderPriceBreakdown();
+  // Update invoice preview if visible
+  if (document.getElementById('sec-invoice').classList.contains('active')) {
+    renderInvoice();
+  }
+}
+
+function toggleWork(id) {
+  const w = works.find(x => x.id === id);
+  if (w) { w.active = !w.active; renderAll(); }
+}
+
+function addWork() {
+  const w = makeWork(workIdCounter++);
+  works.push(w);
+  renderAll();
+}
+
+function removeWork(id) {
+  works = works.filter(w => w.id !== id);
+  renderAll();
+}
+
+function updateWork(id, key, val) {
+  const w = works.find(x => x.id === id);
+  if (w) { w[key] = val; renderAll(); }
+}
+
+// ═══════════════════════════════════════════════════════════════
+// CALC & RENDER
+// ═══════════════════════════════════════════════════════════════
+function calc() {
+  updateFacNumPreview();
+  renderAll();
+}
+
+function renderAll() {
+  renderWorks();
+  renderPriceBreakdown();
+  renderInvoice();
+}
+
+function renderPriceBreakdown() {
+  const cfg = getCfg();
+  const activeWorks = works.filter(w => w.active);
+  if (!activeWorks.length) return;
+
+  let totalGrab = 0, totalObj = 0;
+  const workRows = activeWorks.map((w, i) => {
+    const r = calcWork(w, cfg);
+    totalGrab += r.total_grab;
+    totalObj  += r.total_obj;
+    return `
+      <div class="price-row">
+        <div class="pname">Trabajo ${i+1} – Grabado × ${w.unidades} ud.</div>
+        <div class="pval">${eur(r.total_grab)}</div>
+      </div>
+      <div class="price-row">
+        <div class="pname">Trabajo ${i+1} – Objeto/material × ${w.unidades} ud.</div>
+        <div class="pval">${eur(r.total_obj)}</div>
+      </div>`;
+  }).join('');
+
+  const base = totalGrab + totalObj;
+  const iva_imp = base * cfg.iva;
+  const total = base + iva_imp;
+  const perUnit = works[0].unidades > 0 ? total / works[0].unidades : total;
+
+  document.getElementById('price-breakdown').innerHTML = `
+    <div class="price-breakdown-grid" style="display:grid;grid-template-columns:1fr 260px;gap:16px;align-items:start">
+      <div>
+        ${workRows}
+        <div class="price-row subtotal">
+          <div class="pname">🔧 Total servicios de grabado</div>
+          <div class="pval">${eur(totalGrab)}</div>
+        </div>
+        <div class="price-row subtotal">
+          <div class="pname">📦 Total objetos/materiales</div>
+          <div class="pval">${eur(totalObj)}</div>
+        </div>
+        <div class="price-row">
+          <div class="pname">Base imponible</div>
+          <div class="pval">${eur(base)}</div>
+        </div>
+        <div class="price-row">
+          <div class="pname">IVA (${Math.round(n('cfg-iva',21))}%)</div>
+          <div class="pval">${eur(iva_imp)}</div>
+        </div>
+        <div class="price-row total-row">
+          <div class="pname"><b>TOTAL</b></div>
+          <div class="pval">${eur(total)}</div>
+        </div>
+      </div>
+      <div class="price-total">
+        <div class="label">PRECIO FINAL</div>
+        <div class="amount">${eur(total)}</div>
+        <div class="per-unit">Por unidad: ${eur(activeWorks[0].unidades > 1 ? total/activeWorks[0].unidades : total)}</div>
+      </div>
+    </div>`;
+}
+
+// ═══════════════════════════════════════════════════════════════
+// INVOICE RENDER
+// ═══════════════════════════════════════════════════════════════
+function renderInvoice() {
+  const cfg = getCfg();
+  const facNum = facNumStr();
+  const fecha = new Date().toLocaleDateString('es-ES');
+  const cliente = v('cliente') || 'Nombre Cliente';
+  const tel = v('cfg-telefono') || '';
+  const empresa = v('cfg-empresa') || 'Tu Empresa';
+  const nif = v('cfg-nif') || '';
+  const dir = v('cfg-direccion') || '';
+  const email = v('cfg-email') || '';
+  const iban = v('cfg-iban') || '';
+  const pago = v('cfg-pago') || 'Transferencia bancaria';
+  const legal = v('cfg-legal') || '';
+
+  const activeWorks = works.filter(w => w.active);
+  let totalGrab = 0, totalObj = 0;
+
+  const rows = activeWorks.map((w, i) => {
+    const r = calcWork(w, cfg);
+    totalGrab += r.total_grab;
+    totalObj  += r.total_obj;
+    const iva_pct = Math.round(cfg.iva * 100);
+    return `
+      <tr class="grab-row">
+        <td>🔧 Servicio de grabado${w.desc_obj ? ' – ' + w.desc_obj : ''}</td>
+        <td>${w.unidades}</td>
+        <td>${eur(r.precio_grab_ud)}</td>
+        <td>${w.dto_grab}%</td>
+        <td>${iva_pct}%</td>
+        <td><b>${eur(r.total_grab)}</b></td>
+      </tr>
+      <tr class="detail-row">
+        <td colspan="6">↳ Material: ${w.material} · Láser: ${w.laser} · Pasadas: ${w.pasadas} · Área: ${w.ancho}×${w.alto}mm</td>
+      </tr>
+      <tr class="obj-row">
+        <td>📦 Objeto/material${w.desc_obj ? ' – ' + w.desc_obj : ''}</td>
+        <td>${w.unidades}</td>
+        <td>${eur(r.precio_obj_ud)}</td>
+        <td>${w.dto_obj}%</td>
+        <td>${iva_pct}%</td>
+        <td><b>${eur(r.total_obj)}</b></td>
+      </tr>`;
+  }).join('');
+
+  const base = totalGrab + totalObj;
+  const iva_imp = base * cfg.iva;
+  const total = base + iva_imp;
+
+  const logo = getLogo();
+  const invFont = v('cfg-font') || 'DM Sans';
+  const invSize = v('cfg-fontsize') || '13';
+
+  document.getElementById('invoice-preview').innerHTML = `
+    <div class="inv-header" style="font-family:'${invFont}',sans-serif">
+      <div style="display:flex;align-items:center;gap:16px">
+        ${logo ? `<img src="${logo}" style="max-height:60px;max-width:120px;object-fit:contain;border-radius:4px">` : ''}
+        <div>
+          <div class="inv-company" style="font-family:'${invFont}',sans-serif">${empresa}</div>
+          <div class="inv-company-sub">${nif ? nif+'<br>' : ''}${dir ? dir+'<br>' : ''}${tel ? tel+'  ' : ''}${email || ''}</div>
+        </div>
+      </div>
+      <div>
+        <div class="inv-title">FACTURA</div>
+        <div class="inv-meta">Nº: <b>${facNum}</b><br>Fecha: ${fecha}</div>
       </div>
     </div>
-    <div class="sheet-actions">
-      ${entry ? '<button class="btn-danger" id="deleteEntryBtn">Eliminar</button>' : '<button class="btn-secondary" id="cancelSheet">Cancelar</button>'}
-      <button class="btn-primary" id="saveEntryBtn">Guardar</button>
+    <div class="inv-body" style="font-family:'${invFont}',sans-serif;font-size:${invSize}px">
+      <div style="display:flex;justify-content:space-between;align-items:flex-start">
+        <div>
+          <div class="inv-client-label">Facturar a</div>
+          <div class="inv-client-name">${cliente}</div>
+          <div class="inv-client-sub">${v('desc_trabajo') || ''}</div>
+        </div>
+      </div>
+      <table class="inv-table">
+        <thead>
+          <tr>
+            <th style="width:40%">Descripción</th>
+            <th>Cant.</th>
+            <th>Precio unit.</th>
+            <th>Dto %</th>
+            <th>IVA %</th>
+            <th>Total</th>
+          </tr>
+        </thead>
+        <tbody>${rows}</tbody>
+      </table>
+      <div class="inv-totals">
+        <div class="inv-totals-box">
+          <div class="inv-total-row"><span>🔧 Total grabado</span><span>${eur(totalGrab)}</span></div>
+          <div class="inv-total-row"><span>📦 Total objetos</span><span>${eur(totalObj)}</span></div>
+          <div class="inv-total-row"><span>Base imponible</span><span>${eur(base)}</span></div>
+          <div class="inv-total-row"><span>IVA (${Math.round(cfg.iva*100)}%)</span><span>${eur(iva_imp)}</span></div>
+          <div class="inv-total-row final"><span>TOTAL FACTURA</span><span>${eur(total)}</span></div>
+        </div>
+      </div>
     </div>
-  `;
-  overlay.classList.add('open');
+    <div class="inv-footer">
+      ${pago}${iban ? '   ·   IBAN: '+iban : ''}${legal ? '<br>'+legal : ''}
+    </div>`;
+}
 
-  initWheelPicker(document.getElementById('sheetStartWrap').querySelector('.wheel-block'), sheetStartTime, (val)=>{ sheetStartTime = val; });
-  initWheelPicker(document.getElementById('sheetEndWrap').querySelector('.wheel-block'), sheetEndTime, (val)=>{ sheetEndTime = val; });
+// ═══════════════════════════════════════════════════════════════
+// INVOICE ACTIONS
+// ═══════════════════════════════════════════════════════════════
+function getHistory() {
+  try { return JSON.parse(localStorage.getItem('xTool_history') || '[]'); }
+  catch { return []; }
+}
+function saveHistory(h) {
+  localStorage.setItem('xTool_history', JSON.stringify(h));
+}
 
-  content.querySelectorAll('[data-task]').forEach(btn=>{
-    btn.addEventListener('click', ()=>{
-      selectedTaskId = btn.dataset.task;
-      content.querySelectorAll('[data-task]').forEach(b=>b.classList.remove('sel'));
-      btn.classList.add('sel');
+function saveInvoice() {
+  const cfg = getCfg();
+  const activeWorks = works.filter(w => w.active);
+  let totalGrab = 0, totalObj = 0;
+  activeWorks.forEach(w => {
+    const r = calcWork(w, cfg);
+    totalGrab += r.total_grab;
+    totalObj  += r.total_obj;
+  });
+  const base = totalGrab + totalObj;
+  const iva_imp = base * cfg.iva;
+  const total = base + iva_imp;
+
+  const entry = {
+    num: facNumStr(),
+    fecha: new Date().toLocaleDateString('es-ES'),
+    cliente: v('cliente') || '—',
+    desc: v('desc_trabajo') || '—',
+    grab: totalGrab,
+    obj: totalObj,
+    base,
+    iva: iva_imp,
+    total,
+    estado: 'Emitida',
+  };
+
+  const h = getHistory();
+  h.unshift(entry);
+  saveHistory(h);
+
+  // Increment invoice number
+  const num = document.getElementById('cfg-num');
+  num.value = +num.value + 1;
+  saveConfig();
+
+  renderHistory();
+  notify('✅ Factura ' + entry.num + ' guardada en el historial');
+}
+
+function exportPDF() {
+  window.print();
+  notify('📄 Usa el diálogo de impresión para guardar como PDF');
+}
+
+function saveAndExport() {
+  saveInvoice();
+  setTimeout(() => exportPDF(), 500);
+}
+
+function newInvoice() {
+  if (!confirm('¿Preparar nueva factura? Se limpiarán los datos del pedido.')) return;
+  document.getElementById('cliente').value = '';
+  document.getElementById('desc_trabajo').value = '';
+  document.getElementById('notas').value = '';
+  works = [makeWork(1)];
+  workIdCounter = 2;
+  renderAll();
+  showTab('calc');
+  notify('➕ Calculadora lista para nueva factura');
+}
+
+function resetCalc() {
+  if (!confirm('¿Resetear la calculadora? Se borrarán todos los trabajos y datos del pedido actual.')) return;
+  document.getElementById('cliente').value = '';
+  document.getElementById('desc_trabajo').value = '';
+  document.getElementById('notas').value = '';
+  works = [makeWork(1)];
+  workIdCounter = 2;
+  renderAll();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+  notify('🔄 Calculadora reseteada');
+}
+
+// ═══════════════════════════════════════════════════════════════
+// HISTORY
+// ═══════════════════════════════════════════════════════════════
+function renderHistory() {
+  const h = getHistory();
+  const body = document.getElementById('history-body');
+  const empty = document.getElementById('history-empty');
+
+  if (!h.length) {
+    body.innerHTML = '';
+    empty.style.display = 'block';
+    return;
+  }
+  empty.style.display = 'none';
+  body.innerHTML = h.map((e, i) => `
+    <tr>
+      <td class="mono">${e.num}</td>
+      <td>${e.fecha}</td>
+      <td><b>${e.cliente}</b></td>
+      <td style="color:var(--text2)">${e.desc}</td>
+      <td class="mono">${eur(e.grab)}</td>
+      <td class="mono">${eur(e.obj)}</td>
+      <td class="mono">${eur(e.base)}</td>
+      <td class="mono">${eur(e.iva)}</td>
+      <td class="mono" style="color:var(--accent3);font-weight:700">${eur(e.total)}</td>
+      <td><span class="badge-${e.estado === 'Emitida' ? 'emitida' : 'pendiente'}">${e.estado}</span></td>
+      <td><button class="btn btn-danger" style="padding:3px 8px;font-size:11px" onclick="deleteEntry(${i})">✕</button></td>
+    </tr>`).join('');
+}
+
+function deleteEntry(i) {
+  const h = getHistory();
+  h.splice(i, 1);
+  saveHistory(h);
+  renderHistory();
+}
+
+function clearHistory() {
+  if (!confirm('¿Borrar todo el historial?')) return;
+  saveHistory([]);
+  renderHistory();
+}
+
+// ═══════════════════════════════════════════════════════════════
+// CONFIG
+// ═══════════════════════════════════════════════════════════════
+function saveConfig() {
+  const cfg = {};
+  const ids = ['cfg-empresa','cfg-nif','cfg-direccion','cfg-telefono','cfg-email',
+               'cfg-web','cfg-iban','cfg-pago','cfg-legal','cfg-w','cfg-kwh',
+               'cfg-operario','cfg-amort','cfg-mant','cfg-soft','cfg-alq',
+               'cfg-horas','cfg-margen','cfg-iva','cfg-prefix','cfg-year','cfg-num','cfg-font','cfg-fontsize'];
+  ids.forEach(id => { const el = document.getElementById(id); if(el) cfg[id] = el.value; });
+  localStorage.setItem('xTool_config', JSON.stringify(cfg));
+  updateFacNumPreview();
+}
+
+const CONFIG_DEFAULTS = {
+  'cfg-empresa':'', 'cfg-nif':'', 'cfg-direccion':'', 'cfg-telefono':'',
+  'cfg-email':'', 'cfg-web':'', 'cfg-iban':'', 'cfg-pago':'Transferencia bancaria 30 días',
+  'cfg-legal':'', 'cfg-w':'150', 'cfg-kwh':'0.22', 'cfg-operario':'15',
+  'cfg-amort':'85', 'cfg-mant':'20', 'cfg-soft':'10', 'cfg-alq':'30',
+  'cfg-horas':'160', 'cfg-margen':'35', 'cfg-iva':'21',
+};
+
+function resetConfig() {
+  if (!confirm('¿Resetear toda la configuración a los valores por defecto?\nSe borrarán tus datos de empresa y costes.')) return;
+  Object.entries(CONFIG_DEFAULTS).forEach(([id, val]) => {
+    const el = document.getElementById(id);
+    if (el) el.value = val;
+  });
+  localStorage.removeItem('xTool_config');
+  updateFacNumPreview();
+  calc();
+  notify('🔄 Configuración reseteada a valores por defecto');
+}
+
+function resetInvoiceNum() {
+  if (!confirm('¿Resetear el número de factura a 1?')) return;
+  document.getElementById('cfg-num').value = 1;
+  saveConfig();
+  updateFacNumPreview();
+  notify('🔄 Número de factura reseteado a 1');
+}
+
+function loadConfig() {
+  try {
+    const cfg = JSON.parse(localStorage.getItem('xTool_config') || '{}');
+    Object.entries(cfg).forEach(([id, val]) => {
+      const el = document.getElementById(id);
+      if (el) el.value = val;
     });
-  });
-  document.getElementById('cancelSheet')?.addEventListener('click', closeSheet);
-  document.getElementById('deleteEntryBtn')?.addEventListener('click', ()=>{
-    if(!confirm('¿Eliminar este registro?')) return;
-    state.entries = state.entries.filter(x=>x.id!==editingEntryId);
-    scheduleSave();
-    closeSheet();
-    render();
-    showToast('Registro eliminado');
-  });
-  document.getElementById('saveEntryBtn').addEventListener('click', ()=>{
-    const date = document.getElementById('fEntryDate').value;
-    const start = sheetStartTime;
-    const end = sheetEndTime;
-    if(!date || !start || !end || !selectedTaskId){ showToast('Completa fecha, horas y tarea'); return; }
-    if(editingEntryId){
-      const e = state.entries.find(x=>x.id===editingEntryId);
-      Object.assign(e, {date, start, end, taskId:selectedTaskId});
-    } else {
-      state.entries.push({ id: makeId(), date, start, end, taskId:selectedTaskId });
-    }
-    scheduleSave();
-    closeSheet();
-    selectedDate = date;
-    render();
-    showToast('Guardado');
-  });
+  } catch {}
+  updateFacNumPreview();
 }
-function closeSheet(){
-  document.getElementById('sheetOverlay').classList.remove('open');
-  editingEntryId = null;
-}
-document.getElementById('sheetOverlay').addEventListener('click', (e)=>{
-  if(e.target.id==='sheetOverlay') closeSheet();
-});
-window.addEventListener('afterprint', ()=>{
-  const el = document.getElementById('printReport');
-  if(el) el.innerHTML = '';
-});
 
-/* ============ INIT ============ */
-(async function init(){
-  await loadState();
-  render();
-})();
+function facNumStr() {
+  const prefix = v('cfg-prefix') || 'FAC';
+  const year   = v('cfg-year')   || '2025';
+  const num    = String(+v('cfg-num') || 1).padStart(3, '0');
+  return `${prefix}-${year}-${num}`;
+}
+
+function updateFacNumPreview() {
+  const el = document.getElementById('fac-num-preview');
+  if (el) el.textContent = facNumStr();
+}
+
+// ═══════════════════════════════════════════════════════════════
+// UI HELPERS
+// ═══════════════════════════════════════════════════════════════
+function v(id) { const el = document.getElementById(id); return el ? el.value : ''; }
+function eur(n) { return (+(n||0)).toLocaleString('es-ES',{minimumFractionDigits:2,maximumFractionDigits:2}) + ' €'; }
+
+function showTab(name) {
+  document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+  document.querySelectorAll('.tab,.btab').forEach(t => t.classList.remove('active'));
+  document.getElementById('sec-' + name).classList.add('active');
+  const topTab = document.getElementById('tab-' + name);
+  if (topTab) topTab.classList.add('active');
+  const botTab = document.getElementById('btab-' + name);
+  if (botTab) botTab.classList.add('active');
+  window.scrollTo({top:0, behavior:'smooth'});
+  if (name === 'history') renderHistory();
+  if (name === 'invoice') renderInvoice();
+  if (name === 'materials') renderMaterials();
+}
+
+let notifTimer;
+function notify(msg) {
+  const el = document.getElementById('notif');
+  el.textContent = msg;
+  el.classList.add('show');
+  clearTimeout(notifTimer);
+  notifTimer = setTimeout(() => el.classList.remove('show'), 3500);
+}
+
+// ═══════════════════════════════════════════════════════════════
+// LOGO
+// ═══════════════════════════════════════════════════════════════
+function uploadLogo(input) {
+  const file = input.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = e => {
+    localStorage.setItem('xTool_logo', e.target.result);
+    showLogoPreview(e.target.result);
+    renderInvoice();
+    notify('✅ Logo guardado');
+  };
+  reader.readAsDataURL(file);
+}
+function removeLogo() {
+  localStorage.removeItem('xTool_logo');
+  showLogoPreview(null);
+  renderInvoice();
+  notify('Logo eliminado');
+}
+function showLogoPreview(src) {
+  const el = document.getElementById('cfg-logo-preview');
+  if (!el) return;
+  el.innerHTML = src
+    ? `<img src="${src}" style="max-height:60px;max-width:200px;border-radius:6px;border:1px solid var(--border)">`
+    : '<span style="font-size:12px;color:var(--text3)">Sin logo</span>';
+}
+function getLogo() { return localStorage.getItem('xTool_logo') || null; }
+
+// ═══════════════════════════════════════════════════════════════
+// MATERIALS EDITOR
+// ═══════════════════════════════════════════════════════════════
+const MATERIALS_DEFAULT = JSON.parse(JSON.stringify(MATERIALS));
+
+function loadMaterials() {
+  try {
+    const saved = JSON.parse(localStorage.getItem('xTool_materials') || 'null');
+    if (saved && Array.isArray(saved)) {
+      MATERIALS.length = 0;
+      saved.forEach(m => MATERIALS.push(m));
+    }
+  } catch {}
+}
+
+function saveMaterials() {
+  localStorage.setItem('xTool_materials', JSON.stringify(MATERIALS));
+}
+
+function renderMaterials() {
+  const tbody = document.getElementById('mat-body');
+  if (!tbody) return;
+  const laserOpts = ['Azul 20W','IR 5W','Ambos','Ninguno'];
+  const iStyle = (c) => `background:var(--surface2);border:1px solid var(--border);border-radius:6px;color:${c};padding:6px 8px;font-size:12px;width:100%`;
+  tbody.innerHTML = MATERIALS.map((m, i) => `
+    <tr>
+      <td style="min-width:140px">
+        <input value="${m.name}" onchange="updateMat(${i},'name',this.value)" style="${iStyle('var(--text)')}">
+      </td>
+      <td style="min-width:110px">
+        <select onchange="updateMat(${i},'laser',this.value)" style="${iStyle('var(--text)')}">
+          ${laserOpts.map(o=>`<option${m.laser===o?' selected':''}>${o}</option>`).join('')}
+        </select>
+      </td>
+      <td style="min-width:70px">
+        <input type="number" step="0.05" min="0.1" max="5" value="${m.factor}" onchange="updateMat(${i},'factor',+this.value)" style="${iStyle('var(--text)')}">
+      </td>
+      <td style="min-width:65px"><input type="number" min="0" max="100" value="${m.paz??''}" placeholder="—" onchange="updateMat(${i},'paz',this.value===''?null:+this.value)" style="${iStyle('#60a5fa')}"></td>
+      <td style="min-width:75px"><input type="number" min="0" max="6000" value="${m.vaz??''}" placeholder="—" onchange="updateMat(${i},'vaz',this.value===''?null:+this.value)" style="${iStyle('#60a5fa')}"></td>
+      <td style="min-width:65px"><input type="number" min="0" max="100" value="${m.pir??''}" placeholder="—" onchange="updateMat(${i},'pir',this.value===''?null:+this.value)" style="${iStyle('#f87171')}"></td>
+      <td style="min-width:75px"><input type="number" min="0" max="6000" value="${m.vir??''}" placeholder="—" onchange="updateMat(${i},'vir',this.value===''?null:+this.value)" style="${iStyle('#f87171')}"></td>
+      <td style="min-width:65px"><input type="number" step="0.10" min="0" value="${m.precio_min??0}" onchange="updateMat(${i},'precio_min',+this.value)" style="${iStyle('#86efac')}"></td>
+      <td style="min-width:65px"><input type="number" step="0.10" min="0" value="${m.precio_max??0}" onchange="updateMat(${i},'precio_max',+this.value)" style="${iStyle('#86efac')}"></td>
+      <td style="min-width:160px">
+        <input value="${m.notas||''}" onchange="updateMat(${i},'notas',this.value)" style="${iStyle('#fcd34d')}" placeholder="Notas...">
+      </td>
+      <td><button onclick="deleteMat(${i})" style="background:#7f1d1d;border:none;border-radius:6px;color:#fca5a5;padding:6px 10px;cursor:pointer;font-size:11px;min-height:36px">✕</button></td>
+    </tr>`).join('');
+}
+
+function updateMat(i, key, val) {
+  MATERIALS[i][key] = val;
+  saveMaterials();
+  renderAll();
+}
+
+function deleteMat(i) {
+  if (!confirm(`¿Eliminar "${MATERIALS[i].name}"?`)) return;
+  MATERIALS.splice(i, 1);
+  saveMaterials();
+  renderMaterials();
+  renderAll();
+}
+
+function addMaterial() {
+  MATERIALS.push({name:'Nuevo material',laser:'Azul 20W',factor:1.0,paz:60,vaz:1500,pir:null,vir:null});
+  saveMaterials();
+  renderMaterials();
+  notify('✅ Material añadido');
+}
+
+function resetMaterials() {
+  if (!confirm('¿Restaurar todos los materiales a los valores por defecto?')) return;
+  MATERIALS.length = 0;
+  MATERIALS_DEFAULT.forEach(m => MATERIALS.push(JSON.parse(JSON.stringify(m))));
+  localStorage.removeItem('xTool_materials');
+  renderMaterials();
+  renderAll();
+  notify('🔄 Materiales restaurados');
+}
+
+// ═══════════════════════════════════════════════════════════════
+// INIT
+// ═══════════════════════════════════════════════════════════════
+loadMaterials();
+loadConfig();
+showLogoPreview(getLogo());
+renderAll();
+renderHistory();
+renderMaterials();
 </script>
 </body>
 </html>
